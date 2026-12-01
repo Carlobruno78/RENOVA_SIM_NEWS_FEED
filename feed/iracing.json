@@ -1,7 +1,48 @@
 {
-  "feed_version": 143,
-  "generated_utc": "2026-12-01T09:43:11+00:00",
+  "feed_version": 144,
+  "generated_utc": "2026-12-01T09:46:33+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SERVIZI IRACING; MODALITÀ SPEC",
+      "build": "",
+      "category": "network/netcode",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE IMPOSSIBIL",
+      "confidence": 84,
+      "en": {
+        "summary": "Summary: On November 28, 2026, from 13:40 to 13:50 UTC, iRacing's official monitoring recorded an incident affecting the general service. The source does not specify platforms, regions, or user-facing symptoms; the event is nevertheless confirmed and resolved.\n\nSymptom: Possible temporary unavailability or degradation of iRacing services during the 10-minute interval. No details were published regarding access, authentication, race servers, or results processing.\n\nWhat changed: The service transitioned from an incident state at 13:40 UTC to resolved at 13:50 UTC on November 28, 2026. The incident scope remained listed only as the general service.",
+        "title": "Brief general iRacing service incident, resolved after approximately 10 minutes",
+        "workaround": "No specific local intervention is indicated. For problems occurring during the interval, check the official service status and wait for recovery before changing network settings, DNS, or the installation."
+      },
+      "id": "09718aedff6a80329ff6478c",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "a8a25d53559e1ed8de64",
+      "it": {
+        "summary": "Impatto RENOVA: Il 28 novembre 2026, dalle 13:40 alle 13:50 UTC, il monitoraggio ufficiale di iRacing ha registrato un incidente che ha interessato il servizio generale. La fonte non specifica piattaforme, regioni o sintomi visibili agli utenti; l'evento è comunque confermato e risolto.\n\nSintomo: Possibile temporanea indisponibilità o degrado dei servizi iRacing durante l'intervallo di 10 minuti. Non sono stati pubblicati dettagli su accesso, autenticazione, server di gara o elaborazione dei risultati.\n\nNovità: Il servizio è passato da uno stato di incidente alle 13:40 UTC a risolto alle 13:50 UTC il 28 novembre 2026. L'ambito dell'incidente è rimasto indicato solo come servizio generale.",
+        "title": "Breve incidente del servizio generale di iRacing, risolto dopo circa 10 minuti",
+        "workaround": "Non è indicato alcun intervento locale specifico. Per problemi verificatisi durante l'intervallo, controlla lo stato ufficiale del servizio e attendi il ripristino prima di modificare le impostazioni di rete, DNS o l'installazione."
+      },
+      "published_utc": "2026-12-01T09:46:33+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Uptime Status",
+          "tier": "OFFICIAL",
+          "url": "https://status.iracing.com/"
+        },
+        {
+          "name": "Primvo – iRacing Server Incident, 28 novembre 2026",
+          "tier": "TECHNICAL",
+          "url": "https://www.primvo.site/server-status/iracing/incidents/iracing-incident-general-1xv8c7b-202611281340"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI ONLINE, SOPRATTUTTO G",
