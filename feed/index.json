@@ -1,7 +1,121 @@
 {
-  "feed_version": 137,
-  "generated_utc": "2026-11-27T19:38:51+00:00",
+  "feed_version": 143,
+  "generated_utc": "2026-12-01T09:43:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "software/crash/loading/race weekend",
+      "en": {
+        "title": "New confirmation of race-weekend loading crashes at 50–51%"
+      },
+      "id": "df74dc741129c87956d53bae",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma di crash durante il caricamento del weekend di gara al 50–51%"
+      },
+      "published_utc": "2026-12-01T09:43:11+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "graphics/VR/UI",
+      "en": {
+        "title": "New confirmation of the VR HUD projection-plane issue"
+      },
+      "id": "9eea3dbc3e1f0bdee6ca4c9c",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma del problema del piano di proiezione dell'HUD in VR"
+      },
+      "published_utc": "2026-12-01T09:43:10+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.4.2",
+      "category": "graphics/UI/content",
+      "en": {
+        "title": "New confirmation of missing 2026 Spa liveries after patch 1.4.2"
+      },
+      "id": "8c6db080b9d8fdb3e5c828ed",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma delle livree di Spa 2026 mancanti dopo la patch 1.4.2"
+      },
+      "published_utc": "2026-12-01T09:43:10+00:00",
+      "renova_relevance": 55,
+      "severity": "LOW",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "Ultimo aggiornamento LMU; build non indicata",
+      "category": "hardware/telemetry/FFB/input/software",
+      "en": {
+        "title": "New confirmation: Thrustmaster T598 disconnects after the latest update, with LEDs and display frozen"
+      },
+      "id": "9e961b6239c5afe28b874e7f",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma: Thrustmaster T598 si disconnette dopo l’ultimo aggiornamento, con LED e display bloccati"
+      },
+      "published_utc": "2026-12-01T09:43:09+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "race control",
+      "en": {
+        "title": "After repairs, the engine may restart by itself in the pits and overheat until failure"
+      },
+      "id": "e484cab5c81fd6c75ce79b69",
+      "is_integrity": false,
+      "it": {
+        "title": "Dopo le riparazioni, il motore può riavviarsi da solo ai box e surriscaldarsi fino al guasto"
+      },
+      "published_utc": "2026-12-01T09:43:07+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/software",
+      "en": {
+        "title": "Complete FFB loss on 2026 cars and at Silverstone with the Thrustmaster TS-XW Racer"
+      },
+      "id": "2e7b00b344d8536b3cbb5d34",
+      "is_integrity": false,
+      "it": {
+        "title": "Perdita completa del FFB sulle vetture 2026 e a Silverstone con Thrustmaster TS-XW Racer"
+      },
+      "published_utc": "2026-12-01T09:43:07+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "UNVERIFIED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",

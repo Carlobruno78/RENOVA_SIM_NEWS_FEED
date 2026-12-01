@@ -1,7 +1,43 @@
 {
-  "feed_version": 137,
-  "generated_utc": "2026-11-27T19:38:51+00:00",
+  "feed_version": 143,
+  "generated_utc": "2026-12-01T09:43:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI ONLINE, SOPRATTUTTO G",
+      "build": "Non indicata",
+      "category": "race control",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO DI PERDITA I",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A possible new engine-state defect during repairs: an automatic restart while the driver is out of the car can cause overheating, engine failure and subsequent repairs not starting, potentially ending an endurance race.\n\nSymptom: After being towed to the pits and manually shutting the engine down, the engine may restart when repairs finish even with no driver in the car. Idling can raise oil temperature until engine failure; after the failure, repairs no longer start.\n\nWhat changed: The author reports that this behavior did not occur previously and is not related to the Engine Auto Start driving aid, which was tested both enabled and disabled. The case was reported to iRacing; no corresponding patch-note change was found.",
+        "title": "After repairs, the engine may restart by itself in the pits and overheat until failure",
+        "workaround": "During repairs, manually verify that the engine remains off before leaving the car, and check engine temperature and status before allowing further repairs. Do not leave the vehicle unattended without verification."
+      },
+      "id": "e484cab5c81fd6c75ce79b69",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "7e321484cae628e4ed64",
+      "it": {
+        "summary": "Impatto RENOVA: Un possibile nuovo difetto dello stato del motore durante le riparazioni: un riavvio automatico mentre il pilota è fuori dall'auto può causare surriscaldamento, guasto del motore e il successivo mancato avvio delle riparazioni, compromettendo potenzialmente una gara endurance.\n\nSintomo: Dopo essere stati trainati ai box e aver spento manualmente il motore, questo può riavviarsi quando le riparazioni terminano anche senza alcun pilota in auto. Il minimo può far aumentare la temperatura dell'olio fino al guasto del motore; dopo il guasto, le riparazioni non si avviano più.\n\nNovità: L'autore riferisce che questo comportamento non si verificava in precedenza e non è correlato all'aiuto alla guida Engine Auto Start, che è stato testato sia con l'opzione attivata sia disattivata. Il caso è stato segnalato a iRacing; nelle note della patch non è stata trovata alcuna modifica corrispondente.",
+        "title": "Dopo le riparazioni, il motore può riavviarsi da solo ai box e surriscaldarsi fino al guasto",
+        "workaround": "Durante le riparazioni, verificare manualmente che il motore resti spento prima di lasciare l'auto e controllare temperatura e stato del motore prima di consentire ulteriori riparazioni. Non lasciare il veicolo incustodito senza verifica."
+      },
+      "published_utc": "2026-12-01T09:43:07+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — PSA: After repairs are done the car engine is turning on automatically",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1y7bmwd/psa_after_repairs_are_done_the_car_engine_is/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI ONLINE CON SIMHUB, BA",
