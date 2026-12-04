@@ -1,7 +1,48 @@
 {
-  "feed_version": 144,
-  "generated_utc": "2026-12-01T09:46:33+00:00",
+  "feed_version": 145,
+  "generated_utc": "2026-12-04T09:45:55+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "Avvio del gioco e inizio gara",
+      "build": "LMU corrente; build non indicata",
+      "category": "software/crash/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "Interruzione della gara nel caso segnalato",
+      "confidence": 84,
+      "en": {
+        "summary": "Summary: In the reported case, an Easy Anti-Cheat error prevented the game from launching. After Easy Anti-Cheat was restored, another crash interrupted the race.\n\nSymptom: One player reported crashes after approximately 30–40 minutes of racing. After reinstalling the game, they received a message saying Easy Anti-Cheat was not installed. Once the launch error was resolved, the game crashed again within 10 seconds of the race start.\n\nWhat changed: The report from 1 December 2026 describes the sequence of issues. The cause of the crash after the race start remains unknown.",
+        "title": "Le Mans Ultimate: one player reports an Easy Anti-Cheat error and further crashes",
+        "workaround": "See the Le Mans Ultimate guide for reinstalling Easy Anti-Cheat. If the crashes persist, contact Le Mans Ultimate support."
+      },
+      "id": "422fe3bcac8f28c2864cd9e4",
+      "integrity_type": "ANTI-CHEAT compatibility / availability",
+      "is_integrity": true,
+      "issue_id": "04cb112daa500d6fd15c",
+      "it": {
+        "summary": "Impatto RENOVA: Nel caso segnalato, un errore di Easy Anti-Cheat ha impedito l'avvio del gioco. Dopo il ripristino di Easy Anti-Cheat, un ulteriore crash ha interrotto la gara.\n\nSintomo: Un giocatore ha segnalato crash dopo circa 30–40 minuti di gara. Dopo aver reinstallato il gioco, ha ricevuto un messaggio che indicava che Easy Anti-Cheat non era installato. Una volta risolto l'errore di avvio, il gioco è andato nuovamente in crash entro 10 secondi dall'inizio della gara.\n\nNovità: La segnalazione del 1 dicembre 2026 descrive la sequenza dei problemi. La causa del crash dopo l'inizio della gara rimane sconosciuta.",
+        "title": "Le Mans Ultimate: un giocatore segnala un errore di Easy Anti-Cheat e ulteriori crash",
+        "workaround": "Consulta la guida di Le Mans Ultimate per reinstallare Easy Anti-Cheat. Se i crash persistono, contatta il supporto di Le Mans Ultimate."
+      },
+      "published_utc": "2026-12-04T09:45:55+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Reddit – Game crashes constantly, now it won't even start",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/LeMansUltimateWEC/comments/1y9y0jm/game_crashes_constantly_now_it_wont_even_start/"
+        },
+        {
+          "name": "Le Mans Ultimate Support Guide – How to uninstall or reinstall Easy Anti-Cheat",
+          "tier": "OFFICIAL",
+          "url": "https://guide.lemansultimate.com/hc/en-gb/articles/14524562770447-How-do-I-uninstall-or-reinstall-Easy-Anti-Cheat"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "RACE WEEKEND, EVENTI ONLINE E",

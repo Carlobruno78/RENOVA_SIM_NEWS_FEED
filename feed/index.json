@@ -1,7 +1,26 @@
 {
-  "feed_version": 144,
-  "generated_utc": "2026-12-01T09:46:33+00:00",
+  "feed_version": 145,
+  "generated_utc": "2026-12-04T09:45:55+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "software/crash/anti-cheat",
+      "en": {
+        "title": "Le Mans Ultimate: one player reports an Easy Anti-Cheat error and further crashes"
+      },
+      "id": "422fe3bcac8f28c2864cd9e4",
+      "is_integrity": true,
+      "it": {
+        "title": "Le Mans Ultimate: un giocatore segnala un errore di Easy Anti-Cheat e ulteriori crash"
+      },
+      "published_utc": "2026-12-04T09:45:55+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "",
