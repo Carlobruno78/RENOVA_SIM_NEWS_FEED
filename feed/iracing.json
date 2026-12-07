@@ -1,7 +1,43 @@
 {
-  "feed_version": 146,
-  "generated_utc": "2026-12-07T02:04:11+00:00",
+  "feed_version": 147,
+  "generated_utc": "2026-12-07T11:29:15+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ACCESSO A SESSIONI ONLINE CONS",
+      "build": "Non indicata",
+      "category": "software",
+      "change_reason": "NEW",
+      "competitive_impact": "INTERRUZIONE DELL’AC",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: An anti-cheat error may prevent entry into consecutive sessions and disrupt the operating flow during a race day. The report is currently community-sourced and has not been confirmed by iRacing.\n\nSymptom: According to a report published on December 7, 2026, the anti-cheat error appears about 90% of the time when attempting to enter a second consecutive session. Closing the “iRacing Simulator” process through Task Manager temporarily clears the problem.\n\nWhat changed: The report adds a specific case of a persistent anti-cheat error between consecutive sessions, distinct from the known session-entry crashes or hangs. The user reports that disconnecting USB and audio devices and reinstalling iRacing-related components did not resolve the issue.",
+        "title": "Recurring anti-cheat error when entering a second session, temporarily cleared by closing the simulator process",
+        "workaround": "Community-reported workaround: terminate the “iRacing Simulator” process in Task Manager before retrying session entry. This is a temporary, unofficially verified mitigation."
+      },
+      "id": "f4d352baddec51bc551bfe16",
+      "integrity_type": "ANTI-CHEAT",
+      "is_integrity": true,
+      "issue_id": "262682f9785b6b8d5977",
+      "it": {
+        "summary": "Impatto RENOVA: Un errore anti-cheat può impedire l’ingresso in sessioni consecutive e interrompere il flusso operativo durante una giornata di gara. La segnalazione proviene al momento dalla community e non è stata confermata da iRacing.\n\nSintomo: Secondo una segnalazione pubblicata il 7 dicembre 2026, l’errore anti-cheat si presenta circa il 90% delle volte quando si tenta di entrare in una seconda sessione consecutiva. Chiudere il processo “iRacing Simulator” tramite il Task Manager risolve temporaneamente il problema.\n\nNovità: La segnalazione aggiunge un caso specifico di errore anti-cheat persistente tra sessioni consecutive, distinto dai noti crash o blocchi all’ingresso in sessione. L’utente riferisce che scollegare i dispositivi USB e audio e reinstallare i componenti relativi a iRacing non ha risolto il problema.",
+        "title": "Errore anti-cheat ricorrente all’ingresso in una seconda sessione, temporaneamente risolto chiudendo il processo del simulatore",
+        "workaround": "Workaround segnalato dalla community: terminare il processo “iRacing Simulator” nel Task Manager prima di ritentare l’ingresso in sessione. Si tratta di una mitigazione temporanea, verificata in modo non ufficiale."
+      },
+      "published_utc": "2026-12-07T11:29:15+00:00",
+      "renova_relevance": 100,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Anti-Cheat Help Needed",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yer7to/anticheat_help_needed/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SERVIZI IRACING; MODALITÀ SPEC",

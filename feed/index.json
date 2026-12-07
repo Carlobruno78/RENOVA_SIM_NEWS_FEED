@@ -1,7 +1,26 @@
 {
-  "feed_version": 146,
-  "generated_utc": "2026-12-07T02:04:11+00:00",
+  "feed_version": 147,
+  "generated_utc": "2026-12-07T11:29:15+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "software",
+      "en": {
+        "title": "Recurring anti-cheat error when entering a second session, temporarily cleared by closing the simulator process"
+      },
+      "id": "f4d352baddec51bc551bfe16",
+      "is_integrity": true,
+      "it": {
+        "title": "Errore anti-cheat ricorrente all’ingresso in una seconda sessione, temporaneamente risolto chiudendo il processo del simulatore"
+      },
+      "published_utc": "2026-12-07T11:29:15+00:00",
+      "renova_relevance": 100,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "V1.5, previsto per l’8 dicembre 2026",
