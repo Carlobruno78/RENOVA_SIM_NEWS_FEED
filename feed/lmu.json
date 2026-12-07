@@ -1,7 +1,53 @@
 {
-  "feed_version": 145,
-  "generated_utc": "2026-12-04T09:45:55+00:00",
+  "feed_version": 146,
+  "generated_utc": "2026-12-07T02:04:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "RACECONTROL, RACECONTROL.GG, T",
+      "build": "V1.5, previsto per l’8 dicembre 2026",
+      "category": "software/telemetry/UI/plugin/network/security/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE PERDITA DI",
+      "confidence": 98,
+      "en": {
+        "summary": "Summary: The upcoming V1.5 update strengthens RaceControl-side enforcement against tools that query or collect data through Steam login or game tokens. 403 errors, access revocations, suspensions, or data loss remain possible for tools and overlays performing scraping or anomalous traffic; LMU also reiterates that no public API exists.\n\nSymptom: Access denial, 403 errors, token revocation, or loss of access to RaceControl data when a third-party application generates requests outside normal behaviour.\n\nWhat changed: The 4 December communication makes automatic rate limiting for anomalous traffic a central V1.5 enforcement measure and confirms the practical prohibition on tools scraping RaceControl data without a public API.",
+        "title": "V1.5: automatic rate limiting and IP blocking confirmed for anomalous traffic from third-party RaceControl tools",
+        "workaround": "Avoid tools, overlays, or services that request Steam credentials or a game token and query RaceControl for rankings, SR, DR, or results. Use only data and functions officially exposed by the game or RaceControl.gg."
+      },
+      "id": "6c51750bbd217c6ae955b388",
+      "integrity_type": "Enforcement anti-abuso lato RaceControl; rischio di revoca a",
+      "is_integrity": true,
+      "issue_id": "d90f336c27a546a7a5b5",
+      "it": {
+        "summary": "Impatto RENOVA: Il prossimo aggiornamento V1.5 rafforza l’enforcement lato RaceControl contro gli strumenti che interrogano o raccolgono dati tramite login Steam o game token. Restano possibili errori 403, revoche di accesso, sospensioni o perdita di dati per tool e overlay che effettuano scraping o generano traffico anomalo; LMU ribadisce inoltre che non esiste un’API pubblica.\n\nSintomo: Accesso negato, errori 403, revoca del token o perdita dell’accesso ai dati RaceControl quando un’applicazione di terze parti genera richieste al di fuori del comportamento normale.\n\nNovità: La comunicazione del 4 dicembre rende il rate limiting automatico per il traffico anomalo una misura di enforcement centrale in V1.5 e conferma il divieto pratico di usare strumenti che effettuano scraping dei dati RaceControl senza un’API pubblica.",
+        "title": "V1.5: confermati il rate limiting automatico e i blocchi IP per traffico anomalo dei tool RaceControl di terze parti",
+        "workaround": "Evitare tool, overlay o servizi che richiedono il login Steam o un game token e che interrogano RaceControl per classifiche, SR, DR o risultati. Preferire esclusivamente dati e funzioni ufficialmente esposti dal gioco o da RaceControl.gg."
+      },
+      "published_utc": "2026-12-07T02:04:11+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Racey — Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+          "tier": "TECHNICAL",
+          "url": "https://racey.gg/updates/le-mans-ultimate-le-mans-ultimate-announces-final-us-track-dlc-together-with-new"
+        },
+        {
+          "name": "Studio 397 — Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+          "tier": "OFFICIAL",
+          "url": "https://lemansultimate.com/le-mans-ultimate-announces-final-us-track-dlc-together-with-new-racecontrol-gg/"
+        },
+        {
+          "name": "Studio 397 — UPDATED Community Update, November 2026",
+          "tier": "OFFICIAL",
+          "url": "https://lemansultimate.com/community-update-november-2026/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "Avvio del gioco e inizio gara",
