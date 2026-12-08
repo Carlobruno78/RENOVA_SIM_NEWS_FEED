@@ -1,7 +1,84 @@
 {
-  "feed_version": 147,
-  "generated_utc": "2026-12-07T11:29:15+00:00",
+  "feed_version": 149,
+  "generated_utc": "2026-12-08T11:51:54+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "CAMPIONATI ONLINE, SCHERMATE R",
+      "build": "1.5",
+      "category": "race control/replay/UI",
+      "change_reason": "STATUS WORKAROUND → FIXED",
+      "competitive_impact": "POSSIBILE RIDUZIONE",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: V1.5 declares fixed the issue where previous online championship events appeared with missing class, car and position fields and -1 points. This improves the reliability of displayed results and standings, but does not confirm retroactive recovery of data that was already lost.\n\nSymptom: Historical online championship events could be displayed with “No Class”, “No Car”, “No Position” and -1 points.\n\nWhat changed: The V1.5 release notes explicitly include a fix for the corrupted display of previous online championship events.",
+        "title": "V1.5: corrupted historical online championship results fixed",
+        "workaround": "No specific workaround is provided. After updating, manually verify historical events and standings before using the data for disputes or performance analysis."
+      },
+      "id": "692b8297b3f2f256eddd117e",
+      "integrity_type": "Integrità della visualizzazione di risultati e classifiche o",
+      "is_integrity": false,
+      "issue_id": "265317e65f2d0bdd5641",
+      "it": {
+        "summary": "Impatto RENOVA: V1.5 dichiara risolto il problema per cui i precedenti eventi dei campionati online apparivano con i campi classe, auto e posizione mancanti e con -1 punti. Questo migliora l'affidabilità dei risultati e delle classifiche visualizzati, ma non conferma il recupero retroattivo dei dati già andati persi.\n\nSintomo: Gli eventi storici dei campionati online potevano essere visualizzati con “No Class”, “No Car”, “No Position” e -1 punti.\n\nNovità: Le note di rilascio della V1.5 includono esplicitamente una correzione per la visualizzazione corrotta dei precedenti eventi dei campionati online.",
+        "title": "V1.5: corretti i risultati storici corrotti dei campionati online",
+        "workaround": "Non viene fornita alcuna soluzione alternativa specifica. Dopo l'aggiornamento, verifica manualmente gli eventi storici e le classifiche prima di utilizzare i dati per contestazioni o analisi delle prestazioni."
+      },
+      "published_utc": "2026-12-08T11:51:54+00:00",
+      "renova_relevance": 86,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Traxion – Le Mans Ultimate V1.5 patch notes",
+          "tier": "TECHNICAL",
+          "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/"
+        }
+      ],
+      "status": "FIXED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "INGRESSO A SERVER ONLINE E SES",
+      "build": "1.5",
+      "category": "anti-cheat/software/network",
+      "change_reason": "NEW",
+      "competitive_impact": "RIDUZIONE DEGLI INGR",
+      "confidence": 70,
+      "en": {
+        "summary": "Summary: Version 1.5 declares the intermittent Easy Anti-Cheat kick while joining servers fixed. This is a material change for competitive availability and access, but it does not demonstrate resolution of other known EAC issues such as startup failures, post-logo crashes or hardware incompatibilities.\n\nSymptom: Before the fix, some users could be intermittently kicked by EAC while joining servers.\n\nWhat changed: The V1.5 notes explicitly state that intermittent EAC kicks when joining servers have been fixed; the fix is narrower than the broader EAC startup issues already present in the historical state.",
+        "title": "V1.5: intermittent EAC kicks when joining servers fixed",
+        "workaround": "No workaround should be required for this specific case after updating. Standard file-integrity checks remain applicable if other EAC errors persist."
+      },
+      "id": "40b6226cb4ad7c12912b5ab9",
+      "integrity_type": "Disponibilità dell'anti-cheat e accesso ai server",
+      "is_integrity": true,
+      "issue_id": "1ac7382bd1ddb7a1c632",
+      "it": {
+        "summary": "Impatto RENOVA: La versione 1.5 dichiara risolto il kick intermittente di Easy Anti-Cheat durante l'accesso ai server. Si tratta di un cambiamento sostanziale per la disponibilità e l'accesso in ambito competitivo, ma non dimostra la risoluzione di altri problemi noti di EAC, come i fallimenti all'avvio, i crash dopo il logo o le incompatibilità hardware.\n\nSintomo: Prima della correzione, alcuni utenti potevano essere espulsi in modo intermittente da EAC durante l'accesso ai server.\n\nNovità: Le note di V1.5 affermano esplicitamente che i kick intermittenti di EAC durante l'accesso ai server sono stati corretti; la correzione è più circoscritta rispetto ai più ampi problemi di avvio di EAC già presenti nello stato storico.",
+        "title": "V1.5: risolti i kick intermittenti di EAC durante l'accesso ai server",
+        "workaround": "Dopo l'aggiornamento, non dovrebbe essere necessario alcun workaround per questo caso specifico. I controlli standard dell'integrità dei file restano applicabili se persistono altri errori di EAC."
+      },
+      "published_utc": "2026-12-08T11:51:54+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Traxion – Le Mans Ultimate V1.5 patch notes",
+          "tier": "TECHNICAL",
+          "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/"
+        },
+        {
+          "name": "Le Mans Ultimate – annuncio V1.5 su Steam",
+          "tier": "TECHNICAL",
+          "url": "https://store.steampowered.com/news/app/2399420/view/699908403098553296"
+        }
+      ],
+      "status": "FIXED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "RACECONTROL, RACECONTROL.GG, T",
