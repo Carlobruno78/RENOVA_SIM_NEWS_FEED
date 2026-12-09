@@ -1,7 +1,140 @@
 {
-  "feed_version": 149,
-  "generated_utc": "2026-12-08T11:51:54+00:00",
+  "feed_version": 156,
+  "generated_utc": "2026-12-09T22:28:28+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "v1.5.0.1; Steam Build ID 27233001",
+      "category": "race control/team event sync/graphics/UI/software",
+      "en": {
+        "title": "V1.5.0.1: hotfix for co-op driver reassignment, graphics, HUD and Race Director notifications"
+      },
+      "id": "7f5b85e0244a0e4e9f08f364",
+      "is_integrity": true,
+      "it": {
+        "title": "V1.5.0.1: hotfix per la riassegnazione del pilota in co-op, la grafica, l'HUD e le notifiche del Race Director"
+      },
+      "published_utc": "2026-12-09T22:28:28+00:00",
+      "renova_relevance": 100,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "status": "FIXED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "en": {
+        "title": "FFB/input: reduced haptic latency and new LFE support for Conspit, VNM, and Simagic Evo wheels"
+      },
+      "id": "28465e1521955d87dfe6f5ed",
+      "is_integrity": false,
+      "it": {
+        "title": "FFB/input: latenza aptica ridotta e nuovo supporto LFE per i volanti Conspit, VNM e Simagic Evo"
+      },
+      "published_utc": "2026-12-09T22:28:28+00:00",
+      "renova_relevance": 84,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "race control/AI/physics",
+      "en": {
+        "title": "Sebring: some AI cars turn sideways when the green flag drops"
+      },
+      "id": "7fc7281a5966e49c5051e6fc",
+      "is_integrity": false,
+      "it": {
+        "title": "Sebring: alcune auto AI si mettono di traverso alla bandiera verde"
+      },
+      "published_utc": "2026-12-09T22:28:27+00:00",
+      "renova_relevance": 82,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "race control/account/integrity",
+      "en": {
+        "title": "New report of a ban linked to a race the driver says they did not participate in"
+      },
+      "id": "3e70e3c0f7a1175af9fdcd50",
+      "is_integrity": true,
+      "it": {
+        "title": "Nuova segnalazione di una sanzione collegata a una gara alla quale il pilota dichiara di non aver partecipato"
+      },
+      "published_utc": "2026-12-09T22:28:27+00:00",
+      "renova_relevance": 98,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "race control/integrity",
+      "en": {
+        "title": "V1.5 fixes a rare false DNF after finishing an online event"
+      },
+      "id": "959ab0da525a26c236550799",
+      "is_integrity": true,
+      "it": {
+        "title": "V1.5 corregge un raro falso DNF dopo il completamento di un evento online"
+      },
+      "published_utc": "2026-12-09T22:28:26+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "FFB/input/hardware/software",
+      "en": {
+        "title": "V1.5 changes the FFB system to address input and force-feedback loss"
+      },
+      "id": "01757268515491f6d0e4a399",
+      "is_integrity": false,
+      "it": {
+        "title": "V1.5 modifica il sistema FFB per affrontare la perdita di input e di force-feedback"
+      },
+      "published_utc": "2026-12-09T22:28:26+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "anti-cheat/software/network",
+      "en": {
+        "title": "V1.5 fixes intermittent EAC kicks when joining servers"
+      },
+      "id": "1f61e5482bffd5b5689443c1",
+      "is_integrity": true,
+      "it": {
+        "title": "V1.5 corregge le espulsioni intermittenti di EAC durante l’accesso ai server"
+      },
+      "published_utc": "2026-12-09T22:28:25+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "1.5",

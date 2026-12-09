@@ -1,7 +1,238 @@
 {
-  "feed_version": 149,
-  "generated_utc": "2026-12-08T11:51:54+00:00",
+  "feed_version": 156,
+  "generated_utc": "2026-12-09T22:28:28+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE COOPERATIVE/TEAM EVENT, Q",
+      "build": "v1.5.0.1; Steam Build ID 27233001",
+      "category": "race control/team event sync/graphics/UI/software",
+      "change_reason": "NEW",
+      "competitive_impact": "RIDUCE IL RISCHIO DI",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: The first V1.5 hotfix fixes the ‘Reassign Driver for Next Stint’ option in co-op races, an error when exiting qualifying, occasional ambient-lighting corruption, missing undercar shadows after session transitions, vertical text alignment in the fuel bar, and the lap counter decreasing when the leader crossed the finish line. For Race Director, drivers now receive only the green-flag notification for their own class.\n\nSymptom: Before the hotfix, issues were reported or reproduced in co-op races, when exiting qualifying, during session transitions, and in the display of lighting, shadows, fuel, lap counts, and green-flag notifications for different classes.\n\nWhat changed: The V1.5.0.1 hotfix introduces targeted fixes for co-op, graphics, HUD and Race Director; the published notes do not list changes to setup, physics, netcode or anti-cheat.",
+        "title": "V1.5.0.1: hotfix for co-op driver reassignment, graphics, HUD and Race Director notifications",
+        "workaround": "Update the client to Steam build 27233001; the official notes do not specify a separate workaround."
+      },
+      "id": "7f5b85e0244a0e4e9f08f364",
+      "integrity_type": "ANTI-CHEAT",
+      "is_integrity": true,
+      "issue_id": "4ab455c7887145b7e509",
+      "it": {
+        "summary": "Impatto RENOVA: Il primo hotfix di V1.5 corregge l'opzione ‘Reassign Driver for Next Stint’ nelle gare co-op, un errore in uscita dalle qualifiche, occasionali corruzioni dell'illuminazione ambientale, l'assenza delle ombre sotto l'auto dopo le transizioni di sessione, l'allineamento verticale del testo nella barra del carburante e il contatore dei giri che diminuiva quando il leader attraversava la linea del traguardo. Per il Race Director, i piloti ora ricevono solo la notifica di bandiera verde per la propria classe.\n\nSintomo: Prima dell'hotfix, erano stati segnalati o riprodotti problemi nelle gare co-op, in uscita dalle qualifiche, durante le transizioni di sessione e nella visualizzazione di illuminazione, ombre, carburante, conteggio dei giri e notifiche di bandiera verde per classi diverse.\n\nNovità: L'hotfix V1.5.0.1 introduce correzioni mirate per co-op, grafica, HUD e Race Director; le note pubblicate non elencano modifiche a setup, fisica, netcode o anti-cheat.",
+        "title": "V1.5.0.1: hotfix per la riassegnazione del pilota in co-op, la grafica, l'HUD e le notifiche del Race Director",
+        "workaround": "Aggiorna il client alla build Steam 27233001; le note ufficiali non specificano un workaround separato."
+      },
+      "published_utc": "2026-12-09T22:28:28+00:00",
+      "renova_relevance": 100,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – v1.5.0.1 Update 5 Hotfix 1",
+          "tier": "OFFICIAL",
+          "url": "https://guide.lemansultimate.com/hc/en-gb/articles/18709516604175-v1-5-0-1-Update-5-Hotfix-1"
+        },
+        {
+          "name": "Le Mans Ultimate – Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://guide.lemansultimate.com/hc/en-gb/categories/13278904445967-Release-Notes"
+        }
+      ],
+      "status": "FIXED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "OFFLINE, RACE WEEKEND, GARE CO",
+      "build": "1.5",
+      "category": "race control/AI/physics",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO DI COLLISION",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The behavior can cause artificial first-lap incidents and compromise offline races or setup testing at Sebring. The report is recent but not confirmed by an official source.\n\nSymptom: AI-controlled cars rotate or turn sideways when the green flag is shown at Sebring.\n\nWhat changed: A community report was posted on December 9, 2026, after the V1.5 update.",
+        "title": "Sebring: some AI cars turn sideways when the green flag drops",
+        "workaround": "Pending confirmation, avoid large AI grids at Sebring and check whether the behavior depends on the start procedure or layout."
+      },
+      "id": "7fc7281a5966e49c5051e6fc",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "5d42a7de64e23d6337c0",
+      "it": {
+        "summary": "Impatto RENOVA: Questo comportamento può causare incidenti artificiali nel primo giro e compromettere le gare offline o i test di setup a Sebring. La segnalazione è recente, ma non confermata da una fonte ufficiale.\n\nSintomo: Le auto controllate dall'AI ruotano o si mettono di traverso quando viene mostrata la bandiera verde a Sebring.\n\nNovità: Una segnalazione della community è stata pubblicata il 9 dicembre 2026, dopo l'aggiornamento V1.5.",
+        "title": "Sebring: alcune auto AI si mettono di traverso alla bandiera verde",
+        "workaround": "In attesa di conferma, evita griglie AI numerose a Sebring e verifica se il comportamento dipende dalla procedura di partenza o dal layout."
+      },
+      "published_utc": "2026-12-09T22:28:27+00:00",
+      "renova_relevance": 82,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – AI cars at Sebring turn sideways when green flag drops",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?whats-new%2F="
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "RACECONTROL, GARE ONLINE, ACCO",
+      "build": "1.5",
+      "category": "race control/account/integrity",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO DI SOSPENSIO",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The report indicates a possible mismatch between the sanction, account, and event. If confirmed, the issue could produce suspensions or bans linked to the wrong race or driver.\n\nSymptom: The driver reports being banned for a race they allegedly did not participate in.\n\nWhat changed: A new community report appeared after the V1.5 release; no official confirmation of the cause is available.",
+        "title": "New report of a ban linked to a race the driver says they did not participate in",
+        "workaround": "Do not treat the report as proof of guilt or innocence without logs, event ID, replay, and account history; collect the evidence and open a support ticket."
+      },
+      "id": "3e70e3c0f7a1175af9fdcd50",
+      "integrity_type": "Possibile errore di adjudication e collegamento evento-accou",
+      "is_integrity": true,
+      "issue_id": "ac06c2f9ebe898d99d4c",
+      "it": {
+        "summary": "Impatto RENOVA: La segnalazione indica una possibile mancata corrispondenza tra la sanzione, l'account e l'evento. Se confermato, il problema potrebbe produrre sospensioni o sanzioni collegate alla gara o al pilota sbagliati.\n\nSintomo: Il pilota riferisce di essere stato sanzionato per una gara alla quale sostiene di non aver partecipato.\n\nNovità: Una nuova segnalazione della community è emersa dopo il rilascio di V1.5; non è disponibile alcuna conferma ufficiale sulla causa.",
+        "title": "Nuova segnalazione di una sanzione collegata a una gara alla quale il pilota dichiara di non aver partecipato",
+        "workaround": "Non trattare la segnalazione come prova di colpevolezza o innocenza senza log, event ID, replay e cronologia dell'account; raccogli le prove e apri un ticket di supporto."
+      },
+      "published_utc": "2026-12-09T22:28:27+00:00",
+      "renova_relevance": 98,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – I've got banned for race I've never participated in",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/i-ve-got-banned-for-race-ive-never-participated-in.19785/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "EVENTI ONLINE, CAMPIONATI E GA",
+      "build": "1.5",
+      "category": "race control/integrity",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE PERDITA DI",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The patch fixes a classification error that could turn a completed race into a DNF, affecting results, ratings, and competitive history.\n\nSymptom: A driver finishes an online event but is nevertheless assigned a false DNF.\n\nWhat changed: The official V1.5 notes state that the rare case has been fixed.",
+        "title": "V1.5 fixes a rare false DNF after finishing an online event",
+        "workaround": "Wait for results to finish saving before closing the client and retain session evidence if the classification is incorrect."
+      },
+      "id": "959ab0da525a26c236550799",
+      "integrity_type": "Errore di classificazione del risultato gara",
+      "is_integrity": true,
+      "issue_id": "7979f87ddf8f77d4cd48",
+      "it": {
+        "summary": "Impatto RENOVA: La patch corregge un errore di classificazione che poteva trasformare una gara completata in un DNF, influendo su risultati, valutazioni e storico competitivo.\n\nSintomo: Un pilota conclude un evento online ma gli viene comunque assegnato un falso DNF.\n\nNovità: Le note ufficiali della V1.5 indicano che il raro caso è stato corretto.",
+        "title": "V1.5 corregge un raro falso DNF dopo il completamento di un evento online",
+        "workaround": "Attendi che i risultati siano stati salvati prima di chiudere il client e conserva prove della sessione se la classificazione è errata."
+      },
+      "published_utc": "2026-12-09T22:28:26+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – Update V1.5 release notes",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/allnews"
+        }
+      ],
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE MODALITÀ; MAGGIORE RI",
+      "build": "1.5",
+      "category": "FFB/input/hardware/software",
+      "change_reason": "STATUS INVESTIGATING → WORKAROUND",
+      "competitive_impact": "LA PERDITA DEL FFB O",
+      "confidence": 78,
+      "en": {
+        "summary": "Summary: The patch introduces a structural change to the FFB technology to address input and force-feedback loss, together with changes targeting pedal-input freezes. This is a material fix for previously reported FFB anomalies across multiple devices.\n\nSymptom: Loss of FFB or input, including temporary pedal-input freezes.\n\nWhat changed: The V1.5 notes state that FFB technology was streamlined and that updates were made to address pedal-input freezes.",
+        "title": "V1.5 changes the FFB system to address input and force-feedback loss",
+        "workaround": "Update to V1.5; if FFB remains absent after a USB disconnect or returning to the menu, restart LMU and record the device, firmware, and reproduction sequence."
+      },
+      "id": "01757268515491f6d0e4a399",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "4e78477b835cc28bf569",
+      "it": {
+        "summary": "Impatto RENOVA: La patch introduce una modifica strutturale alla tecnologia FFB per affrontare la perdita di input e di force-feedback, insieme a interventi mirati sui blocchi temporanei dell'input dei pedali. Si tratta di una correzione sostanziale per le anomalie FFB segnalate in precedenza su più dispositivi.\n\nSintomo: Perdita di FFB o di input, inclusi blocchi temporanei dell'input dei pedali.\n\nNovità: Le note della V1.5 indicano che la tecnologia FFB è stata semplificata e che sono stati effettuati aggiornamenti per affrontare i blocchi temporanei dell'input dei pedali.",
+        "title": "V1.5 modifica il sistema FFB per affrontare la perdita di input e di force-feedback",
+        "workaround": "Aggiorna alla V1.5; se l'FFB continua a mancare dopo una disconnessione USB o dopo il ritorno al menu, riavvia LMU e registra il dispositivo, il firmware e la sequenza di riproduzione."
+      },
+      "published_utc": "2026-12-09T22:28:26+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – Update V1.5 release notes",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/allnews"
+        },
+        {
+          "name": "Le Mans Ultimate Community – No FFB Since v1.5",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/no-ffb-since-v1-5.19789/"
+        },
+        {
+          "name": "Reddit – T500RS losing FFB in LMU",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/LeMansUltimateWEC/comments/1yeq8o8/t500rs_losing_ffb_in_lmu/"
+        }
+      ],
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ONLINE, HOSTED SERVERS, RACECO",
+      "build": "1.5",
+      "category": "anti-cheat/software/network",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPEDIVA L’INGRESSO",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: V1.5 states that intermittent Easy Anti-Cheat kicks when joining servers have been fixed. This reduces the risk of erroneous removals and failed access to competitive sessions.\n\nSymptom: Intermittent EAC kicks while loading into or joining online servers.\n\nWhat changed: The official V1.5 release notes state that the issue has been fixed.",
+        "title": "V1.5 fixes intermittent EAC kicks when joining servers",
+        "workaround": "Update to V1.5 and verify the game files only if the issue persists."
+      },
+      "id": "1f61e5482bffd5b5689443c1",
+      "integrity_type": "Disponibilità dell’anti-cheat e accesso online",
+      "is_integrity": true,
+      "issue_id": "ff02a810faba829a445d",
+      "it": {
+        "summary": "Impatto RENOVA: La patch V1.5 dichiara di aver corretto il problema delle espulsioni intermittenti di Easy Anti-Cheat durante l’ingresso nei server. Riduce il rischio di espulsioni erronee e di mancato accesso alle sessioni competitive.\n\nSintomo: Espulsioni intermittenti da EAC durante il caricamento o l’ingresso nei server online.\n\nNovità: Le note ufficiali della V1.5 indicano la correzione del problema.",
+        "title": "V1.5 corregge le espulsioni intermittenti di EAC durante l’accesso ai server",
+        "workaround": "Aggiornare alla V1.5 e verificare l’integrità dei file solo se il problema persiste."
+      },
+      "published_utc": "2026-12-09T22:28:25+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – Update V1.5 release notes",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/allnews"
+        }
+      ],
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "CAMPIONATI ONLINE, SCHERMATE R",

@@ -1,7 +1,43 @@
 {
-  "feed_version": 149,
-  "generated_utc": "2026-12-08T11:51:54+00:00",
+  "feed_version": 156,
+  "generated_utc": "2026-12-09T22:28:28+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE SESSIONI CON FFB, HAP",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPATTO INDIRETTO SU",
+      "confidence": 96,
+      "en": {
+        "summary": "Summary: The perceived behavior of FFB and haptics changes materially: some profiles may need recalibration, and the new functions depend on the manufacturer software.\n\nSymptom: Haptic effects may arrive up to 30 ms earlier than in the previous build. Conspit, VNM, and Simagic Evo users may see new LFE channels, with behavior varying by firmware and profile.\n\nWhat changed: The build reduces haptic-effect latency by up to 30 ms and adds LFE support for Conspit, VNM, and Simagic Evo wheels. Simagic requires Simpro 3.x to be running before iRacing starts.",
+        "title": "FFB/input: reduced haptic latency and new LFE support for Conspit, VNM, and Simagic Evo wheels",
+        "workaround": "Update the manufacturer software, verify firmware and LFE profiles, then recheck intensity, filtering, and synchronization before an official race."
+      },
+      "id": "28465e1521955d87dfe6f5ed",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "78987f6feb94a6d527cc",
+      "it": {
+        "summary": "Impatto RENOVA: Il comportamento percepito di FFB ed effetti aptici cambia in modo sostanziale: alcuni profili potrebbero richiedere una ricalibrazione e le nuove funzioni dipendono dal software del produttore.\n\nSintomo: Gli effetti aptici possono arrivare fino a 30 ms prima rispetto alla build precedente. Gli utenti Conspit, VNM e Simagic Evo potrebbero vedere nuovi canali LFE, con un comportamento variabile in base al firmware e al profilo.\n\nNovità: La build riduce la latenza degli effetti aptici fino a 30 ms e aggiunge il supporto LFE per i volanti Conspit, VNM e Simagic Evo. Simagic richiede che Simpro 3.x sia in esecuzione prima dell'avvio di iRacing.",
+        "title": "FFB/input: latenza aptica ridotta e nuovo supporto LFE per i volanti Conspit, VNM e Simagic Evo",
+        "workaround": "Aggiorna il software del produttore, verifica il firmware e i profili LFE, quindi ricontrolla intensità, filtraggio e sincronizzazione prima di una gara ufficiale."
+      },
+      "published_utc": "2026-12-09T22:28:28+00:00",
+      "renova_relevance": 84,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes [2026.12.08.01]",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "ACCESSO A SESSIONI ONLINE CONS",
