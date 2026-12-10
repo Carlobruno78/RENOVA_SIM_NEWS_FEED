@@ -1,7 +1,26 @@
 {
-  "feed_version": 156,
-  "generated_utc": "2026-12-09T22:28:28+00:00",
+  "feed_version": 157,
+  "generated_utc": "2026-12-10T10:52:02+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "en": {
+        "title": "Career Mode: Adaptive AI keeps recalibrating during races and may underestimate the driver’s pace"
+      },
+      "id": "e0912ca1f559abd67bd5a269",
+      "is_integrity": false,
+      "it": {
+        "title": "Modalità Carriera: l'Adaptive AI continua a ricalibrarsi durante le gare e potrebbe sottostimare il passo del pilota"
+      },
+      "published_utc": "2026-12-10T10:52:02+00:00",
+      "renova_relevance": 82,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "v1.5.0.1; Steam Build ID 27233001",

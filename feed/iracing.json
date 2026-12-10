@@ -1,7 +1,43 @@
 {
-  "feed_version": 156,
-  "generated_utc": "2026-12-09T22:28:28+00:00",
+  "feed_version": 157,
+  "generated_utc": "2026-12-10T10:52:02+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "CAREER MODE / GARE AI CON ADAP",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "change_reason": "NEW",
+      "competitive_impact": "PUÒ ALTERARE MATERIA",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: In Adaptive AI races, the difficulty level may continue changing after practice and during the race. Reports describe the AI skill range progressively dropping even while the driver maintains a significant advantage, producing excessively easy races and unrepresentative results.\n\nSymptom: The AI level continues changing during the race; the driver may qualify and win by an abnormal margin even when using a high Adaptive AI setting.\n\nWhat changed: Post-release reports for 2027 Season 1 indicate that the new Adaptive AI may continue calibrating during competitive sessions instead of stabilizing after practice or testing, including cases where the estimated level decreases while the driver is already clearly faster.",
+        "title": "Career Mode: Adaptive AI keeps recalibrating during races and may underestimate the driver’s pace",
+        "workaround": "As a temporary measure, test with Adaptive AI disabled or with a fixed AI level; no official workaround or iRacing confirmation is currently reported."
+      },
+      "id": "e0912ca1f559abd67bd5a269",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "d7d4d6242e777f85aa9e",
+      "it": {
+        "summary": "Impatto RENOVA: Nelle gare con Adaptive AI, il livello di difficoltà potrebbe continuare a cambiare dopo le prove e durante la gara. Le segnalazioni descrivono un calo progressivo dell'intervallo di abilità dell'AI anche mentre il pilota mantiene un vantaggio significativo, producendo gare eccessivamente facili e risultati non rappresentativi.\n\nSintomo: Il livello dell'AI continua a cambiare durante la gara; il pilota può qualificarsi e vincere con un margine anomalo anche utilizzando un'impostazione Adaptive AI elevata.\n\nNovità: Le segnalazioni successive al lancio della 2027 Season 1 indicano che la nuova Adaptive AI potrebbe continuare a calibrarsi durante le sessioni competitive invece di stabilizzarsi dopo le prove o i test, inclusi casi in cui il livello stimato diminuisce mentre il pilota è già chiaramente più veloce.",
+        "title": "Modalità Carriera: l'Adaptive AI continua a ricalibrarsi durante le gare e potrebbe sottostimare il passo del pilota",
+        "workaround": "Come misura temporanea, prova a disattivare l'Adaptive AI o a usare un livello AI fisso; al momento non è riportato alcun workaround ufficiale né alcuna conferma da parte di iRacing."
+      },
+      "published_utc": "2026-12-10T10:52:02+00:00",
+      "renova_relevance": 82,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Thoughts on Career Mode",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ygr2pl/thoughts_on_career_mode_f1_track/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "TUTTE LE SESSIONI CON FFB, HAP",
