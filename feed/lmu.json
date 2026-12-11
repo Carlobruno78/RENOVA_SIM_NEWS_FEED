@@ -1,7 +1,48 @@
 {
-  "feed_version": 157,
-  "generated_utc": "2026-12-10T10:52:02+00:00",
+  "feed_version": 158,
+  "generated_utc": "2026-12-11T21:57:27+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ONLINE, RACECONTROL.GG, RISULT",
+      "build": "1.5",
+      "category": "network/race control/software/telemetry/UI",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO DI ACCESSO I",
+      "confidence": 70,
+      "en": {
+        "summary": "Summary: Material update to the RaceControl service-availability incident: in-game races have been restored, but RaceControl.gg remains unavailable while the database provider completes service recovery and the investigation. The impact concerns web access, data viewing, and the reliability of associated online services.\n\nSymptom: RaceControl.gg is still unavailable; access to in-game races has been restored. The official communication identifies a database issue and an investigation that is still ongoing, with no initial ETA for resolution.\n\nWhat changed: Compared with the previous service-outage state, in-game races have been brought back online in the LMU client. RaceControl.gg and database-dependent services remain degraded or unavailable until the provider fully recovers.",
+        "title": "RaceControl database incident: in-game races restored, RaceControl.gg portal still unavailable",
+        "workaround": "For racing, use the LMU client following the announced restoration. Do not rely on RaceControl.gg as an operational source until the service is declared available again; data, results, or web functions may remain incomplete."
+      },
+      "id": "9f73b58dd725268efdf30b02",
+      "integrity_type": "RaceControl/service availability",
+      "is_integrity": false,
+      "issue_id": "b15790be98d7f76203b3",
+      "it": {
+        "summary": "Impatto RENOVA: Aggiornamento rilevante sull'incidente di disponibilità del servizio RaceControl: le gare in-game sono state ripristinate, ma RaceControl.gg rimane non disponibile mentre il provider del database completa il ripristino del servizio e l'indagine. L'impatto riguarda l'accesso web, la visualizzazione dei dati e l'affidabilità dei servizi online associati.\n\nSintomo: RaceControl.gg è ancora non disponibile; l'accesso alle gare in-game è stato ripristinato. La comunicazione ufficiale identifica un problema al database e un'indagine ancora in corso, senza un ETA iniziale per la risoluzione.\n\nNovità: Rispetto al precedente stato di interruzione del servizio, le gare in-game sono state riportate online nel client LMU. RaceControl.gg e i servizi che dipendono dal database restano degradati o non disponibili finché il provider non completa il ripristino.",
+        "title": "Incidente al database di RaceControl: gare in-game ripristinate, portale RaceControl.gg ancora non disponibile",
+        "workaround": "Per gareggiare, usa il client LMU in base al ripristino annunciato. Non fare affidamento su RaceControl.gg come fonte operativa finché il servizio non sarà dichiarato nuovamente disponibile; dati, risultati o funzioni web potrebbero restare incompleti."
+      },
+      "published_utc": "2026-12-11T21:57:27+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – comunicazione ufficiale ripristino gare e indagine database, riportata su Steam C",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420?l=french"
+        },
+        {
+          "name": "Le Mans Ultimate – aggiornamenti ufficiali sull’incidente database, mirror del profilo ufficiale",
+          "tier": "TECHNICAL",
+          "url": "https://www.sotwe.com/lemansultimate"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "GARE COOPERATIVE/TEAM EVENT, Q",

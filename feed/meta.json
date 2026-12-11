@@ -1,15 +1,15 @@
 {
   "access_control": "none",
   "counts": {
-    "all": 156,
+    "all": 157,
     "iracing": 53,
-    "lmu": 103,
-    "withheld_full": 5,
-    "withheld_protected": 5
+    "lmu": 104,
+    "withheld_full": 6,
+    "withheld_protected": 6
   },
   "environment": "internal-test",
-  "feed_version": 157,
-  "generated_utc": "2026-12-10T10:52:02+00:00",
+  "feed_version": 158,
+  "generated_utc": "2026-12-11T21:57:27+00:00",
   "notes": "Public transport for INTERNAL app validation. PROTECTED items are withheld from this public transport. Paid/restricted content is served only by the RENOVA entitlement backend.",
   "schema_version": 1,
   "simulators": [

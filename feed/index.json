@@ -1,7 +1,26 @@
 {
-  "feed_version": 157,
-  "generated_utc": "2026-12-10T10:52:02+00:00",
+  "feed_version": 158,
+  "generated_utc": "2026-12-11T21:57:27+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "network/race control/software/telemetry/UI",
+      "en": {
+        "title": "RaceControl database incident: in-game races restored, RaceControl.gg portal still unavailable"
+      },
+      "id": "9f73b58dd725268efdf30b02",
+      "is_integrity": false,
+      "it": {
+        "title": "Incidente al database di RaceControl: gare in-game ripristinate, portale RaceControl.gg ancora non disponibile"
+      },
+      "published_utc": "2026-12-11T21:57:27+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2026.12.08.01",
