@@ -1,7 +1,84 @@
 {
-  "feed_version": 158,
-  "generated_utc": "2026-12-11T21:57:27+00:00",
+  "feed_version": 160,
+  "generated_utc": "2026-12-12T00:30:21+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "CAREER MODE / SESSIONI AI",
+      "build": "2026.12.08.01",
+      "category": "software",
+      "change_reason": "NEW",
+      "competitive_impact": "PUÒ IMPEDIRE LA PROS",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A crash during practice may leave the Career Mode session in a locked state. The report indicates that the player cannot rejoin without lowering the season multiplier, potentially losing progress or being forced to alter the career difficulty.\n\nSymptom: After a crash during practice, rejoining the Career Mode session may be prevented by a session lock; the player reportedly has to lower the season multiplier to rejoin.\n\nWhat changed: New community report following the Career Mode release: the session-lock system appears not to handle recovery correctly after a simulator crash.",
+        "title": "Career Mode: a practice-session crash can trigger a session lock that prevents rejoining",
+        "workaround": "The only reported measure is lowering the season multiplier to rejoin; this may alter career progression and should not be considered an official workaround."
+      },
+      "id": "c7520fd1591cbd540927a8ed",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "e8eb98ca4051b5604466",
+      "it": {
+        "summary": "Impatto RENOVA: Un crash durante la pratica può lasciare la sessione della Modalità Carriera in uno stato bloccato. La segnalazione indica che il giocatore non può rientrare senza abbassare il season multiplier, con la possibile perdita di progressi o l'obbligo di modificare la difficoltà della carriera.\n\nSintomo: Dopo un crash durante la pratica, il rientro nella sessione della Modalità Carriera può essere impedito da un blocco della sessione; secondo quanto riportato, il giocatore deve abbassare il season multiplier per rientrare.\n\nNovità: Nuova segnalazione della community successiva al rilascio della Modalità Carriera: il sistema di blocco della sessione sembra non gestire correttamente il ripristino dopo un crash del simulatore.",
+        "title": "Modalità Carriera: un crash durante una sessione di pratica può attivare un blocco della sessione che impedisce il rientro",
+        "workaround": "L'unica misura segnalata è abbassare il season multiplier per rientrare; questo può alterare la progressione della carriera e non dovrebbe essere considerato un workaround ufficiale."
+      },
+      "published_utc": "2026-12-12T00:30:21+00:00",
+      "renova_relevance": 78,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — What does everyone think about career so far?",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yhagze/what_does_everyone_think_about_career_so_far/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE SESSIONI CON DALLARA",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE VARIAZIONE",
+      "confidence": 97,
+      "en": {
+        "summary": "Summary: The revision changes driving feel, weight-transfer response, cornering behavior, and the validity of existing setups. Historical telemetry and driving references may not be comparable without revalidation.\n\nSymptom: The three cars may feel more or less responsive on corner entry, mid-corner, and exit, with changes in load management and setup-adjustment response.\n\nWhat changed: iRacing describes the change as a significant suspension-system update intended to improve weight-transfer response, cornering behavior, and physics feel.",
+        "title": "IL-15, Radical SR10, and Porsche 911 GT3: significant suspension-system and weight-transfer update",
+        "workaround": "Start from updated reference setups, recheck ride height, springs, anti-roll bars, dampers, and differential settings, and compare telemetry only within the new build."
+      },
+      "id": "f6742b2277c2f36d8416efca",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "32b96f4fad27a8b23f48",
+      "it": {
+        "summary": "Impatto RENOVA: La revisione modifica la sensazione di guida, la risposta al trasferimento di carico, il comportamento in curva e la validità dei setup esistenti. La telemetria storica e i riferimenti di guida potrebbero non essere comparabili senza una nuova convalida.\n\nSintomo: Le tre auto possono sembrare più o meno reattive in ingresso curva, a centro curva e in uscita, con cambiamenti nella gestione del carico e nella risposta alle regolazioni del setup.\n\nNovità: iRacing descrive la modifica come un aggiornamento significativo del sistema di sospensioni, pensato per migliorare la risposta al trasferimento di carico, il comportamento in curva e la sensazione della fisica.",
+        "title": "IL-15, Radical SR10 e Porsche 911 GT3: aggiornamento significativo del sistema di sospensioni e del trasferimento di carico",
+        "workaround": "Parti dai setup di riferimento aggiornati, ricontrolla altezza da terra, molle, barre antirollio, ammortizzatori e impostazioni del differenziale e confronta la telemetria solo all'interno della nuova build."
+      },
+      "published_utc": "2026-12-12T00:30:20+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes [2026.12.08.01]",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        },
+        {
+          "name": "iRacing.com — Development Update: Season 1, 2027",
+          "tier": "OFFICIAL",
+          "url": "https://www.iracing.com/iracing-development-update-november-2026/"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "CAREER MODE / GARE AI CON ADAP",
