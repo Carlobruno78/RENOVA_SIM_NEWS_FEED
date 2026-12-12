@@ -1,7 +1,43 @@
 {
-  "feed_version": 160,
-  "generated_utc": "2026-12-12T00:30:21+00:00",
+  "feed_version": 161,
+  "generated_utc": "2026-12-12T11:52:26+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SIM UI; GARE UFFICIALI",
+      "build": "Non indicata",
+      "category": "replay/UI",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE MANCATO AC",
+      "confidence": 58,
+      "en": {
+        "summary": "Summary: It may prevent access to official races: the series list shows entries and a countdown, but the individual race page incorrectly reports that no events are scheduled. The report is not yet corroborated by an official source.\n\nSymptom: After opening an official series from the list, the detail page shows “No scheduled races” even when the main list displays a next-race countdown and the user is eligible.\n\nWhat changed: New report during Week 13 after the 2027 Season 1 release; it is not yet clear whether the issue is caused by schedule data, local cache, or the UI.",
+        "title": "Sim UI: detail page shows “no scheduled races” even though races appear in the series list",
+        "workaround": "A user suggested fully closing the iRacing UI, deleting the local “iracing-electron” and “iRacingUI” folders under %appdata%, and restarting the interface. The workaround is unconfirmed and did not resolve the reported case."
+      },
+      "id": "1af7828655c2599a30016017",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "59d50b1bacb69835d1fd",
+      "it": {
+        "summary": "Impatto RENOVA: Potrebbe impedire l’accesso alle gare ufficiali: l’elenco della serie mostra voci e un conto alla rovescia, ma la pagina della singola gara segnala erroneamente che non sono programmati eventi. La segnalazione non è ancora corroborata da una fonte ufficiale.\n\nSintomo: Dopo aver aperto una serie ufficiale dall’elenco, la pagina dei dettagli mostra “No scheduled races” anche quando l’elenco principale visualizza un conto alla rovescia per la prossima gara e l’utente è idoneo.\n\nNovità: Nuova segnalazione durante la Week 13 dopo il rilascio della Season 1 2027; non è ancora chiaro se il problema sia causato dai dati del calendario, dalla cache locale o dalla UI.",
+        "title": "Sim UI: la pagina dei dettagli mostra “no scheduled races” anche se le gare compaiono nell’elenco della serie",
+        "workaround": "Un utente ha suggerito di chiudere completamente la iRacing UI, eliminare le cartelle locali “iracing-electron” e “iRacingUI” in %appdata% e riavviare l’interfaccia. Il workaround non è confermato e non ha risolto il caso segnalato."
+      },
+      "published_utc": "2026-12-12T11:52:26+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — No scheduled races..",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yiwhcu/no_scheduled_races/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "CAREER MODE / SESSIONI AI",
