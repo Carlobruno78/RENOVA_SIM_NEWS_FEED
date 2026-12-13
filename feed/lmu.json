@@ -1,7 +1,84 @@
 {
-  "feed_version": 161,
-  "generated_utc": "2026-12-12T11:52:26+00:00",
+  "feed_version": 163,
+  "generated_utc": "2026-12-13T19:32:39+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "QUALIFICAZIONE A WATKINS GLEN,",
+      "build": "1.5",
+      "category": "race control/track/online",
+      "change_reason": "NEW",
+      "competitive_impact": "MEDIUM: POSSIBILE AL",
+      "confidence": 55,
+      "en": {
+        "summary": "Summary: This may be a Watkins Glen-specific qualifying issue affecting lap times, starting order, and event validity. The available description does not yet identify whether the mechanism involves RaceControl, session state, or the track itself.\n\nSymptom: The community reports Watkins Glen as \"bugged\" during qualifying, with no further verifiable technical details available in the window.\n\nWhat changed: This is a new report distinct from the known-issue state and published within the mandatory window. For now it is a community early warning rather than a confirmed specific failure.",
+        "title": "Watkins Glen: new report of a broken qualifying session",
+        "workaround": "No documented or confirmed workaround."
+      },
+      "id": "f39f83d3ec8b4ca85ee93b75",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "83e2d4aacc6b3e71a4f7",
+      "it": {
+        "summary": "Impatto RENOVA: Potrebbe trattarsi di un problema delle qualifiche specifico di Watkins Glen che influisce sui tempi sul giro, sull'ordine di partenza e sulla validità dell'evento. La descrizione disponibile non identifica ancora se il meccanismo coinvolga Race Control, lo stato della sessione o il tracciato stesso.\n\nSintomo: La community segnala Watkins Glen come \"bugged\" durante le qualifiche, senza ulteriori dettagli tecnici verificabili disponibili nella finestra considerata.\n\nNovità: Si tratta di una nuova segnalazione distinta dallo stato dei problemi noti e pubblicata entro la finestra obbligatoria. Per ora è un avviso preliminare della community, più che un guasto specifico confermato.",
+        "title": "Watkins Glen: nuova segnalazione di una sessione di qualifiche compromessa",
+        "workaround": "Nessun workaround documentato o confermato."
+      },
+      "published_utc": "2026-12-13T19:32:39+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community — Buged Watkins Glen during Quali",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?goto/post=&id=11233"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "RACECONTROL, ACCOUNT E GARE ON",
+      "build": "1.5",
+      "category": "race control/account/integrity",
+      "change_reason": "NEW",
+      "competitive_impact": "HIGH: RISCHIO DI SOS",
+      "confidence": 70,
+      "en": {
+        "summary": "Summary: The new report strengthens the known problem of sanctions potentially being associated with the wrong event. The risk concerns adjudication, account reputation, and trust in RaceControl; no official verification of the case was found in the window.\n\nSymptom: A user reports receiving a ban or sanction for a race they say they did not participate in.\n\nWhat changed: A new community report appeared in the time window. It concerns a new individual case but is consistent with the same possible sanction-to-event linkage error.",
+        "title": "New confirmation of a sanction linked to a race the driver says they did not participate in",
+        "workaround": "No confirmed workaround. Mitigation requires RaceControl-side verification of participation logs, the linked event, and the evidence behind the decision."
+      },
+      "id": "c59b2f0b30e5a69444e89648",
+      "integrity_type": "Possibile errore di adjudication e collegamento evento-sanzi",
+      "is_integrity": true,
+      "issue_id": "bfcf586237cb54d595e4",
+      "it": {
+        "summary": "Impatto RENOVA: La nuova segnalazione rafforza il problema noto per cui le sanzioni potrebbero essere associate all'evento sbagliato. Il rischio riguarda l'aggiudicazione, la reputazione dell'account e la fiducia in RaceControl; nella finestra temporale non è stata rilevata alcuna verifica ufficiale del caso.\n\nSintomo: Un utente segnala di aver ricevuto una sospensione o una sanzione per una gara alla quale afferma di non aver partecipato.\n\nNovità: Nella finestra temporale è emersa una nuova segnalazione della community. Riguarda un nuovo caso individuale, ma è coerente con il medesimo possibile errore di collegamento tra sanzione ed evento.",
+        "title": "Nuova conferma di una sanzione collegata a una gara alla quale il pilota afferma di non aver partecipato",
+        "workaround": "Nessun workaround confermato. La mitigazione richiede una verifica lato RaceControl dei log di partecipazione, dell'evento collegato e delle prove alla base della decisione."
+      },
+      "published_utc": "2026-12-13T19:32:38+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community — latest community posts and reported wrong-event ban",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php"
+        },
+        {
+          "name": "Le Mans Ultimate Community — RaceControl discussion index",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?location=United+States,+New+York,+10001&misc/location-info="
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "ONLINE, RACECONTROL.GG, RISULT",

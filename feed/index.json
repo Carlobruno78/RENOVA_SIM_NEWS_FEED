@@ -1,7 +1,45 @@
 {
-  "feed_version": 161,
-  "generated_utc": "2026-12-12T11:52:26+00:00",
+  "feed_version": 163,
+  "generated_utc": "2026-12-13T19:32:39+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "race control/track/online",
+      "en": {
+        "title": "Watkins Glen: new report of a broken qualifying session"
+      },
+      "id": "f39f83d3ec8b4ca85ee93b75",
+      "is_integrity": false,
+      "it": {
+        "title": "Watkins Glen: nuova segnalazione di una sessione di qualifiche compromessa"
+      },
+      "published_utc": "2026-12-13T19:32:39+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "race control/account/integrity",
+      "en": {
+        "title": "New confirmation of a sanction linked to a race the driver says they did not participate in"
+      },
+      "id": "c59b2f0b30e5a69444e89648",
+      "is_integrity": true,
+      "it": {
+        "title": "Nuova conferma di una sanzione collegata a una gara alla quale il pilota afferma di non aver partecipato"
+      },
+      "published_utc": "2026-12-13T19:32:38+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",
