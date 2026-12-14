@@ -1,7 +1,26 @@
 {
-  "feed_version": 163,
-  "generated_utc": "2026-12-13T19:32:39+00:00",
+  "feed_version": 164,
+  "generated_utc": "2026-12-14T08:48:41+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Required update; versione esatta non indicata",
+      "category": "software",
+      "en": {
+        "title": "Possible Sim UI launch failure after the required update caused by Windows Security"
+      },
+      "id": "bb016b11089bb010dd278f29",
+      "is_integrity": false,
+      "it": {
+        "title": "Possibile mancato avvio della Sim UI dopo l'aggiornamento richiesto a causa di Windows Security"
+      },
+      "published_utc": "2026-12-14T08:48:41+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "1.5",

@@ -1,7 +1,43 @@
 {
-  "feed_version": 163,
-  "generated_utc": "2026-12-13T19:32:39+00:00",
+  "feed_version": 164,
+  "generated_utc": "2026-12-14T08:48:41+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "AVVIO DELLA SIM UI SU WINDOWS",
+      "build": "Required update; versione esatta non indicata",
+      "category": "software",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPOSSIBILITÀ DI AVV",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Two community reports indicate that, after the required update, the Sim UI may fail to start because Windows Security blocks the executable through Protected Folder Access. iRacing has not confirmed the issue, and it may depend on local security configuration, but it completely prevents access to the simulator.\n\nSymptom: The Sim UI fails to start after installation of the required update; restarting and reinstalling did not resolve the problem in at least one report.\n\nWhat changed: One user identified Windows Security blocking the executable through Protected Folder Access as the cause. Allowing the application from Protection History restored UI startup.",
+        "title": "Possible Sim UI launch failure after the required update caused by Windows Security",
+        "workaround": "Check Windows Security → Protection History for a Protected Folder Access block affecting the Sim UI executable. Allow the application only if the file is recognized and comes from the official iRacing installation; otherwise collect logs and contact support."
+      },
+      "id": "bb016b11089bb010dd278f29",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "210764852caea80fbe7c",
+      "it": {
+        "summary": "Impatto RENOVA: Due segnalazioni della community indicano che, dopo l'aggiornamento richiesto, la Sim UI potrebbe non avviarsi perché Windows Security blocca l'eseguibile tramite Protected Folder Access. iRacing non ha confermato il problema e potrebbe dipendere dalla configurazione di sicurezza locale, ma impedisce completamente l'accesso al simulatore.\n\nSintomo: La Sim UI non si avvia dopo l'installazione dell'aggiornamento richiesto; il riavvio e la reinstallazione non hanno risolto il problema in almeno una segnalazione.\n\nNovità: Un utente ha identificato come causa il blocco dell'eseguibile da parte di Windows Security tramite Protected Folder Access. Consentire l'applicazione da Protection History ha ripristinato l'avvio della UI.",
+        "title": "Possibile mancato avvio della Sim UI dopo l'aggiornamento richiesto a causa di Windows Security",
+        "workaround": "Controlla Windows Security → Protection History per verificare se un blocco di Protected Folder Access interessa l'eseguibile della Sim UI. Consenti l'applicazione solo se il file è riconosciuto e proviene dall'installazione ufficiale di iRacing; in caso contrario, raccogli i log e contatta il supporto."
+      },
+      "published_utc": "2026-12-14T08:48:41+00:00",
+      "renova_relevance": 72,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — UI launch issue",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yji5b2/ui_launch_issue/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SIM UI; GARE UFFICIALI",
