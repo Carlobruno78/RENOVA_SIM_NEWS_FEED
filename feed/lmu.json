@@ -1,7 +1,48 @@
 {
-  "feed_version": 164,
-  "generated_utc": "2026-12-14T08:48:41+00:00",
+  "feed_version": 165,
+  "generated_utc": "2026-12-16T03:02:22+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE ONLINE, RACECONTROL, SESS",
+      "build": "V1.5, previsto per l’8 dicembre 2026",
+      "category": "network/netcode/race control",
+      "change_reason": "BUILD 1.4.2 → 1.5",
+      "competitive_impact": "POTENZIALE RIDUZIONE",
+      "confidence": 96,
+      "en": {
+        "summary": "Summary: V1.5 introduces substantial network-protocol changes intended to reduce the impact of high-latency players and allow reconnection when an individual player’s connection drops. This directly mitigates previously observed phantom collisions, disconnects, and desynchronisation, but the real-world outcome remains to be verified after release.\n\nSymptom: Before release, phantom collisions, disconnects, and desynchronisation remain relevant; the new behaviour is intended to ghost high-latency players and allow rejoining after a temporary connection loss.\n\nWhat changed: The 4 December announcement confirms significant protocol changes: high-latency ghosting and support for reconnecting after the player’s own connection drops. The changes were not yet available during the observed window and are expected with V1.5.",
+        "title": "V1.5: material netcode update with high-latency ghosting and reconnection after a connection drop",
+        "workaround": "Until release, reduce risk with a stable wired connection, avoid competing traffic, and do not assume that reconnection is already available or guaranteed. Re-test the behaviour after installing V1.5."
+      },
+      "id": "952ecd9b02ce11b6711cb257",
+      "integrity_type": "Impatto sul netcode competitivo e sulla validità delle colli",
+      "is_integrity": false,
+      "issue_id": "997c24f0556d64382214",
+      "it": {
+        "summary": "Impatto RENOVA: V1.5 introduce modifiche sostanziali al protocollo di rete, pensate per ridurre l’impatto dei giocatori con alta latenza e consentire la riconnessione quando la connessione di un singolo giocatore cade. Questo mitiga direttamente le collisioni fantasma, le disconnessioni e la desincronizzazione osservate in precedenza, ma il risultato nel mondo reale resta da verificare dopo il rilascio.\n\nSintomo: Prima del rilascio, collisioni fantasma, disconnessioni e desincronizzazione restano rilevanti; il nuovo comportamento è pensato per applicare il ghosting ai giocatori con alta latenza e consentire il rientro dopo una perdita temporanea della connessione.\n\nNovità: L’annuncio del 4 dicembre conferma modifiche significative al protocollo: ghosting per alta latenza e supporto alla riconnessione dopo la caduta della connessione del giocatore stesso. Le modifiche non erano ancora disponibili durante la finestra osservata e sono previste con V1.5.",
+        "title": "V1.5: aggiornamento sostanziale del netcode con ghosting per alta latenza e riconnessione dopo una caduta della connessione",
+        "workaround": "Fino al rilascio, riduci il rischio con una connessione cablata stabile, evita traffico concorrente e non dare per scontato che la riconnessione sia già disponibile o garantita. Verifica di nuovo il comportamento dopo aver installato V1.5."
+      },
+      "published_utc": "2026-12-16T03:02:22+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Racey — Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+          "tier": "TECHNICAL",
+          "url": "https://racey.gg/updates/le-mans-ultimate-le-mans-ultimate-announces-final-us-track-dlc-together-with-new"
+        },
+        {
+          "name": "Studio 397 — Le Mans Ultimate announces final US Track DLC together with new RaceControl.gg",
+          "tier": "OFFICIAL",
+          "url": "https://lemansultimate.com/le-mans-ultimate-announces-final-us-track-dlc-together-with-new-racecontrol-gg"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "QUALIFICAZIONE A WATKINS GLEN,",
