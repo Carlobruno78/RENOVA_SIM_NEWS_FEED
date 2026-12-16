@@ -1,7 +1,45 @@
 {
-  "feed_version": 166,
-  "generated_utc": "2026-12-16T04:52:54+00:00",
+  "feed_version": 168,
+  "generated_utc": "2026-12-16T14:17:41+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "LMU V1.5; FFB-HUB 0.8.255",
+      "category": "FFB/input/hardware/software",
+      "en": {
+        "title": "FFB-HUB 0.8.255 adds targeted mitigation for graininess, jolts and inconsistent FFB after V1.5"
+      },
+      "id": "4819516f18bcb41480676ec8",
+      "is_integrity": false,
+      "it": {
+        "title": "FFB-HUB 0.8.255 aggiunge una mitigazione mirata per granulosità, scossoni e FFB incoerente dopo V1.5"
+      },
+      "published_utc": "2026-12-16T14:17:41+00:00",
+      "renova_relevance": 87,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "RaceControl / forum infrastructure; game build not indicated",
+      "category": "security/account/integrity/anti-cheat",
+      "en": {
+        "title": "New LMU impersonation and phishing campaign through emails and forum messages"
+      },
+      "id": "558aef2a805d981367d4fb74",
+      "is_integrity": true,
+      "it": {
+        "title": "Nuova campagna di impersonificazione e phishing di LMU tramite email e messaggi sul forum"
+      },
+      "published_utc": "2026-12-16T14:17:40+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2026.12.08.01",

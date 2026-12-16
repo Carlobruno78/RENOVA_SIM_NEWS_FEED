@@ -1,7 +1,84 @@
 {
-  "feed_version": 166,
-  "generated_utc": "2026-12-16T04:52:54+00:00",
+  "feed_version": 168,
+  "generated_utc": "2026-12-16T14:17:41+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GUIDA OFFLINE E ONLINE; WHEELB",
+      "build": "LMU V1.5; FFB-HUB 0.8.255",
+      "category": "FFB/input/hardware/software",
+      "change_reason": "STATUS INVESTIGATING → WORKAROUND",
+      "competitive_impact": "PERDITA O ALTERAZION",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The FFB-HUB/LMUFFB update confirms that, in the LMU V1.5 ecosystem, 400 Hz graininess, sudden jolts at low speed or while reversing, and car-to-car force-strength differences remain relevant. The release does not prove a new game regression, but it provides a concrete mitigation for the already tracked FFB issue.\n\nSymptom: With some wheelbases, FFB can feel grainy at 400 Hz, produce sudden jolts at low speed or while reversing, and have inconsistent strength when switching between cars.\n\nWhat changed: On 14 December 2026, FFB-HUB 0.8.255 added an LMU “Clear Cues All-Round” profile, fixed 400 Hz graininess, introduced protections against sudden jolts, improved cross-car normalization, and added smoothing, kerb-softening and clipping-warning features.",
+        "title": "FFB-HUB 0.8.255 adds targeted mitigation for graininess, jolts and inconsistent FFB after V1.5",
+        "workaround": "Update FFB-HUB/LMUFFB to version 0.8.255 and try the LMU “Clear Cues All-Round” profile. If graininess persists, use Steering Force Response set to Responsive and, if needed, Grain Smoothing; enable Kerb Softening to reduce kerb jolts. Also check clipping and reduce gain if the wheel oscillates."
+      },
+      "id": "4819516f18bcb41480676ec8",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "4e78477b835cc28bf569",
+      "it": {
+        "summary": "Impatto RENOVA: L'aggiornamento di FFB-HUB/LMUFFB conferma che, nell'ecosistema LMU V1.5, la granulosità a 400 Hz, gli scossoni improvvisi a bassa velocità o durante la retromarcia e le differenze nell'intensità delle forze tra un'auto e l'altra restano aspetti rilevanti. La release non dimostra una nuova regressione del gioco, ma fornisce una mitigazione concreta per il problema FFB già tracciato.\n\nSintomo: Con alcune wheelbase, il FFB può risultare granuloso a 400 Hz, produrre scossoni improvvisi a bassa velocità o durante la retromarcia e avere un'intensità incoerente passando da un'auto all'altra.\n\nNovità: Il 14 dicembre 2026, FFB-HUB 0.8.255 ha aggiunto un profilo LMU “Clear Cues All-Round”, corretto la granulosità a 400 Hz, introdotto protezioni contro gli scossoni improvvisi, migliorato la normalizzazione tra auto diverse e aggiunto funzioni di smoothing, attenuazione dei cordoli e avviso di clipping.",
+        "title": "FFB-HUB 0.8.255 aggiunge una mitigazione mirata per granulosità, scossoni e FFB incoerente dopo V1.5",
+        "workaround": "Aggiorna FFB-HUB/LMUFFB alla versione 0.8.255 e prova il profilo LMU “Clear Cues All-Round”. Se la granulosità persiste, usa Steering Force Response impostato su Responsive e, se necessario, Grain Smoothing; abilita Kerb Softening per ridurre gli scossoni sui cordoli. Controlla anche il clipping e riduci il gain se il volante oscilla."
+      },
+      "published_utc": "2026-12-16T14:17:41+00:00",
+      "renova_relevance": 87,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "GitHub – LMUFFB / FFB-HUB v0.8.255",
+          "tier": "TECHNICAL",
+          "url": "https://github.com/coasting-nc/LMUFFB/releases"
+        }
+      ],
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ACCOUNT, RACECONTROL, FORUM E",
+      "build": "RaceControl / forum infrastructure; game build not indicated",
+      "category": "security/account/integrity/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "NESSUN IMPATTO DIRET",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Risk of compromise of LMU, Steam or RaceControl accounts, including theft of credentials, 2FA codes and payment details. The campaign uses fake rewards and apparently official profiles; it is not a game vulnerability or a new in-race cheat, but it is an active threat to account and online-service integrity.\n\nSymptom: Users are receiving emails impersonating official Le Mans Ultimate communications and inviting them to click to claim a reward. The forum also reported a fake profile contacting users while pretending to be an administrator and offering an iPad.\n\nWhat changed: On 15 December 2026, Studio 397 confirmed an ongoing scam-email campaign and reiterated that genuine rewards are communicated only through RaceControl or the game. During the same period, the forum disabled private messaging, blocked names using the “administrator_####” pattern and marked the involved accounts as scammers.",
+        "title": "New LMU impersonation and phishing campaign through emails and forum messages",
+        "workaround": "Do not click links, reply, or provide passwords, 2FA codes or payment details. Verify the sender’s full address and check rewards and communications directly in RaceControl or in-game. Report the messages as phishing and delete them; if credentials were entered, change the password immediately, enable 2FA and contact the bank if payment information was shared."
+      },
+      "id": "558aef2a805d981367d4fb74",
+      "integrity_type": "Account security / phishing / impersonation",
+      "is_integrity": true,
+      "issue_id": "426f9dfd87cdd26f412c",
+      "it": {
+        "summary": "Impatto RENOVA: Rischio di compromissione degli account LMU, Steam o RaceControl, incluso il furto di credenziali, codici 2FA e dettagli di pagamento. La campagna usa false ricompense e profili apparentemente ufficiali; non è una vulnerabilità del gioco né un nuovo cheat in gara, ma rappresenta una minaccia attiva per l’integrità degli account e dei servizi online.\n\nSintomo: Gli utenti stanno ricevendo email che impersonano le comunicazioni ufficiali di Le Mans Ultimate e li invitano a cliccare per riscattare una ricompensa. Sul forum è stato inoltre segnalato un profilo falso che contatta gli utenti fingendosi un amministratore e offrendo un iPad.\n\nNovità: Il 15 dicembre 2026, Studio 397 ha confermato una campagna di email truffaldine in corso e ha ribadito che le ricompense autentiche vengono comunicate solo tramite RaceControl o il gioco. Nello stesso periodo, il forum ha disabilitato i messaggi privati, bloccato i nomi che usano il pattern “administrator_####” e contrassegnato gli account coinvolti come truffatori.",
+        "title": "Nuova campagna di impersonificazione e phishing di LMU tramite email e messaggi sul forum",
+        "workaround": "Non cliccare sui link, non rispondere e non fornire password, codici 2FA o dettagli di pagamento. Verifica l’indirizzo completo del mittente e controlla ricompense e comunicazioni direttamente in RaceControl o nel gioco. Segnala i messaggi come phishing ed eliminali; se sono state inserite credenziali, cambia immediatamente la password, abilita 2FA e contatta la banca se sono state condivise informazioni di pagamento."
+      },
+      "published_utc": "2026-12-16T14:17:40+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – Community Update: Phishing Emails",
+          "tier": "OFFICIAL",
+          "url": "https://lemansultimate.com/community-update-phishing-emails/"
+        },
+        {
+          "name": "Le Mans Ultimate Community – iPad Scam",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/ipad-scam.19851/="
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "GARE ONLINE, RACECONTROL, SESS",
