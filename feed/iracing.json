@@ -1,7 +1,53 @@
 {
-  "feed_version": 165,
-  "generated_utc": "2026-12-16T03:02:22+00:00",
+  "feed_version": 166,
+  "generated_utc": "2026-12-16T04:52:54+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI ONLINE E UFFICIALI; P",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILI LAG, INPUT",
+      "confidence": 82,
+      "en": {
+        "summary": "Summary: After the 2027 Season 1 update, using native pedal haptics and, according to some reports, 360 Hz LFE on certain devices can make the simulator effectively unplayable. The high CPU load may produce severe stutter, packet-loss warnings, lag even while stationary, abnormal wheel vibrations, and USB peripheral disconnects or reconnects. This is particularly relevant because it can compromise an official session without an obvious frame-rate drop.\n\nSymptom: CPU usage reaches 100% or shows a red CPU indicator during online sessions, with severe stuttering despite high FPS, apparent packet loss, lag while stationary, random wheel vibrations, and possible USB peripheral disconnects. Reports mention Simagic P-HPR hardware and VNM wheelbases after the new season’s haptics/LFE support was introduced.\n\nWhat changed: Reports appeared or intensified after support for the Simagic P-HPR GT and the new 2027 Season 1 haptics/LFE features were released. In some cases, disabling native pedal haptics removes the overload; for VNM wheelbases, the new LFE/360 Hz path is also reported as a possible trigger. The causal relationship is still based on community reports and is not confirmed by a public technical statement from iRacing.",
+        "title": "2027 Season 1: native pedal haptics and 360 Hz LFE can saturate the CPU, causing stutter, packet loss, and USB disconnects",
+        "workaround": "Disable the \"Pedals Haptics\"/\"Vibrate Pedals\" option in iRacing. If needed, manage haptic effects through SimPro Manager, MAIRA, or SimHub. For VNM wheelbases or devices affected by 360 Hz LFE, temporarily consider disabling the LFE/360 Hz features until an official fix is available."
+      },
+      "id": "3f31d3109fcdf5fe50ace2cb",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "0020a880e6bb7fc4a58b",
+      "it": {
+        "summary": "Impatto RENOVA: Dopo l'aggiornamento della Stagione 1 del 2027, l'uso degli haptics nativi dei pedali e, secondo alcune segnalazioni, di LFE a 360 Hz su determinati dispositivi può rendere il simulatore di fatto ingiocabile. L'elevato carico sulla CPU può produrre stutter gravi, avvisi di packet loss, lag anche da fermi, vibrazioni anomale del volante e disconnessioni o riconnessioni delle periferiche USB. Questo è particolarmente rilevante perché può compromettere una sessione ufficiale senza un evidente calo del frame rate.\n\nSintomo: L'utilizzo della CPU raggiunge il 100% oppure mostra un indicatore CPU rosso durante le sessioni online, con stutter grave nonostante FPS elevati, packet loss apparente, lag da fermi, vibrazioni casuali del volante e possibili disconnessioni delle periferiche USB. Le segnalazioni citano hardware Simagic P-HPR e wheelbase VNM dopo l'introduzione del supporto haptics/LFE della nuova stagione.\n\nNovità: Le segnalazioni sono comparse o si sono intensificate dopo il rilascio del supporto per Simagic P-HPR GT e delle nuove funzionalità haptics/LFE della Stagione 1 del 2027. In alcuni casi, disattivare gli haptics nativi dei pedali elimina il sovraccarico; per le wheelbase VNM, anche il nuovo percorso LFE a 360 Hz è segnalato come possibile fattore scatenante. Il rapporto causale si basa ancora sulle segnalazioni della comunità e non è confermato da una dichiarazione tecnica pubblica di iRacing.",
+        "title": "Stagione 1 del 2027: gli haptics nativi dei pedali e LFE a 360 Hz possono saturare la CPU, causando stutter, packet loss e disconnessioni USB",
+        "workaround": "Disattiva l'opzione \"Pedals Haptics\"/\"Vibrate Pedals\" in iRacing. Se necessario, gestisci gli effetti haptics tramite SimPro Manager, MAIRA o SimHub. Per le wheelbase VNM o i dispositivi interessati da LFE a 360 Hz, valuta temporaneamente di disattivare le funzionalità LFE a 360 Hz finché non sarà disponibile una correzione ufficiale."
+      },
+      "published_utc": "2026-12-16T04:52:54+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing 2027 Season 1 Initial Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        },
+        {
+          "name": "Reddit r/iRacing – FIX FOUND: Severe CPU lag, packet loss and stuttering since 2027 Season 1 update",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yj5fka/fix_found_severe_cpu_lag_packet_loss_and/"
+        },
+        {
+          "name": "Reddit r/iRacing – CPU Usage maxed out",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yivx8d/cpu_usage_maxed_out/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AVVIO DELLA SIM UI SU WINDOWS",
