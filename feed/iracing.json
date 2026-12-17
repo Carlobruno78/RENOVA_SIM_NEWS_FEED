@@ -1,7 +1,48 @@
 {
-  "feed_version": 170,
-  "generated_utc": "2026-12-17T16:31:24+00:00",
+  "feed_version": 171,
+  "generated_utc": "2026-12-17T19:21:13+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SIMULATOR SESSIONS USING MOZA",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE PERDITA DI",
+      "confidence": 64,
+      "en": {
+        "summary": "Summary: The reports suggest a possible regression or compatibility issue in the FFB/LFE integration introduced with 2027 Season 1. The problem may alter steering feel, require recalibration each session, and, in the Simagic case, cause the wheel base to steer on its own when the simulator starts.\n\nSymptom: With the Moza R9, force feedback is described as inconsistent and requiring adjustment every session. Another report states that a Simagic Alpha Evo vibrates and turns left on its own when iRacing starts.\n\nWhat changed: During the monitoring window, new reports linked the symptoms to Season 1 LFE/FFB handling, in addition to earlier reports concerning the newly supported device effects. The issue remains unofficially confirmed.",
+        "title": "New reports of abnormal FFB behavior on Moza and Simagic Evo after 2027 Season 1",
+        "workaround": "Check device firmware and profiles, ensure that the correct preset is loaded, and temporarily test with LFE or iRacing-native FFB effects disabled. For Simagic, use caution when testing workarounds that move effect management to SimPro Manager or other external software."
+      },
+      "id": "058b975fe68aebf55e23fce8",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "45e0416f896631fef20d",
+      "it": {
+        "summary": "Impatto RENOVA: Le segnalazioni suggeriscono una possibile regressione o un problema di compatibilità nell'integrazione FFB/LFE introdotta con la Season 1 del 2027. Il problema potrebbe alterare la sensazione dello sterzo, richiedere una ricalibrazione a ogni sessione e, nel caso di Simagic, far sterzare autonomamente la wheelbase all'avvio del simulatore.\n\nSintomo: Con il Moza R9, il force feedback viene descritto come incoerente e tale da richiedere una regolazione a ogni sessione. Un'altra segnalazione afferma che un Simagic Alpha Evo vibra e gira a sinistra da solo quando si avvia iRacing.\n\nNovità: Durante la finestra di monitoraggio, nuove segnalazioni hanno collegato i sintomi alla gestione LFE/FFB della Season 1, oltre alle precedenti segnalazioni relative agli effetti del dispositivo appena supportati. Il problema rimane confermato solo in modo non ufficiale.",
+        "title": "Nuove segnalazioni di comportamento anomalo dell'FFB su Moza e Simagic Evo dopo la Season 1 del 2027",
+        "workaround": "Controlla il firmware e i profili del dispositivo, assicurati che sia caricato il preset corretto e prova temporaneamente con LFE o con gli effetti FFB nativi di iRacing disabilitati. Per Simagic, usa cautela nel testare soluzioni temporanee che spostano la gestione degli effetti su SimPro Manager o su altro software esterno."
+      },
+      "published_utc": "2026-12-17T19:21:13+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — FFB adjustment required every session on Moza R9",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ymqwu/since_the_last_update_it_feels_like_my_ffb_is/"
+        },
+        {
+          "name": "Reddit r/Simagic — Evo Pro FFB behavior after iRacing update",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/Simagic/comments/1ykhdji/evo_pro_feels_awful_after_iracing_update/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI ONLINE, VR E TRIPLO M",
