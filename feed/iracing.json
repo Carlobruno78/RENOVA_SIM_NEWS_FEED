@@ -1,7 +1,48 @@
 {
-  "feed_version": 169,
-  "generated_utc": "2026-12-17T09:43:05+00:00",
+  "feed_version": 170,
+  "generated_utc": "2026-12-17T16:31:24+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI ONLINE, VR E TRIPLO M",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "PUÒ CAUSARE STUTTER,",
+      "confidence": 70,
+      "en": {
+        "summary": "Summary: New community confirmations link the issue introduced after build 2026.12.08.01 to native pedal haptics and, in some cases, the new Simagic wheel LFE. Reports include CPU saturation, packet-loss warnings, severe stuttering even while stationary in the pits, and abnormal wheel oscillation or road noise. The most consistent workaround is to disable iRacing-managed haptics/LFE and let SimPro Manager handle the effects; for Simagic wheels, loadSimagicWheelAPI=0 was also reported as a workaround.\n\nSymptom: After the update, the simulator may become unplayable despite high FPS, with CPU saturation, stuttering, packet-loss warnings, and lag even while stationary in the pits. Simagic Evo users also reported violent oscillation on straights and noisier or irregular FFB.\n\nWhat changed: During the observation window, a reproducible workaround was confirmed: disable native pedal haptics in iRacing and use SimPro Manager instead. A possible separate interaction with the new Simagic wheel LFE was also reported, with some users resolving it by disabling iRacing’s Simagic API.",
+        "title": "Native pedal haptics/LFE linked to CPU saturation, stuttering, and packet loss; effective Simagic workaround confirmed",
+        "workaround": "Disable iRacing-managed pedal haptics and wheel LFE, then use SimPro Manager for haptic effects. If oscillation or abnormal FFB persists on Simagic wheels, some users reported improvement after setting loadSimagicWheelAPI=0 in app.ini. Test the configuration carefully before entering an official race."
+      },
+      "id": "7e01d6acd05fe5b101fbbbc0",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "0020a880e6bb7fc4a58b",
+      "it": {
+        "summary": "Impatto RENOVA: Nuove conferme della community collegano il problema introdotto dopo la build 2026.12.08.01 agli haptics nativi dei pedali e, in alcuni casi, al nuovo LFE del volante Simagic. Le segnalazioni includono saturazione della CPU, avvisi di packet loss, stuttering grave anche da fermi ai box e oscillazioni anomale del volante o rumore della strada anomalo. La soluzione alternativa più coerente consiste nel disattivare gli haptics/LFE gestiti da iRacing e nel lasciare che SimPro Manager gestisca gli effetti; per i volanti Simagic è stato inoltre segnalato come workaround loadSimagicWheelAPI=0.\n\nSintomo: Dopo l'aggiornamento, il simulatore può diventare ingiocabile nonostante FPS elevati, con saturazione della CPU, stuttering, avvisi di packet loss e lag anche da fermi ai box. Gli utenti Simagic Evo hanno inoltre segnalato oscillazioni violente sui rettilinei e un FFB più rumoroso o irregolare.\n\nNovità: Durante la finestra di osservazione è stata confermata una soluzione alternativa riproducibile: disattivare gli haptics nativi dei pedali in iRacing e usare invece SimPro Manager. È stata inoltre segnalata una possibile interazione separata con il nuovo LFE del volante Simagic, che alcuni utenti hanno risolto disattivando l'API Simagic di iRacing.",
+        "title": "Haptics nativi di pedali/LFE collegati a saturazione della CPU, stuttering e packet loss; confermata un'efficace soluzione alternativa per Simagic",
+        "workaround": "Disattiva gli haptics dei pedali e il LFE del volante gestiti da iRacing, quindi usa SimPro Manager per gli effetti haptics. Se oscillazioni o FFB anomalo persistono sui volanti Simagic, alcuni utenti hanno segnalato miglioramenti dopo aver impostato loadSimagicWheelAPI=0 in app.ini. Verifica attentamente la configurazione prima di entrare in una gara ufficiale."
+      },
+      "published_utc": "2026-12-17T16:31:24+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Simagic haptics: CPU lag, packet loss and stuttering workaround",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yj5fka/fix_found_severe_cpu_lag_packet_loss_and/"
+        },
+        {
+          "name": "Reddit r/Simagic — Evo Pro FFB oscillation after iRacing update",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/Simagic/comments/1ykhdji/evo_pro_feels_awful_after_iracing_update/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI ONLINE E UFFICIALI; P",

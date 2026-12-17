@@ -1,7 +1,26 @@
 {
-  "feed_version": 169,
-  "generated_utc": "2026-12-17T09:43:05+00:00",
+  "feed_version": 170,
+  "generated_utc": "2026-12-17T16:31:24+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "en": {
+        "title": "Native pedal haptics/LFE linked to CPU saturation, stuttering, and packet loss; effective Simagic workaround confirmed"
+      },
+      "id": "7e01d6acd05fe5b101fbbbc0",
+      "is_integrity": false,
+      "it": {
+        "title": "Haptics nativi di pedali/LFE collegati a saturazione della CPU, stuttering e packet loss; confermata un'efficace soluzione alternativa per Simagic"
+      },
+      "published_utc": "2026-12-17T16:31:24+00:00",
+      "renova_relevance": 96,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "1.5",
