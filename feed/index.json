@@ -1,7 +1,26 @@
 {
-  "feed_version": 168,
-  "generated_utc": "2026-12-16T14:17:41+00:00",
+  "feed_version": 169,
+  "generated_utc": "2026-12-17T09:43:05+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "1.5",
+      "category": "network/netcode/race control",
+      "en": {
+        "title": "V1.5: high-latency ghosting and automatic reconnection to online sessions"
+      },
+      "id": "1a15cd17e0a7918323bfef43",
+      "is_integrity": false,
+      "it": {
+        "title": "V1.5: ghosting ad alta latenza e riconnessione automatica alle sessioni online"
+      },
+      "published_utc": "2026-12-17T09:43:05+00:00",
+      "renova_relevance": 98,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "LMU V1.5; FFB-HUB 0.8.255",

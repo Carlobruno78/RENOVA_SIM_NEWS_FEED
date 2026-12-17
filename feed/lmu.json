@@ -1,7 +1,48 @@
 {
-  "feed_version": 168,
-  "generated_utc": "2026-12-16T14:17:41+00:00",
+  "feed_version": 169,
+  "generated_utc": "2026-12-17T09:43:05+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE ONLINE, LOBBY OSPITATI, S",
+      "build": "1.5",
+      "category": "network/netcode/race control",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "POTENZIALE RIDUZIONE",
+      "confidence": 97,
+      "en": {
+        "summary": "Summary: V1.5 makes the announced netcode change operational: high-latency clients are shown as ghost cars instead of being hidden, while a lost or interrupted connection can trigger automatic reconnection. The remaining competitive risk concerns real-world validation of phantom collisions, desynchronisation and mid-race rejoining in official events.\n\nSymptom: With high latency, vehicles are displayed in ghost mode with proximity transitions; if the network connection is lost, the game automatically attempts to reconnect to the online session. The notes also mention fixes for some server-join failures and crashes in hosted lobbies or practice servers.\n\nWhat changed: The V1.5 release notes published on December 7, 2026 confirm the transition from hiding high-latency cars to displaying them as ghost cars, together with automatic reconnection to online sessions.",
+        "title": "V1.5: high-latency ghosting and automatic reconnection to online sessions",
+        "workaround": "No specific workaround is provided. For official races, validate behaviour after the update before considering phantom-collision or desynchronisation issues resolved."
+      },
+      "id": "1a15cd17e0a7918323bfef43",
+      "integrity_type": "Impatto sul netcode competitivo; mitigazione ufficiale del r",
+      "is_integrity": false,
+      "issue_id": "997c24f0556d64382214",
+      "it": {
+        "summary": "Impatto RENOVA: V1.5 rende operativo il cambiamento al netcode annunciato: i client ad alta latenza vengono mostrati come ghost car invece di essere nascosti, mentre una connessione persa o interrotta può attivare la riconnessione automatica. Il rischio competitivo residuo riguarda la validazione in condizioni reali di collisioni fantasma, desincronizzazione e rientro a gara in corso negli eventi ufficiali.\n\nSintomo: Con latenza elevata, i veicoli vengono visualizzati in modalità ghost con transizioni di prossimità; se la connessione di rete viene persa, il gioco tenta automaticamente di riconnettersi alla sessione online. Le note menzionano anche correzioni per alcuni errori di accesso ai server e per crash nelle lobby ospitate o nei server di pratica.\n\nNovità: Le note di rilascio di V1.5, pubblicate il 7 dicembre 2026, confermano il passaggio dal nascondere le auto ad alta latenza al mostrarle come ghost car, insieme alla riconnessione automatica alle sessioni online.",
+        "title": "V1.5: ghosting ad alta latenza e riconnessione automatica alle sessioni online",
+        "workaround": "Non viene fornito alcun workaround specifico. Per le gare ufficiali, convalidare il comportamento dopo l'aggiornamento prima di considerare risolti i problemi di collisioni fantasma o desincronizzazione."
+      },
+      "published_utc": "2026-12-17T09:43:05+00:00",
+      "renova_relevance": 98,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Traxion – Le Mans Ultimate V1.5 patch notes",
+          "tier": "TECHNICAL",
+          "url": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/"
+        },
+        {
+          "name": "Le Mans Ultimate – annuncio V1.5",
+          "tier": "OFFICIAL",
+          "url": "https://lemansultimate.com/le-mans-ultimate-announces-final-us-track-dlc-together-with-new-racecontrol-gg/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "GUIDA OFFLINE E ONLINE; WHEELB",
