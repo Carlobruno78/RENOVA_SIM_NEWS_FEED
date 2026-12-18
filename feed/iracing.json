@@ -1,7 +1,192 @@
 {
-  "feed_version": 171,
-  "generated_utc": "2026-12-17T19:21:13+00:00",
+  "feed_version": 176,
+  "generated_utc": "2026-12-18T12:36:38+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE ONLINE CON LAMBORGHINI TE",
+      "build": "2026.12.16.02",
+      "category": "setup/physics",
+      "change_reason": "NEW",
+      "competitive_impact": "ALTERAZIONE DEI TEMP",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Removes a material pit-stop timing discrepancy: refueling was too slow under most regulation sets and too fast under NEC regulations.\n\nSymptom: The Lamborghini Temerario GT3 refueling rate did not match the regulations: slightly too slow in most cases and slightly too fast under NEC regulations.\n\nWhat changed: Patch 1 adjusts the refueling rate to match the different regulation sets.",
+        "title": "Patch 1: Lamborghini Temerario GT3 refueling-rate mismatch fixed",
+        "workaround": "Update to build 2026.12.16.02 and recalculate pit-stop times and fuel strategies."
+      },
+      "id": "f07ba64bb00323c804eaeee9",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "729ebb15dcd1d15484cb",
+      "it": {
+        "summary": "Impatto RENOVA: Elimina una discrepanza significativa nei tempi dei pit stop: il rifornimento era troppo lento nella maggior parte dei set di regolamenti e troppo veloce con i regolamenti NEC.\n\nSintomo: La velocità di rifornimento della Lamborghini Temerario GT3 non corrispondeva ai regolamenti: leggermente troppo lenta nella maggior parte dei casi e leggermente troppo veloce con i regolamenti NEC.\n\nNovità: Patch 1 regola la velocità di rifornimento per allinearla ai diversi set di regolamenti.",
+        "title": "Patch 1: corretto il disallineamento della velocità di rifornimento della Lamborghini Temerario GT3",
+        "workaround": "Aggiorna alla build 2026.12.16.02 e ricalcola i tempi dei pit stop e le strategie di carburante."
+      },
+      "published_utc": "2026-12-18T12:36:38+00:00",
+      "renova_relevance": 76,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Patch 1 Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180148-2027-season-1-patch-1-release-notes-2026-12-16-02-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI CON VNM WHEEL LFE ATT",
+      "build": "2026.12.16.02",
+      "category": "FFB/input",
+      "change_reason": "EXPLOITABILITY NESSUN EXPLOIT CONFE → CONFIRMED",
+      "competitive_impact": "FEEDBACK APTICO RITA",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Improves the responsiveness of LFE effects on the VNM Wheel and may reduce the perceived delay introduced with Season 1 LFE support.\n\nSymptom: VNM Wheel LFE effects could respond with delay or fail to align consistently with the simulated physical event.\n\nWhat changed: Patch 1 fixes the response time of VNM Wheel LFE effects.",
+        "title": "Patch 1: VNM Wheel LFE effect response time fixed",
+        "workaround": "Update to build 2026.12.16.02 and recheck LFE levels after updating."
+      },
+      "id": "0b95e2d916b523985dcf3106",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "78987f6feb94a6d527cc",
+      "it": {
+        "summary": "Impatto RENOVA: Migliora la reattività degli effetti LFE sul VNM Wheel e può ridurre il ritardo percepito introdotto con il supporto LFE della Season 1.\n\nSintomo: Gli effetti LFE del VNM Wheel potevano rispondere con ritardo o non allinearsi in modo coerente all'evento fisico simulato.\n\nNovità: Patch 1 corregge il tempo di risposta degli effetti LFE del VNM Wheel.",
+        "title": "Patch 1: corretto il tempo di risposta degli effetti LFE del VNM Wheel",
+        "workaround": "Aggiorna alla build 2026.12.16.02 e ricontrolla i livelli LFE dopo l'aggiornamento."
+      },
+      "published_utc": "2026-12-18T12:36:38+00:00",
+      "renova_relevance": 80,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Patch 1 Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180148-2027-season-1-patch-1-release-notes-2026-12-16-02-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SCHIERAMENTO DELLE SESSIONI ON",
+      "build": "2026.12.16.02",
+      "category": "replay/UI",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE MANCATO SC",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Removes an incorrect UI indication during the grid phase, reducing the risk of delays, missed gridding, or operational decisions based on nonexistent remaining time.\n\nSymptom: The grid countdown could incorrectly indicate that unlimited time was available to grid.\n\nWhat changed: Patch 1 fixes the display of the remaining time on the gridding screen.",
+        "title": "Patch 1: grid countdown incorrectly showing unlimited time fixed",
+        "workaround": "Update to build 2026.12.16.02 and treat the session or server time limit as authoritative when the UI appears inconsistent."
+      },
+      "id": "7f108107659d76f7e117d68a",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "c02f634817a9af23e18d",
+      "it": {
+        "summary": "Impatto RENOVA: Rimuove un'indicazione errata nell'interfaccia utente durante la fase di griglia, riducendo il rischio di ritardi, mancato schieramento in griglia o decisioni operative basate su un tempo residuo inesistente.\n\nSintomo: Il conto alla rovescia della griglia poteva indicare erroneamente che fosse disponibile tempo illimitato per schierarsi in griglia.\n\nNovità: Patch 1 corregge la visualizzazione del tempo rimanente nella schermata di schieramento in griglia.",
+        "title": "Patch 1: corretto il conto alla rovescia della griglia che mostrava erroneamente tempo illimitato",
+        "workaround": "Aggiorna alla build 2026.12.16.02 e considera autorevole il limite di tempo della sessione o del server quando l'interfaccia utente appare incoerente."
+      },
+      "published_utc": "2026-12-18T12:36:37+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Patch 1 Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180148-2027-season-1-patch-1-release-notes-2026-12-16-02-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ANALISI TELEMETRY E GRAFICO DA",
+      "build": "2026.12.16.02",
+      "category": "telemetry",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE PERDITA DE",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Reduces the risk of the telemetry graph crashing when brake data is incomplete or not aligned with the ABS series.\n\nSymptom: The telemetry graph could crash when the brake series was empty or shorter than the ABS series.\n\nWhat changed: Patch 1 fixes handling of misaligned telemetry series in the brake and ABS graph.",
+        "title": "Patch 1: telemetry graph crash with empty or shorter brake series fixed",
+        "workaround": "Update to build 2026.12.16.02. Until then, avoid opening the affected graph with incomplete telemetry logs or validate the files before analysis."
+      },
+      "id": "a9c346ebf6bbc348182ea073",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "96530351bb4156eae62e",
+      "it": {
+        "summary": "Impatto RENOVA: Riduce il rischio di crash del grafico della telemetria quando i dati dei freni sono incompleti o non allineati con la serie ABS.\n\nSintomo: Il grafico della telemetria poteva andare in crash quando la serie freni era vuota o più corta della serie ABS.\n\nNovità: Patch 1 corregge la gestione delle serie di telemetria non allineate nel grafico freni e ABS.",
+        "title": "Patch 1: corretto il crash del grafico della telemetria con serie freni vuota o più corta",
+        "workaround": "Aggiorna alla build 2026.12.16.02. Fino ad allora, evita di aprire il grafico interessato con log di telemetria incompleti oppure convalida i file prima dell'analisi."
+      },
+      "published_utc": "2026-12-18T12:36:36+00:00",
+      "renova_relevance": 82,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Patch 1 Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180148-2027-season-1-patch-1-release-notes-2026-12-16-02-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI ONLINE E OFFLINE CON",
+      "build": "2026.12.16.02",
+      "category": "FFB/input",
+      "change_reason": "EXPLOITABILITY REPORTED → CONFIRMED",
+      "competitive_impact": "POSSIBILI STUTTER, P",
+      "confidence": 99,
+      "en": {
+        "summary": "Summary: Mitigates the issue previously associated with native pedal haptics: lower CPU load should reduce the risk of stutter, renderer saturation, packet loss, and instability during sessions.\n\nSymptom: With Simagic P-HPR and P-HPR GT devices enabled, some users observed abnormal CPU load, stutter, and possible knock-on effects on rendering and networking.\n\nWhat changed: Patch 1 optimizes the code controlling Simagic pedal reactors and greatly reduces their CPU usage.",
+        "title": "Patch 1: Simagic pedal-reactor CPU usage greatly reduced",
+        "workaround": "Update to build 2026.12.16.02. Before updating, temporarily disable native haptics or reduce competing SimHub/LFE effects if stutter or CPU saturation occurs."
+      },
+      "id": "7fa9c258f0b7b8de911dc419",
+      "integrity_type": "ANTI-CHEAT",
+      "is_integrity": true,
+      "issue_id": "0020a880e6bb7fc4a58b",
+      "it": {
+        "summary": "Impatto RENOVA: Mitiga il problema già associato agli haptics nativi dei pedali: una minore pressione sulla CPU dovrebbe ridurre il rischio di stutter, saturazione del renderer, packet loss e instabilità durante le sessioni.\n\nSintomo: Con i Simagic P-HPR e P-HPR GT attivi, alcuni utenti avevano osservato un carico della CPU anomalo, stutter e possibili effetti a cascata su rendering e rete.\n\nNovità: La Patch 1 ottimizza il codice di controllo dei Simagic pedal reactor e ne riduce sensibilmente l’utilizzo della CPU.",
+        "title": "Patch 1: ridotto drasticamente l’uso della CPU dei pedal reactor Simagic",
+        "workaround": "Aggiornare alla build 2026.12.16.02. Prima dell’aggiornamento, disabilitare temporaneamente gli haptics nativi o ridurre gli effetti concorrenti di SimHub/LFE se compaiono stutter o saturazione della CPU."
+      },
+      "published_utc": "2026-12-18T12:36:35+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Patch 1 Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180148-2027-season-1-patch-1-release-notes-2026-12-16-02-"
+        },
+        {
+          "name": "Reddit — Fix found: severe CPU lag, packet loss and stuttering since 2027 Season 1 update",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yj5fka/fix_found_severe_cpu_lag_packet_loss_and/"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SIMULATOR SESSIONS USING MOZA",

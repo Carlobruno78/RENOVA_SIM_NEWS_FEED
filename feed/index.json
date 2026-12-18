@@ -1,7 +1,102 @@
 {
-  "feed_version": 171,
-  "generated_utc": "2026-12-17T19:21:13+00:00",
+  "feed_version": 176,
+  "generated_utc": "2026-12-18T12:36:38+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.16.02",
+      "category": "setup/physics",
+      "en": {
+        "title": "Patch 1: Lamborghini Temerario GT3 refueling-rate mismatch fixed"
+      },
+      "id": "f07ba64bb00323c804eaeee9",
+      "is_integrity": false,
+      "it": {
+        "title": "Patch 1: corretto il disallineamento della velocità di rifornimento della Lamborghini Temerario GT3"
+      },
+      "published_utc": "2026-12-18T12:36:38+00:00",
+      "renova_relevance": 76,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.16.02",
+      "category": "FFB/input",
+      "en": {
+        "title": "Patch 1: VNM Wheel LFE effect response time fixed"
+      },
+      "id": "0b95e2d916b523985dcf3106",
+      "is_integrity": false,
+      "it": {
+        "title": "Patch 1: corretto il tempo di risposta degli effetti LFE del VNM Wheel"
+      },
+      "published_utc": "2026-12-18T12:36:38+00:00",
+      "renova_relevance": 80,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.16.02",
+      "category": "replay/UI",
+      "en": {
+        "title": "Patch 1: grid countdown incorrectly showing unlimited time fixed"
+      },
+      "id": "7f108107659d76f7e117d68a",
+      "is_integrity": false,
+      "it": {
+        "title": "Patch 1: corretto il conto alla rovescia della griglia che mostrava erroneamente tempo illimitato"
+      },
+      "published_utc": "2026-12-18T12:36:37+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.16.02",
+      "category": "telemetry",
+      "en": {
+        "title": "Patch 1: telemetry graph crash with empty or shorter brake series fixed"
+      },
+      "id": "a9c346ebf6bbc348182ea073",
+      "is_integrity": false,
+      "it": {
+        "title": "Patch 1: corretto il crash del grafico della telemetria con serie freni vuota o più corta"
+      },
+      "published_utc": "2026-12-18T12:36:36+00:00",
+      "renova_relevance": 82,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.16.02",
+      "category": "FFB/input",
+      "en": {
+        "title": "Patch 1: Simagic pedal-reactor CPU usage greatly reduced"
+      },
+      "id": "7fa9c258f0b7b8de911dc419",
+      "is_integrity": true,
+      "it": {
+        "title": "Patch 1: ridotto drasticamente l’uso della CPU dei pedal reactor Simagic"
+      },
+      "published_utc": "2026-12-18T12:36:35+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2026.12.08.01",
