@@ -1,7 +1,48 @@
 {
-  "feed_version": 176,
-  "generated_utc": "2026-12-18T12:36:38+00:00",
+  "feed_version": 177,
+  "generated_utc": "2026-12-18T18:04:36+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE MODALITÀ DI GUIDA POT",
+      "build": "1.5",
+      "category": "FFB/input/hardware/software",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "PERDITA TOTALE DEL F",
+      "confidence": 86,
+      "en": {
+        "summary": "Summary: The confirmation indicates that the V1.5 FFB regression is not fully resolved, despite the official notes listing fixes for input and FFB loss. The impact is direct on drivability and competitive reliability.\n\nSymptom: A user reports having no FFB since the V1.5 update. The report is consistent with previous confirmations of complete FFB loss and abnormal wheel behavior across multiple wheel bases.\n\nWhat changed: A new confirmation was posted in the Hardware section after the V1.5 release; the issue remains present on at least one installation despite the official changes claimed for the FFB system.",
+        "title": "V1.5: new community confirmation of complete FFB loss after the update",
+        "workaround": "No verified workaround is provided in the new report. Do not treat the issue as resolved; collect the wheel-base model, firmware, logs, and FFB configuration for diagnosis."
+      },
+      "id": "e45e91d5be9108a5a2a3d714",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "4e78477b835cc28bf569",
+      "it": {
+        "summary": "Impatto RENOVA: La conferma indica che la regressione dell'FFB in V1.5 non è ancora del tutto risolta, nonostante le note ufficiali elenchino correzioni per la perdita di input e di FFB. L'impatto è diretto sulla guidabilità e sull'affidabilità in ambito competitivo.\n\nSintomo: Un utente segnala di non avere alcun FFB dall'aggiornamento V1.5. La segnalazione è coerente con precedenti conferme di perdita completa di FFB e di comportamento anomalo del volante su più wheelbase.\n\nNovità: Una nuova conferma è stata pubblicata nella sezione Hardware dopo il rilascio di V1.5; il problema è ancora presente su almeno un'installazione, nonostante le modifiche ufficiali dichiarate per il sistema FFB.",
+        "title": "V1.5: nuova conferma dalla community della perdita completa di FFB dopo l'aggiornamento",
+        "workaround": "Nel nuovo report non viene fornito alcun workaround verificato. Non trattare il problema come risolto; raccogli il modello della wheelbase, il firmware, i log e la configurazione FFB per la diagnosi."
+      },
+      "published_utc": "2026-12-18T18:04:36+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – No FFB Since v1.5",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/no-ffb-since-v1-5.19789/"
+        },
+        {
+          "name": "Le Mans Ultimate V1.5 release notes",
+          "tier": "OFFICIAL",
+          "url": "https://guide.lemansultimate.com/hc/en-gb/articles/18693238312079-Update-V1-5-release-notes-8th-December"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "GARE ONLINE, LOBBY OSPITATI, S",
