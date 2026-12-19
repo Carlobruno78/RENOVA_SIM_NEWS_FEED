@@ -1,7 +1,43 @@
 {
-  "feed_version": 178,
-  "generated_utc": "2026-12-18T18:53:25+00:00",
+  "feed_version": 179,
+  "generated_utc": "2026-12-19T13:04:37+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "AVVIO DEL GIOCO; MODALITÀ ONLI",
+      "build": "LMU corrente; build non indicata",
+      "category": "software/crash/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "DISPONIBILITÀ: IMPOS",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: New community confirmation of a crash preventing LMU from launching: the game reaches the black window with the Studio 397 logo, then terminates and opens the crash menu. The report does not identify EAC as the cause with certainty, but it is consistent with the previously tracked EAC/397-logo startup-crash family.\n\nSymptom: After launch, a small black window with the Studio 397 logo appears; the game closes before reaching the main menu and opens the crash-report menu. The issue reportedly remains after verifying the game files and trying another Steam account.\n\nWhat changed: The problem was reported again during the monitored window, extending the recent confirmation of the startup crash after the 397 logo. No official diagnosis or specific build is available.",
+        "title": "New confirmation of a startup crash after the black window and Studio 397 logo",
+        "workaround": "No confirmed workaround. The discussion suggests verifying the installation files and collecting screenshots or details showing the exact crash stage for support; both attempts were reportedly ineffective in this case."
+      },
+      "id": "ca4e09489dc2b0b39be032a1",
+      "integrity_type": "Possibile compatibilità anti-cheat/avvio; non confermata nel",
+      "is_integrity": true,
+      "issue_id": "3c5cf83673ab18884630",
+      "it": {
+        "summary": "Impatto RENOVA: Nuova conferma dalla community di un crash che impedisce l'avvio di LMU: il gioco arriva alla finestra nera con il logo Studio 397, poi si chiude e apre il menu di crash. La segnalazione non identifica EAC come causa con certezza, ma è coerente con la famiglia di crash all'avvio EAC/397-logo già tracciata in precedenza.\n\nSintomo: Dopo l'avvio, appare una piccola finestra nera con il logo Studio 397; il gioco si chiude prima di raggiungere il menu principale e apre il menu di segnalazione del crash. Secondo quanto riportato, il problema persiste anche dopo la verifica dei file di gioco e il tentativo con un altro account Steam.\n\nNovità: Il problema è stato segnalato nuovamente durante la finestra monitorata, estendendo la recente conferma del crash all'avvio dopo il logo 397. Non sono disponibili una diagnosi ufficiale né una build specifica.",
+        "title": "Nuova conferma di un crash all'avvio dopo la finestra nera e il logo Studio 397",
+        "workaround": "Nessun workaround confermato. La discussione suggerisce di verificare i file di installazione e raccogliere screenshot o dettagli che mostrino la fase esatta del crash per il supporto; secondo quanto riportato, in questo caso entrambi i tentativi si sono rivelati inefficaci."
+      },
+      "published_utc": "2026-12-19T13:04:37+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community — Game crashing on startup",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/game-crashing-on-startup.19885/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "TUTTE LE MODALITÀ DI GUIDA POT",
