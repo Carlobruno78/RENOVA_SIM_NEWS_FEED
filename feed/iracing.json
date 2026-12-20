@@ -1,7 +1,79 @@
 {
-  "feed_version": 179,
-  "generated_utc": "2026-12-19T13:04:37+00:00",
+  "feed_version": 181,
+  "generated_utc": "2026-12-20T10:47:39+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ACCESSO A UNA SECONDA SESSIONE",
+      "build": "Non indicata",
+      "category": "software",
+      "change_reason": "SEVERITY MEDIUM → HIGH",
+      "competitive_impact": "PUÒ IMPEDIRE L'INGRE",
+      "confidence": 58,
+      "en": {
+        "summary": "Summary: A new community reply reports that running the Easy Anti-Cheat installation script in the iRacing folder may resolve a recurring error when entering a second session. The workaround is not officially verified and does not change the nature of the known issue: the error may still require terminating the simulator process.\n\nSymptom: Entering a second session can fail with a recurring anti-cheat error while the first session works. The community reports that the issue occurs frequently and that terminating the iRacing Simulator process can temporarily restore access.\n\nWhat changed: A new possible recovery action has been reported: run installEOCAntiCheat.bat from iRacing's Easy Anti-Cheat folder. This is a community report, not an iRacing-confirmed fix.",
+        "title": "Update: reinstalling EAC is reported as a possible workaround for the second-session anti-cheat error",
+        "workaround": "Unverified possible workaround: reinstall or repair Easy Anti-Cheat using the installEOCAntiCheat.bat script located in iRacing's Easy Anti-Cheat folder. There is no confirmation of effectiveness or indication that it is required for all cases."
+      },
+      "id": "8d32d0938f473d467bfa4548",
+      "integrity_type": "ANTI-CHEAT",
+      "is_integrity": true,
+      "issue_id": "262682f9785b6b8d5977",
+      "it": {
+        "summary": "Impatto RENOVA: Una nuova risposta della community segnala che eseguire lo script di installazione di Easy Anti-Cheat nella cartella di iRacing può risolvere un errore ricorrente quando si entra in una seconda sessione. La soluzione alternativa non è verificata ufficialmente e non cambia la natura del problema noto: l'errore può comunque richiedere la chiusura del processo del simulatore.\n\nSintomo: L'accesso a una seconda sessione può non riuscire a causa di un errore anti-cheat ricorrente, mentre la prima sessione funziona. La community segnala che il problema si verifica frequentemente e che terminare il processo di iRacing Simulator può ripristinare temporaneamente l'accesso.\n\nNovità: È stata segnalata una nuova possibile azione di ripristino: eseguire installEOCAntiCheat.bat dalla cartella Easy Anti-Cheat di iRacing. Si tratta di una segnalazione della community, non di una correzione confermata da iRacing.",
+        "title": "Aggiornamento: la reinstallazione di EAC è segnalata come possibile soluzione alternativa per l'errore anti-cheat nella seconda sessione",
+        "workaround": "Possibile soluzione alternativa non verificata: reinstallare o riparare Easy Anti-Cheat usando lo script installEOCAntiCheat.bat che si trova nella cartella Easy Anti-Cheat di iRacing. Non c'è alcuna conferma dell'efficacia né indicazione che sia necessaria in tutti i casi."
+      },
+      "published_utc": "2026-12-20T10:47:39+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Anti-Cheat Help Needed",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yer7to/anticheat_help_needed/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "CAREER MODE; TEST DRIVE; PRATI",
+      "build": "2027 Season 1 Patch 1; build exact not indicated",
+      "category": "software",
+      "change_reason": "BUILD 2026.12.08.01 → season1-patch1",
+      "competitive_impact": "PUÒ IMPEDIRE L'ACCES",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: An additional Career Mode-related lock state has been reported: after launching the simulator, it opens a Replay screen with an unknown session, 00:00 remaining, and a black 3D viewport, while the Career Objectives widget remains visible. The user reports being unable to start test drive, practice, races, or hosted sessions. This is likely a material extension of the known session-lock issue after a practice crash.\n\nSymptom: The simulator enters an apparently sessionless Replay screen showing an unknown session type, a 00:00 timer, and a black 3D viewport. The persistent Career Objectives panel suggests that the Career Mode session state was not finalized correctly. Test drive, practice, races, and hosted lobbies are reportedly unavailable.\n\nWhat changed: The new report broadens the scope of the known issue: the lock can reportedly appear after using Career Mode without an explicitly described crash, and can prevent access to multiple simulator modes.",
+        "title": "Update: Career Mode can leave the simulator stuck in a sessionless Replay screen",
+        "workaround": "No verified workaround. A full simulator and PC restart have been suggested by the community, but are not confirmed to resolve the issue; the case should be captured with logs and submitted to iRacing Support."
+      },
+      "id": "d654414163bb301eb494b0c4",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "e8eb98ca4051b5604466",
+      "it": {
+        "summary": "Impatto RENOVA: È stato segnalato un ulteriore stato di blocco legato alla Modalità Carriera: dopo l'avvio del simulatore, si apre una schermata Replay con una sessione sconosciuta, 00:00 rimanenti e una viewport 3D nera, mentre il widget Obiettivi Carriera rimane visibile. L'utente riferisce di non riuscire ad avviare test drive, practice, gare o sessioni hosted. Si tratta probabilmente di un'estensione sostanziale del noto problema di blocco della sessione dopo un crash in practice.\n\nSintomo: Il simulatore entra in una schermata Replay apparentemente priva di sessione, che mostra un tipo di sessione sconosciuto, un timer a 00:00 e una viewport 3D nera. Il pannello Obiettivi Carriera persistente suggerisce che lo stato della sessione della Modalità Carriera non sia stato finalizzato correttamente. Test drive, practice, gare e lobby hosted risultano, secondo le segnalazioni, non disponibili.\n\nNovità: La nuova segnalazione amplia la portata del problema noto: il blocco può, secondo le segnalazioni, comparire dopo l'uso della Modalità Carriera senza un crash descritto esplicitamente e può impedire l'accesso a più modalità del simulatore.",
+        "title": "Aggiornamento: la Modalità Carriera può lasciare il simulatore bloccato in una schermata Replay senza sessione",
+        "workaround": "Nessun workaround verificato. La community ha suggerito un riavvio completo del simulatore e del PC, ma non è confermato che risolva il problema; il caso dovrebbe essere acquisito con i log e inviato a iRacing Support."
+      },
+      "published_utc": "2026-12-20T10:47:38+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Can’t get into any type or race or practice",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yota4q/cant_get_into_any_type_or_race_or_practice/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "TUTTI GLI EVENTI CHE UTILIZZAN",

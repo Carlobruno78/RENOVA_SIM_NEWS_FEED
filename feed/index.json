@@ -1,7 +1,45 @@
 {
-  "feed_version": 179,
-  "generated_utc": "2026-12-19T13:04:37+00:00",
+  "feed_version": 181,
+  "generated_utc": "2026-12-20T10:47:39+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "software",
+      "en": {
+        "title": "Update: reinstalling EAC is reported as a possible workaround for the second-session anti-cheat error"
+      },
+      "id": "8d32d0938f473d467bfa4548",
+      "is_integrity": true,
+      "it": {
+        "title": "Aggiornamento: la reinstallazione di EAC è segnalata come possibile soluzione alternativa per l'errore anti-cheat nella seconda sessione"
+      },
+      "published_utc": "2026-12-20T10:47:39+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "2027 Season 1 Patch 1; build exact not indicated",
+      "category": "software",
+      "en": {
+        "title": "Update: Career Mode can leave the simulator stuck in a sessionless Replay screen"
+      },
+      "id": "d654414163bb301eb494b0c4",
+      "is_integrity": false,
+      "it": {
+        "title": "Aggiornamento: la Modalità Carriera può lasciare il simulatore bloccato in una schermata Replay senza sessione"
+      },
+      "published_utc": "2026-12-20T10:47:38+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "LMU corrente; build non indicata",
