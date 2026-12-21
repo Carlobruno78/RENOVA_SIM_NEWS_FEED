@@ -1,7 +1,26 @@
 {
-  "feed_version": 181,
-  "generated_utc": "2026-12-20T10:47:39+00:00",
+  "feed_version": 182,
+  "generated_utc": "2026-12-21T10:28:08+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2027 Season 1; versione esatta non indicata",
+      "category": "graphics/VR",
+      "en": {
+        "title": "Le Mans: new grandstands can cause severe FPS drops and stuttering in race sessions"
+      },
+      "id": "76171626be02a7d37ce815a5",
+      "is_integrity": false,
+      "it": {
+        "title": "Le Mans: le nuove tribune possono causare forti cali di FPS e stuttering nelle sessioni di gara"
+      },
+      "published_utc": "2026-12-21T10:28:08+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",

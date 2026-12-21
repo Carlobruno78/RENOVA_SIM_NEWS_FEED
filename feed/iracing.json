@@ -1,7 +1,43 @@
 {
-  "feed_version": 181,
-  "generated_utc": "2026-12-20T10:47:39+00:00",
+  "feed_version": 182,
+  "generated_utc": "2026-12-21T10:28:08+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI GARA ONLINE; POSSI",
+      "build": "2027 Season 1; versione esatta non indicata",
+      "category": "graphics/VR",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "STUTTERING E CALI DI",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Possible race-session-specific graphics regression at Le Mans: one user reports FPS falling from about 96 to 37–50 with severe stuttering, resolved by disabling the new grandstands. This remains community-reported and is not confirmed by iRacing.\n\nSymptom: During the race session, despite apparently identical track, weather, time of day, and overlays compared with practice, severe FPS drops and stuttering occur, especially in specific track sections. The reported case is at Le Mans, with performance falling from about 96 FPS in practice to 37–50 FPS in the race.\n\nWhat changed: A material update to the report attributes the issue to the new grandstands: after disabling them, the user reports returning to about 99 FPS while keeping other graphics settings high. Other users report similar drops in race sessions during the new season, but the same cause has not been independently confirmed.",
+        "title": "Le Mans: new grandstands can cause severe FPS drops and stuttering in race sessions",
+        "workaround": "Disable grandstands in the graphics settings and check whether frame rate returns to normal. This is a community workaround, not an official fix."
+      },
+      "id": "76171626be02a7d37ce815a5",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "0494e01c21b7a2f710e6",
+      "it": {
+        "summary": "Impatto RENOVA: Possibile regressione grafica specifica delle sessioni di gara a Le Mans: un utente segnala cali da circa 96 a 37–50 FPS e stuttering marcato, risolti disattivando le nuove tribune. Il riscontro è ancora comunitario e non confermato da iRacing.\n\nSintomo: Nella sessione di gara, a parità apparente di circuito, meteo, orario e overlay rispetto alla pratica, si verificano forti cali di FPS e stuttering, soprattutto in alcuni punti del tracciato. Il caso riportato riguarda Le Mans, con valori scesi da circa 96 FPS in pratica a 37–50 FPS in gara.\n\nNovità: Un aggiornamento sostanziale della segnalazione attribuisce il problema alle nuove tribune: disattivandole, l'utente riferisce il ritorno a circa 99 FPS anche mantenendo impostazioni grafiche elevate. Altri utenti riportano cali simili nelle sessioni di gara della nuova stagione, ma senza conferma indipendente della stessa causa.",
+        "title": "Le Mans: le nuove tribune possono causare forti cali di FPS e stuttering nelle sessioni di gara",
+        "workaround": "Disattivare le tribune nelle impostazioni grafiche e verificare se il frame rate torna alla normalità. La misura è un workaround comunitario, non una correzione ufficiale."
+      },
+      "published_utc": "2026-12-21T10:28:08+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Same track, massive FPS drop between practice server and race server",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ymtt5h/same_track_massive_fps_drop_between_practice/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "ACCESSO A UNA SECONDA SESSIONE",
