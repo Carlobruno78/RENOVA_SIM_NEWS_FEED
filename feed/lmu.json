@@ -1,7 +1,115 @@
 {
-  "feed_version": 182,
-  "generated_utc": "2026-12-21T10:28:08+00:00",
+  "feed_version": 185,
+  "generated_utc": "2026-12-22T08:52:12+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ACCESSO ONLINE / RACECONTROL /",
+      "build": "RaceControl / LMU 1.5; build del gioco non indicata",
+      "category": "network/race control/account/UI/software",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPOSSIBILITÀ TEMPOR",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A new confirmation on December 22, 2026 indicates that RaceControl may request policy acceptance again and prevent online access even after the initial confirmation. The behavior appears related to web-profile synchronization.\n\nSymptom: The user cannot access online features because policy acceptance is not retained or recognized. The error may disappear after refreshing the RaceControl profile page.\n\nWhat changed: The issue, first reported on December 14, was reported again by another user on December 22, 2026, with the same mitigation of refreshing the profile page.",
+        "title": "RaceControl may fail to save policy acceptance and block online access",
+        "workaround": "Open RaceControl, visit the profile page, refresh it, and verify policy acceptance again before restarting LMU. If the issue persists, submit a RaceControl support ticket."
+      },
+      "id": "a8df446130ffdaaba781f59a",
+      "integrity_type": "RaceControl account-state synchronization / online access",
+      "is_integrity": false,
+      "issue_id": "1784672717fa48b563f5",
+      "it": {
+        "summary": "Impatto RENOVA: Una nuova conferma del 22 dicembre 2026 indica che RaceControl potrebbe richiedere nuovamente l'accettazione della policy e impedire l'accesso online anche dopo la conferma iniziale. Il comportamento sembra essere correlato alla sincronizzazione del profilo web.\n\nSintomo: L'utente non può accedere alle funzionalità online perché l'accettazione della policy non viene conservata o riconosciuta. L'errore potrebbe scomparire dopo l'aggiornamento della pagina del profilo di RaceControl.\n\nNovità: Il problema, segnalato per la prima volta il 14 dicembre, è stato riportato di nuovo da un altro utente il 22 dicembre 2026, con la stessa mitigazione: aggiornare la pagina del profilo.",
+        "title": "RaceControl potrebbe non riuscire a salvare l'accettazione della policy e bloccare l'accesso online",
+        "workaround": "Apri RaceControl, visita la pagina del profilo, aggiornala e verifica di nuovo l'accettazione della policy prima di riavviare LMU. Se il problema persiste, invia un ticket di supporto a RaceControl."
+      },
+      "published_utc": "2026-12-22T08:52:12+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – Failure to save privacy policy",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/failure-to-save-privacy-policy.19838/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE SESSIONI; IMPATTO MAG",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/software/race control/integrity",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILI FRENATE MA",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A new report on December 21, 2026 describes throttle and brake inputs remaining stuck for brief intervals while the game continues to render normally. The issue can alter braking and collisions without an obvious visual freeze, creating a possible risk of incorrect penalties or disputes.\n\nSymptom: Throttle and brake inputs may freeze or remain active briefly while the wheel and visual simulation continue smoothly. The report involves VNM pedals and a Moza wheel base, with no similar issue reported in other simulators.\n\nWhat changed: The updated report confirms the phenomenon on another hardware combination and states that the usual troubleshooting measures already tried did not resolve it.",
+        "title": "New confirmation of intermittent throttle and brake input freezes with Moza and VNM hardware",
+        "workaround": "No reliable workaround is confirmed. Collect trace files and telemetry and submit a ticket with the pedal and wheel-base models, firmware versions, and freeze frequency; avoid competitive races until the inputs are reliable."
+      },
+      "id": "4d0b85e618daa31f8d70d183",
+      "integrity_type": "Rischio di input bloccato con possibile adjudication errata",
+      "is_integrity": true,
+      "issue_id": "31c8c1964efe27625c36",
+      "it": {
+        "summary": "Impatto RENOVA: Una nuova segnalazione del 21 dicembre 2026 descrive input di acceleratore e freno che restano bloccati per brevi intervalli mentre il gioco continua a funzionare visivamente. Il problema può alterare frenate e collisioni senza un evidente blocco grafico, con possibile rischio di penalità o contestazioni errate.\n\nSintomo: Acceleratore e freno possono bloccarsi o rimanere attivi per un breve periodo; il volante e la simulazione visiva restano fluidi. Il caso segnalato usa pedali VNM e una base Moza, senza problemi analoghi in altri simulatori.\n\nNovità: La segnalazione aggiornata conferma il fenomeno su un’ulteriore combinazione hardware e indica che i comuni tentativi di risoluzione già effettuati non hanno risolto il problema.",
+        "title": "Nuova conferma di blocchi intermittenti degli input di acceleratore e freno con Moza e pedali VNM",
+        "workaround": "Nessun workaround affidabile confermato. Raccogliere trace e telemetria e aprire un ticket indicando modello di pedali, base, firmware e frequenza del blocco; evitare gare competitive finché gli input non risultano affidabili."
+      },
+      "published_utc": "2026-12-22T08:52:11+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – Throttle And Brake Inputs Lagging",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/throttle-and-brake-inputs-lagging-everything-else-is-fine.793/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "FORUM LMU / ACCOUNT COMMUNITY",
+      "build": "RaceControl / forum infrastructure; game build non indicata",
+      "category": "security/account/integrity/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO PER ACCOUNT",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A new operational confirmation of a phishing campaign using LMU forum private messages, with accounts impersonating administrators and promising an iPad. Staff disabled forum direct messaging, blocked accounts using names such as “administrator_####”, and marked them as scammers.\n\nSymptom: Users receive a message apparently sent by “Administrator_Beau” claiming they were randomly selected to win an Apple iPad Air. The contact and prize are not official.\n\nWhat changed: On December 21, 2026, the campaign was reported again; on December 22, 2026, staff confirmed the scam and applied forum-side countermeasures.",
+        "title": "New LMU forum impersonation wave using a fake iPad prize",
+        "workaround": "Do not reply to the messages or follow any links. Verify announcements only through official LMU channels; staff countermeasures disabled forum direct messaging."
+      },
+      "id": "246c72354b1b6d1824c25b2a",
+      "integrity_type": "Account security / phishing / impersonation",
+      "is_integrity": true,
+      "issue_id": "75d2f5e07abdc853eb49",
+      "it": {
+        "summary": "Impatto RENOVA: Nuova conferma operativa di una campagna di phishing che sfrutta i messaggi privati del forum LMU, con account che impersonano gli amministratori e promettono un iPad. Lo staff ha disattivato la messaggistica diretta del forum, bloccato gli account che usano nomi come “administrator_####” e li ha contrassegnati come truffatori.\n\nSintomo: Gli utenti ricevono un messaggio apparentemente inviato da “Administrator_Beau” in cui si afferma che sono stati selezionati casualmente per vincere un Apple iPad Air. Il contatto e il premio non sono ufficiali.\n\nNovità: Il 21 dicembre 2026 la campagna è stata segnalata nuovamente; il 22 dicembre 2026 lo staff ha confermato la truffa e ha applicato contromisure lato forum.",
+        "title": "Nuova ondata di impersonificazione sul forum LMU con falso premio iPad",
+        "workaround": "Non rispondere ai messaggi e non seguire alcun link. Verifica gli annunci solo attraverso i canali ufficiali LMU; le contromisure dello staff hanno disattivato la messaggistica diretta del forum."
+      },
+      "published_utc": "2026-12-22T08:52:10+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – iPad Scam",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/ipad-scam.19851/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AVVIO DEL GIOCO; MODALITÀ ONLI",
