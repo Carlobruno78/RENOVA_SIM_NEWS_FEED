@@ -1,7 +1,26 @@
 {
-  "feed_version": 185,
-  "generated_utc": "2026-12-22T08:52:12+00:00",
+  "feed_version": 186,
+  "generated_utc": "2026-12-22T15:00:08+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/software",
+      "en": {
+        "title": "Fanatec CSL/CSL DD: FFB can lock the wheel to full steering and cause crashes"
+      },
+      "id": "e241f88b6f76f9f2c7c7ecdc",
+      "is_integrity": false,
+      "it": {
+        "title": "Fanatec CSL/CSL DD: l'FFB può bloccare il volante a fine corsa e causare incidenti"
+      },
+      "published_utc": "2026-12-22T15:00:08+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "RaceControl / LMU 1.5; build del gioco non indicata",

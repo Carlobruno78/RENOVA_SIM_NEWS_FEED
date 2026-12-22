@@ -1,7 +1,43 @@
 {
-  "feed_version": 185,
-  "generated_utc": "2026-12-22T08:52:12+00:00",
+  "feed_version": 186,
+  "generated_utc": "2026-12-22T15:00:08+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARA E SESSIONI DI GUIDA CON H",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/software",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO ELEVATO DI C",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Possible loss of control in a race: the wheel may continue steering to full lock during a corner, creating an immediate risk of going off track or colliding. Resetting FFB may also freeze the game.\n\nSymptom: On a Fanatec CSL wheel base, the wheel may behave as if it loses connection mid-corner and continue steering in the initial direction until full lock. Re-selecting the wheel profile may stop working; the FFB reset command can freeze the game until the wheel base is power-cycled. A second CSL DD user reports the same behavior and a resulting collision.\n\nWhat changed: New community confirmation specific to Fanatec CSL/CSL DD, reproduced with two different wheels and directly affecting race safety. The reporter says the issue did not recur after a full restart without launching the Fanatec application, but the cause is unconfirmed.",
+        "title": "Fanatec CSL/CSL DD: FFB can lock the wheel to full steering and cause crashes",
+        "workaround": "Fully restart LMU, the PC, and the wheel base; check whether the issue disappears when the Fanatec application is left closed. If the wheel remains locked, power-cycle the base. No confirmed mitigation is available."
+      },
+      "id": "e241f88b6f76f9f2c7c7ecdc",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "e8eecffd835789dd8665",
+      "it": {
+        "summary": "Impatto RENOVA: Possibile perdita di controllo in gara: il volante può continuare a sterzare fino a fine corsa durante una curva, creando un rischio immediato di uscita di pista o collisione. Anche il ripristino dell'FFB può bloccare il gioco.\n\nSintomo: Su una wheelbase Fanatec CSL, il volante può comportarsi come se perdesse la connessione a metà curva e continuare a sterzare nella direzione iniziale fino a fine corsa. La riselezione del profilo del volante potrebbe smettere di funzionare; il comando di reset dell'FFB può bloccare il gioco finché la wheelbase non viene spenta e riaccesa. Un secondo utente CSL DD segnala lo stesso comportamento e una collisione conseguente.\n\nNovità: Nuova conferma della community specifica per Fanatec CSL/CSL DD, riprodotta con due volanti diversi e con un impatto diretto sulla sicurezza in gara. Il segnalatore afferma che il problema non si è ripresentato dopo un riavvio completo senza avviare l'applicazione Fanatec, ma la causa non è confermata.",
+        "title": "Fanatec CSL/CSL DD: l'FFB può bloccare il volante a fine corsa e causare incidenti",
+        "workaround": "Riavvia completamente LMU, il PC e la wheelbase; verifica se il problema scompare quando l'applicazione Fanatec viene lasciata chiusa. Se il volante resta bloccato, spegni e riaccendi la wheelbase. Non è disponibile alcuna mitigazione confermata."
+      },
+      "published_utc": "2026-12-22T15:00:08+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Reddit r/LeMansUltimateWEC — FFB problem/help",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/LeMansUltimateWEC/comments/1ypzdcv/ffb_problemhelp/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "ACCESSO ONLINE / RACECONTROL /",
