@@ -1,7 +1,43 @@
 {
-  "feed_version": 186,
-  "generated_utc": "2026-12-22T15:00:08+00:00",
+  "feed_version": 187,
+  "generated_utc": "2026-12-22T20:52:06+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "AVVIO DEL GIOCO; OFFLINE E ONL",
+      "build": "LMU corrente; build non indicata",
+      "category": "software/crash/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "INDISPONIBILITÀ TOTA",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: It completely prevents the simulator from starting and may leave the user unable to access both offline sessions and online events. The report adds logs and a hardware configuration using Intel Arc graphics together with integrated AMD graphics.\n\nSymptom: After opening the small black window with the Studio 397 logo, LMU exits and opens the crash menu. The issue was also tested with a different account, with no change in the outcome.\n\nWhat changed: New confirmation within the monitoring window, including a trace log and a system using an AMD Ryzen 5 5600GT, integrated AMD graphics, and an Intel Arc B580. The discussion suggests a possible graphics-path or disconnected-controller involvement, but there is no confirmed diagnosis yet.",
+        "title": "New confirmation of startup crash after the black window and Studio 397 logo",
+        "workaround": "No confirmed workaround is available. Check the logs, connected devices/controllers, and graphics-driver configuration; a disconnected controller is only a hypothesis raised in the discussion."
+      },
+      "id": "e208267ecb682abb776d00a3",
+      "integrity_type": "Possibile compatibilità anti-cheat/avvio",
+      "is_integrity": true,
+      "issue_id": "065303236e56b146b8fc",
+      "it": {
+        "summary": "Impatto RENOVA: Impedisce completamente l'avvio del simulatore e può lasciare l'utente impossibilitato ad accedere sia alle sessioni offline sia agli eventi online. La segnalazione aggiunge log e una configurazione hardware che usa grafica Intel Arc insieme alla grafica integrata AMD.\n\nSintomo: Dopo l'apertura della piccola finestra nera con il logo Studio 397, LMU si chiude e apre il menu di crash. Il problema è stato testato anche con un account diverso, senza alcun cambiamento nell'esito.\n\nNovità: Nuova conferma nella finestra di monitoraggio, inclusi un trace log e un sistema con un AMD Ryzen 5 5600GT, grafica integrata AMD e una Intel Arc B580. La discussione suggerisce un possibile coinvolgimento del percorso grafico o di un controller scollegato, ma non esiste ancora una diagnosi confermata.",
+        "title": "Nuova conferma del crash all'avvio dopo la finestra nera e il logo Studio 397",
+        "workaround": "Non è disponibile alcun workaround confermato. Controllare i log, i dispositivi o i controller collegati e la configurazione dei driver grafici; un controller scollegato è solo un'ipotesi emersa nella discussione."
+      },
+      "published_utc": "2026-12-22T20:52:06+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community — Game crashing on startup",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/game-crashing-on-startup.19885/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "GARA E SESSIONI DI GUIDA CON H",
