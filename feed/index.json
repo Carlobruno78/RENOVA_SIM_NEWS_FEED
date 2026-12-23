@@ -1,7 +1,26 @@
 {
-  "feed_version": 190,
-  "generated_utc": "2026-12-23T09:07:19+00:00",
+  "feed_version": 191,
+  "generated_utc": "2026-12-23T16:33:20+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "software",
+      "en": {
+        "title": "Confirmation of an update stall on “software and data,” sometimes requiring a simulator reinstall"
+      },
+      "id": "147e3f882307914abe901181",
+      "is_integrity": false,
+      "it": {
+        "title": "Conferma di un blocco dell’aggiornamento nella fase “software and data”, che talvolta richiede la reinstallazione del simulatore"
+      },
+      "published_utc": "2026-12-23T16:33:20+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",
