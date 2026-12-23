@@ -1,7 +1,64 @@
 {
-  "feed_version": 187,
-  "generated_utc": "2026-12-22T20:52:06+00:00",
+  "feed_version": 190,
+  "generated_utc": "2026-12-23T09:07:19+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "network/netcode",
+      "en": {
+        "title": "New confirmation of cars disappearing and reappearing due to connection problems, with netcode collision risk"
+      },
+      "id": "f54ba5e276f3b5824cf515f1",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma di auto che scompaiono e riappaiono a causa di problemi di connessione, con rischio di collisioni da netcode"
+      },
+      "published_utc": "2026-12-23T09:07:19+00:00",
+      "renova_relevance": 84,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "software",
+      "en": {
+        "title": "Confirmation of delayed simulator recognition after a crash, preventing session rejoin"
+      },
+      "id": "5ab7caaa56e0adcdc301fd00",
+      "is_integrity": false,
+      "it": {
+        "title": "Conferma del ritardato riconoscimento del simulatore dopo un crash, che impedisce il rientro nella sessione"
+      },
+      "published_utc": "2026-12-23T09:07:18+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5.0",
+      "category": "anti-cheat/graphics/VR/plugin/software",
+      "en": {
+        "title": "V1.5.0: OpenXR Toolkit and Turbo Mode no longer load in VR, increasing latency"
+      },
+      "id": "0d2f2ce5e73ca480aa9a35b0",
+      "is_integrity": true,
+      "it": {
+        "title": "V1.5.0: OpenXR Toolkit e Turbo Mode non si caricano più in VR, aumentando la latenza"
+      },
+      "published_utc": "2026-12-23T09:07:17+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "LMU corrente; build non indicata",

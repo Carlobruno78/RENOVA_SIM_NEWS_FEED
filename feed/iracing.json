@@ -1,7 +1,79 @@
 {
-  "feed_version": 187,
-  "generated_utc": "2026-12-22T20:52:06+00:00",
+  "feed_version": 190,
+  "generated_utc": "2026-12-23T09:07:19+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE ONLINE",
+      "build": "Non indicata",
+      "category": "network/netcode",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO ELEVATO DI C",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Blinking cars can make correct decisions during overtakes or defense impossible and increase the risk of netcode contacts, incidents, and penalties for drivers who do not see the problem in time.\n\nSymptom: During a race, multiple cars temporarily disappear from the screen and reappear in different positions; the behavior is associated with connection instability and may precede a collision.\n\nWhat changed: A new report within the observation window links simultaneous blinking of multiple cars to network problems and to collisions that are difficult to interpret retrospectively.",
+        "title": "New confirmation of cars disappearing and reappearing due to connection problems, with netcode collision risk",
+        "workaround": "No simulator-side workaround was identified. The discussion suggests treating blinking as an indicator of connection instability and avoiding aggressive moves until the situation clears."
+      },
+      "id": "f54ba5e276f3b5824cf515f1",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "00d157e721620c238365",
+      "it": {
+        "summary": "Impatto RENOVA: Le auto che lampeggiano possono rendere impossibile prendere decisioni corrette durante i sorpassi o in difesa e aumentare il rischio di contatti da netcode, incidenti e penalità per i piloti che non rilevano il problema in tempo.\n\nSintomo: Durante una gara, più auto scompaiono temporaneamente dallo schermo e riappaiono in posizioni diverse; il comportamento è associato all'instabilità della connessione e può precedere una collisione.\n\nNovità: Una nuova segnalazione all'interno della finestra di osservazione collega il lampeggio simultaneo di più auto a problemi di rete e a collisioni difficili da interpretare a posteriori.",
+        "title": "Nuova conferma di auto che scompaiono e riappaiono a causa di problemi di connessione, con rischio di collisioni da netcode",
+        "workaround": "Non è stata identificata alcuna soluzione lato simulatore. La discussione suggerisce di trattare il lampeggio come un indicatore di instabilità della connessione e di evitare manovre aggressive finché la situazione non si chiarisce."
+      },
+      "published_utc": "2026-12-23T09:07:19+00:00",
+      "renova_relevance": 84,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Whose fault was this?",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/Simracingstewards/comments/1ypxo33/whose_fault_was_this_im_the_red_mx5/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI ONLINE DOPO CRASH O C",
+      "build": "Non indicata",
+      "category": "software",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "PUÒ CAUSARE MANCATO",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: After a crash, a driver may lose qualifying or the race because the UI does not quickly re-enable rejoining the session. The problem is especially critical when little time remains before the start.\n\nSymptom: After the simulator closes or crashes, the UI continues not to recognize that the simulator has ended and the rejoin button remains unavailable; in some cases the delay lasts almost until the race starts.\n\nWhat changed: A new confirmation within the observation window shows a persistent synchronization delay between the simulator, the Windows service, and the UI, even after processes are terminated.",
+        "title": "Confirmation of delayed simulator recognition after a crash, preventing session rejoin",
+        "workaround": "Restarting the iRacing Windows service or, alternatively, rebooting the PC is reported as a possible recovery. No reliable method is reported that consistently restores timely session access."
+      },
+      "id": "5ab7caaa56e0adcdc301fd00",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "262007c075682d123f38",
+      "it": {
+        "summary": "Impatto RENOVA: Dopo un crash, un pilota può perdere la qualifica o la gara perché l'interfaccia utente non riabilita rapidamente il rientro nella sessione. Il problema è particolarmente critico quando rimane poco tempo prima della partenza.\n\nSintomo: Dopo che il simulatore si chiude o va in crash, l'interfaccia utente continua a non riconoscere che il simulatore è terminato e il pulsante di rientro rimane non disponibile; in alcuni casi, il ritardo dura quasi fino all'inizio della gara.\n\nNovità: Una nuova conferma all'interno della finestra di osservazione mostra un ritardo di sincronizzazione persistente tra il simulatore, il servizio Windows e l'interfaccia utente, anche dopo che i processi sono stati terminati.",
+        "title": "Conferma del ritardato riconoscimento del simulatore dopo un crash, che impedisce il rientro nella sessione",
+        "workaround": "Il riavvio del servizio Windows di iRacing o, in alternativa, il riavvio del PC è segnalato come possibile recupero. Non è riportato alcun metodo affidabile che ripristini con costanza un accesso tempestivo alla sessione."
+      },
+      "published_utc": "2026-12-23T09:07:18+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Sim restart",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yqlqaz/sim_restart/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI DI GARA ONLINE; POSSI",

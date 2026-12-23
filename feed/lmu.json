@@ -1,7 +1,43 @@
 {
-  "feed_version": 187,
-  "generated_utc": "2026-12-22T20:52:06+00:00",
+  "feed_version": 190,
+  "generated_utc": "2026-12-23T09:07:19+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "VR, SOPRATTUTTO CON OPENXR TOO",
+      "build": "1.5.0",
+      "category": "anti-cheat/graphics/VR/plugin/software",
+      "change_reason": "NEW",
+      "competitive_impact": "PEGGIORAMENTO DELLA",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The regression can significantly increase VR latency and prevent the use of OpenXR Toolkit features, including Turbo Mode and resolution scaling. A new incompatibility with EAC is suspected, but has not been officially confirmed.\n\nSymptom: After updating Le Mans Ultimate to version 1.5.0, OpenXR Toolkit no longer loads when launching LMU in VR; the in-game menu does not appear and Turbo Mode is unavailable. VR latency is noticeably higher than before the update.\n\nWhat changed: The report identifies a regression introduced with V1.5.0 on a configuration that previously worked without hardware or VR configuration changes. The author asks whether OpenXR Toolkit has been blocked by the anti-cheat system.",
+        "title": "V1.5.0: OpenXR Toolkit and Turbo Mode no longer load in VR, increasing latency",
+        "workaround": "No reliable workaround is provided in the report."
+      },
+      "id": "0d2f2ce5e73ca480aa9a35b0",
+      "integrity_type": "ANTI-CHEAT compatibility gate / possible plugin blocking",
+      "is_integrity": true,
+      "issue_id": "a3742f7aa756db55baf3",
+      "it": {
+        "summary": "Impatto RENOVA: La regressione può aumentare significativamente la latenza in VR e impedire l'uso delle funzionalità di OpenXR Toolkit, inclusi Turbo Mode e il ridimensionamento della risoluzione. Si sospetta una nuova incompatibilità con EAC, ma non è stata confermata ufficialmente.\n\nSintomo: Dopo l'aggiornamento di Le Mans Ultimate alla versione 1.5.0, OpenXR Toolkit non si carica più all'avvio di LMU in VR; il menu di gioco non compare e Turbo Mode non è disponibile. La latenza in VR è sensibilmente più alta rispetto a prima dell'aggiornamento.\n\nNovità: Il report identifica una regressione introdotta con V1.5.0 su una configurazione che in precedenza funzionava senza modifiche all'hardware o alla configurazione VR. L'autore chiede se OpenXR Toolkit sia stato bloccato dal sistema anti-cheat.",
+        "title": "V1.5.0: OpenXR Toolkit e Turbo Mode non si caricano più in VR, aumentando la latenza",
+        "workaround": "Nel report non viene fornita alcuna soluzione alternativa affidabile."
+      },
+      "published_utc": "2026-12-23T09:07:17+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community — OpenXR Toolkit / Turbo Mode stopped working after update 1.5.0",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?threads/openxr-toolkit-turbo-mode-stopped-working-after-update-1-5-0-%E2%80%93-vr-latency-increased.19920%2F="
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AVVIO DEL GIOCO; OFFLINE E ONL",
