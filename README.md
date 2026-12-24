@@ -12,6 +12,10 @@ Public, read-only feed consumed by **RENOVA Simulator News Hub**.
 
 [Download / Scarica su Google Play](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews&utm_source=github&utm_campaign=renova_growth) · [RENOVA homepage](https://renova-homepage-anteprima.carlobruno78.chatgpt.site)
 
+Our aim is to help relay documented reports and information to the official iRacing and Le Mans Ultimate support channels, facilitating investigation and resolution of reported issues. RENOVA is independent and does not replace official support.
+
+RENOVA nasce per raccogliere e veicolare informazioni e segnalazioni documentate ai canali ufficiali di supporto di iRacing e Le Mans Ultimate, con l’obiettivo di facilitare l’analisi e la risoluzione dei problemi riscontrati dagli utenti. È un progetto indipendente, non sostituisce i supporti ufficiali.
+
 RENOVA is an independent project and is not affiliated with either simulator's developers.
 
 ## Purpose
