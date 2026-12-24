@@ -4,13 +4,13 @@ Public, read-only feed consumed by **RENOVA Simulator News Hub**.
 
 ## Get the Android app | Scarica l'app Android
 
-[![RENOVA Simulator News Hub — Sim racing news, all in one place](https://renova-homepage-anteprima.mighty-cod-3462.chatgpt.site/assets/banner.png)](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews)
+[![RENOVA Simulator News Hub — Sim racing news, all in one place](https://renova-homepage-anteprima.carlobruno78.chatgpt.site/assets/banner.png)](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews&utm_source=github&utm_campaign=renova_growth)
 
 **Independent sim racing news for iRacing and Le Mans Ultimate, in one place.** Read the latest standard news without signing in. Optional annual subscriptions offer ad-free reading (PRO) and access to independent technical reports (FULL).
 
 **Notizie indipendenti di sim racing per iRacing e Le Mans Ultimate.** Consulta le ultime notizie standard senza registrazione. Gli abbonamenti annuali opzionali PRO e FULL aggiungono la lettura senza pubblicità e, con FULL, i report tecnici indipendenti.
 
-[Download / Scarica su Google Play](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews) · [RENOVA homepage](https://renova-homepage-anteprima.mighty-cod-3462.chatgpt.site)
+[Download / Scarica su Google Play](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews&utm_source=github&utm_campaign=renova_growth) · [RENOVA homepage](https://renova-homepage-anteprima.carlobruno78.chatgpt.site)
 
 RENOVA is an independent project and is not affiliated with either simulator's developers.
 
