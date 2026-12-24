@@ -1,7 +1,120 @@
 {
-  "feed_version": 191,
-  "generated_utc": "2026-12-23T16:33:20+00:00",
+  "feed_version": 194,
+  "generated_utc": "2026-12-24T08:48:24+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SIM UI E CONFIGURAZIONE GRAFIC",
+      "build": "Non indicata",
+      "category": "software",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPOSSIBILITÀ TEMPOR",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Report of a Sim UI malfunction in which the Graphics Config button produces no action, preventing automatic monitor configuration. iRacing Support reportedly suggested renaming renderDX11Monitor.ini, after which the configuration dialog appeared again when launching a test session.\n\nSymptom: Pressing Graphics Config in the Sim UI does not open the configuration window and does not start any visible process.\n\nWhat changed: New report within the monitoring window with a user-reported workaround after contacting support.",
+        "title": "The Sim UI Graphics Config function may not open when the button is pressed",
+        "workaround": "Close the Sim UI, rename renderDX11Monitor.ini to renderDX11Monitor.archive, and launch a test session to force the graphics configuration dialog to reappear."
+      },
+      "id": "0570bb1bc36242d65ef5218d",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "b135c65c6e0701c5e111",
+      "it": {
+        "summary": "Impatto RENOVA: Segnalazione di un malfunzionamento della Sim UI in cui il pulsante Graphics Config non produce alcuna azione, impedendo la configurazione automatica del monitor. Secondo quanto riferito, il supporto iRacing avrebbe suggerito di rinominare renderDX11Monitor.ini, dopo di che la finestra di dialogo di configurazione è ricomparsa all'avvio di una sessione di test.\n\nSintomo: Premendo Graphics Config nella Sim UI, non si apre la finestra di configurazione e non si avvia alcun processo visibile.\n\nNovità: Nuova segnalazione nella finestra di monitoraggio, con una soluzione alternativa riportata da un utente dopo aver contattato il supporto.",
+        "title": "La funzione Graphics Config della Sim UI potrebbe non aprirsi quando si preme il pulsante",
+        "workaround": "Chiudi la Sim UI, rinomina renderDX11Monitor.ini in renderDX11Monitor.archive e avvia una sessione di test per forzare la ricomparsa della finestra di dialogo di configurazione grafica."
+      },
+      "published_utc": "2026-12-24T08:48:24+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Graphics Config won’t work",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yrix69/graphics_config_wont_work/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI GARA E CARICAMENTO",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "SEVERITY MEDIUM → HIGH",
+      "competitive_impact": "PERDITA DEL FEEDBACK",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: New confirmation of a post-Season 1 FFB anomaly on Moza hardware: the driver reports no force feedback whenever a race is loaded, with recovery achieved by powering the wheel base off and on. The symptom is consistent with the existing Moza/Simagic FFB anomaly issue, but adds a specific case of FFB loss when entering a session.\n\nSymptom: The Moza R12 retains steering input but provides no FFB when entering a race; force feedback returns after restarting the wheel base.\n\nWhat changed: New report with an apparently repeatable occurrence when races start, distinct from earlier cases of anomalous FFB behavior during driving.",
+        "title": "Confirmation of FFB loss on the Moza R12 when entering a race, recoverable only by restarting the wheel base",
+        "workaround": "Restart the wheel base before starting the session if FFB is not initialized; temporarily isolate USB hubs, SimHub, and Moza plugins during diagnosis."
+      },
+      "id": "583609439f4a1d2120d0d21f",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "45e0416f896631fef20d",
+      "it": {
+        "summary": "Impatto RENOVA: Nuova conferma di un'anomalia di FFB successiva alla Season 1 su hardware Moza: il pilota segnala l'assenza di force feedback ogni volta che viene caricata una gara, con recupero ottenuto spegnendo e riaccendendo la base volante. Il sintomo è coerente con il problema esistente di anomalia di FFB Moza/Simagic, ma aggiunge un caso specifico di perdita di FFB all'ingresso in una sessione.\n\nSintomo: Il Moza R12 mantiene l'input di sterzo, ma non fornisce FFB all'ingresso in gara; il force feedback ritorna dopo aver riavviato la base volante.\n\nNovità: Nuova segnalazione di un'occorrenza apparentemente ripetibile all'avvio delle gare, distinta dai casi precedenti di comportamento anomalo dell'FFB durante la guida.",
+        "title": "Conferma della perdita di FFB sul Moza R12 all'ingresso in gara, recuperabile solo riavviando la base volante",
+        "workaround": "Riavviare la base volante prima di iniziare la sessione se l'FFB non viene inizializzato; isolare temporaneamente gli hub USB, SimHub e i plugin Moza durante la diagnosi."
+      },
+      "published_utc": "2026-12-24T08:48:23+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Moza r12 No FFB when starting iracing",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ys9gdt/moza_r12_no_ffb_when_starting_iracing/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "GARE UFFICIALI MULTICLASS CON",
+      "build": "2027 Season 1; versione esatta non indicata",
+      "category": "race control",
+      "change_reason": "NEW",
+      "competitive_impact": "RISCHIO DI SQUALIFIC",
+      "confidence": 69,
+      "en": {
+        "summary": "Summary: Community report of a possible conflict between the instruction displayed by the Race Director during the formation lap and the subsequent sporting decision. One driver reports passing the leader after being instructed to do so by the system, then receiving a disqualification for gaining an unfair advantage. The issue may cause competitive penalties and makes the correct behavior ambiguous in multiclass starts using multiple pace cars.\n\nSymptom: During the formation lap, the system may instruct a driver to pass a car that has lost its position; after the pass, the driver may still be considered to have gained an advantage and receive a disqualification.\n\nWhat changed: New report concerning multiclass starts with multiple pace cars introduced in Season 1. The community reports inconsistent behavior between the Race Director message, the positional order, and the application of the penalty.",
+        "title": "New start system: Race Director instruction to pass a car followed by disqualification for gaining an unfair advantage",
+        "workaround": "Pending official clarification, retain the recording of the Race Director message and the formation sequence; do not rely solely on the displayed order if the passed car later returns to its original position."
+      },
+      "id": "5570facf53888a4d36f7f009",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "079c6a9a5edc895b1583",
+      "it": {
+        "summary": "Impatto RENOVA: Segnalazione della community su un possibile conflitto tra l’istruzione mostrata dal Race Director durante il giro di formazione e la successiva valutazione disciplinare. Un pilota riferisce di aver superato il leader dopo essere stato invitato a farlo dal sistema, per poi ricevere una squalifica per vantaggio indebito. Il problema può comportare penalità competitive e rende ambiguo il comportamento corretto nelle partenze multiclass con più pace car.\n\nSintomo: Durante il giro di formazione, il sistema può ordinare di superare un’auto che ha perso la propria posizione; dopo il sorpasso, il pilota può comunque essere ritenuto responsabile di aver acquisito un vantaggio e ricevere una squalifica.\n\nNovità: Nuova segnalazione relativa alle procedure di partenza multiclass con più pace car introdotte nella Season 1. Il comportamento è riportato dalla community come incoerente tra il messaggio del Race Director, l’ordine di posizione e l’applicazione della sanzione.",
+        "title": "Nuovo sistema di partenza: istruzione del Race Director a superare un’auto seguita da squalifica per vantaggio indebito",
+        "workaround": "In attesa di chiarimenti ufficiali, conservare la registrazione del messaggio del Race Director e della sequenza di formazione; evitare di basarsi esclusivamente sull’ordine mostrato se l’auto superata rientra successivamente nella posizione originale."
+      },
+      "published_utc": "2026-12-24T08:48:22+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — New updated start system",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ys7obo/new_updated_start_system/"
+        },
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AGGIORNAMENTO DEL SIMULATORE;",
