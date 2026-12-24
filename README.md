@@ -4,7 +4,7 @@ Public, read-only feed consumed by **RENOVA Simulator News Hub**.
 
 ## Get the Android app | Scarica l'app Android
 
-[![Get RENOVA on Google Play](https://img.shields.io/badge/Google%20Play-RENOVA%20Simulator%20News%20Hub-34a853?logo=googleplay)](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews)
+[![RENOVA Simulator News Hub — Sim racing news, all in one place](https://renova-homepage-anteprima.mighty-cod-3462.chatgpt.site/assets/banner.png)](https://play.google.com/store/apps/details?id=com.renovacompetition.simnews)
 
 **Independent sim racing news for iRacing and Le Mans Ultimate, in one place.** Read the latest standard news without signing in. Optional annual subscriptions offer ad-free reading (PRO) and access to independent technical reports (FULL).
 
