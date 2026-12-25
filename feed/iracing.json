@@ -1,7 +1,43 @@
 {
-  "feed_version": 195,
-  "generated_utc": "2026-12-25T08:58:17+00:00",
+  "feed_version": 196,
+  "generated_utc": "2026-12-25T16:31:03+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TUTTE LE SESSIONI CON VETTURE",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "change_reason": "NEW",
+      "competitive_impact": "CAMBIAMENTO COMPETIT",
+      "confidence": 98,
+      "en": {
+        "summary": "Summary: GT4 setups, pressures, degradation management, and driving references may no longer transfer from the previous behavior. The change can alter competitiveness and operating windows across the class.\n\nSymptom: GT4 cars may show different surface temperatures, grip recovery, lockup behavior, and load response than in the previous build; steering response and ABS behavior have also changed.\n\nWhat changed: iRacing updated GT4 dry tires to improve heat generation and conduction modeling, grip retention under load, and recovery after lockups or slides. Fuel tank sizes, fuel economy, sideforce and downforce balance, power steering assistance, ABS, toe adjustment, and the wheel-damage meatball threshold were also changed.",
+        "title": "GT4: major tire-model update changes thermal behavior, grip, and aerodynamic balance",
+        "workaround": "Revalidate setups, tire pressures, brake bias, ABS, and stint strategies; do not directly compare lap times or degradation with previous sessions without accounting for the new build."
+      },
+      "id": "7ea3036dfe646590b09b6a06",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "52dbec6e341df91a54ca",
+      "it": {
+        "summary": "Impatto RENOVA: I setup GT4, le pressioni, la gestione del degrado e i riferimenti di guida potrebbero non essere più trasferibili rispetto al comportamento precedente. La modifica può alterare la competitività e le finestre operative dell'intera classe.\n\nSintomo: Le vetture GT4 possono mostrare temperature superficiali, recupero del grip, comportamento in bloccaggio e risposta al carico diversi rispetto alla build precedente; sono cambiati anche la risposta dello sterzo e il comportamento dell'ABS.\n\nNovità: iRacing ha aggiornato gli pneumatici asciutti GT4 per migliorare la modellazione della generazione e della conduzione del calore, il mantenimento del grip sotto carico e il recupero dopo bloccaggi o sbandate. Sono stati modificati anche le dimensioni del serbatoio del carburante, il consumo di carburante, il bilanciamento tra sideforce e downforce, l'assistenza del servosterzo, l'ABS, la regolazione del toe e la soglia meatball dei danni alle ruote.",
+        "title": "GT4: un importante aggiornamento del modello degli pneumatici modifica il comportamento termico, il grip e il bilanciamento aerodinamico",
+        "workaround": "Convalidare nuovamente setup, pressioni degli pneumatici, ripartizione di frenata, ABS e strategie di stint; non confrontare direttamente i tempi sul giro o il degrado con le sessioni precedenti senza tenere conto della nuova build."
+      },
+      "published_utc": "2026-12-25T16:31:03+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes [2026.12.08.01]",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI DI GUIDA E GARA CON W",

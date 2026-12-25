@@ -1,7 +1,26 @@
 {
-  "feed_version": 195,
-  "generated_utc": "2026-12-25T08:58:17+00:00",
+  "feed_version": 196,
+  "generated_utc": "2026-12-25T16:31:03+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "en": {
+        "title": "GT4: major tire-model update changes thermal behavior, grip, and aerodynamic balance"
+      },
+      "id": "7ea3036dfe646590b09b6a06",
+      "is_integrity": false,
+      "it": {
+        "title": "GT4: un importante aggiornamento del modello degli pneumatici modifica il comportamento termico, il grip e il bilanciamento aerodinamico"
+      },
+      "published_utc": "2026-12-25T16:31:03+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",
