@@ -1,7 +1,43 @@
 {
-  "feed_version": 194,
-  "generated_utc": "2026-12-24T08:48:24+00:00",
+  "feed_version": 195,
+  "generated_utc": "2026-12-25T08:58:17+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI GUIDA E GARA CON W",
+      "build": "Non indicata",
+      "category": "FFB/input",
+      "change_reason": "NEW",
+      "competitive_impact": "PERDITA TEMPORANEA D",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: A community report suggests a possible abnormal interaction between the updated kerbs and VNM wheelbase protection: seemingly minor impacts may trigger the wheelbase protection and interrupt FFB for about one second. Similar behavior was reportedly observed at other circuits, but it is not yet clear whether the cause is iRacing, kerb geometry, or wheelbase configuration.\n\nSymptom: When driving over specific Paul Ricard kerbs, a VNM wheelbase may trigger its crash protection; FFB disappears for about one second. Another report describes a sudden steering pull followed by a disconnect after hitting a kerb.\n\nWhat changed: New report published on December 24, 2026, suggesting a reproducible issue on Paul Ricard kerbs and possible occurrence at other tracks.",
+        "title": "Paul Ricard kerbs may trigger VNM wheelbase crash protection and cause temporary FFB loss",
+        "workaround": "No confirmed workaround. Temporarily avoid the affected kerbs and check the wheelbase crash-protection configuration; no iRacing-side fix has been confirmed."
+      },
+      "id": "24bd8ac12eee4ae4eab0b47a",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "f89f70377561cc84c8bd",
+      "it": {
+        "summary": "Impatto RENOVA: Una segnalazione della community suggerisce una possibile interazione anomala tra i cordoli aggiornati e la protezione del wheelbase VNM: impatti apparentemente minori potrebbero attivare la protezione del wheelbase e interrompere l'FFB per circa un secondo. Un comportamento simile sarebbe stato osservato anche su altri circuiti, ma non è ancora chiaro se la causa sia iRacing, la geometria dei cordoli o la configurazione del wheelbase.\n\nSintomo: Quando si passa sopra specifici cordoli di Paul Ricard, un wheelbase VNM potrebbe attivare la propria crash protection; l'FFB scompare per circa un secondo. Un'altra segnalazione descrive un improvviso strattone allo sterzo, seguito da una disconnessione dopo aver colpito un cordolo.\n\nNovità: Nuova segnalazione pubblicata il 24 dicembre 2026, che suggerisce un problema riproducibile sui cordoli di Paul Ricard e una possibile occorrenza anche su altre piste.",
+        "title": "I cordoli di Paul Ricard potrebbero attivare la crash protection del wheelbase VNM e causare una perdita temporanea di FFB",
+        "workaround": "Nessun workaround confermato. Evitare temporaneamente i cordoli interessati e controllare la configurazione della crash protection del wheelbase; non è stata confermata alcuna correzione lato iRacing."
+      },
+      "published_utc": "2026-12-25T08:58:17+00:00",
+      "renova_relevance": 82,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Paul Ricard Kerbs",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yskpwj/paul_ricard_kerbs/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SIM UI E CONFIGURAZIONE GRAFIC",
