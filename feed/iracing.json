@@ -1,7 +1,43 @@
 {
-  "feed_version": 196,
-  "generated_utc": "2026-12-25T16:31:03+00:00",
+  "feed_version": 198,
+  "generated_utc": "2026-12-26T08:37:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI GARA E CARICAMENTO",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "PERDITA DI FEEDBACK",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The new report increases the issue’s priority: the driver may enter a race without FFB while steering remains functional. The problem was observed on at least two cars, and restarting the simulator does not appear to resolve it; the wheel base must be power-cycled.\n\nSymptom: The Moza R12 enters the session without force feedback while steering continues to work. The problem occurs on at least two cars and may persist when moving to a new session.\n\nWhat changed: On December 25, a new report confirmed the behavior and clarified that restarting the simulator was not found to be an effective solution; the user considers powering the wheel base off and on necessary.",
+        "title": "Update: Moza R12 FFB loss on race-session entry confirmed, with steering still operational",
+        "workaround": "Power-cycle the wheel base before rejoining a race; also check USB connections, Pit House, and conflicting software. The workaround is not officially confirmed."
+      },
+      "id": "ce99a7ecd9228c7bafbed373",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "45e0416f896631fef20d",
+      "it": {
+        "summary": "Impatto RENOVA: Il nuovo report aumenta la priorità del problema: il pilota può entrare in una gara senza FFB, mentre lo sterzo rimane funzionale. Il problema è stato osservato su almeno due auto e il riavvio del simulatore non sembra risolverlo; la wheelbase deve essere spenta e riaccesa.\n\nSintomo: Il Moza R12 entra nella sessione senza force feedback, mentre lo sterzo continua a funzionare. Il problema si verifica su almeno due auto e può persistere passando a una nuova sessione.\n\nNovità: Il 25 dicembre, un nuovo report ha confermato il comportamento e ha chiarito che il riavvio del simulatore non è risultato una soluzione efficace; l'utente ritiene necessario spegnere e riaccendere la wheelbase.",
+        "title": "Aggiornamento: confermata la perdita di FFB su Moza R12 all'ingresso nella sessione di gara, con lo sterzo ancora operativo",
+        "workaround": "Spegnere e riaccendere la wheelbase prima di rientrare in gara; controllare anche le connessioni USB, Pit House e gli eventuali software in conflitto. Il workaround non è ufficialmente confermato."
+      },
+      "published_utc": "2026-12-26T08:37:11+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Moza R12 No FFB when starting iRacing ([reddit.com](https://www.reddit.com/r/iRacing/commen",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ys9gdt/moza_r12_no_ffb_when_starting_iracing/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "TUTTE LE SESSIONI CON VETTURE",

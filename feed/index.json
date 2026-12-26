@@ -1,7 +1,45 @@
 {
-  "feed_version": 196,
-  "generated_utc": "2026-12-25T16:31:03+00:00",
+  "feed_version": 198,
+  "generated_utc": "2026-12-26T08:37:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "FFB/input",
+      "en": {
+        "title": "Update: Moza R12 FFB loss on race-session entry confirmed, with steering still operational"
+      },
+      "id": "ce99a7ecd9228c7bafbed373",
+      "is_integrity": false,
+      "it": {
+        "title": "Aggiornamento: confermata la perdita di FFB su Moza R12 all'ingresso nella sessione di gara, con lo sterzo ancora operativo"
+      },
+      "published_utc": "2026-12-26T08:37:11+00:00",
+      "renova_relevance": 91,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "1.5; build specifica non indicata",
+      "category": "FFB/input/hardware/software",
+      "en": {
+        "title": "New confirmation: FFB problems persist with the Logitech G920 after V1.5"
+      },
+      "id": "20b880d77dc48c0a6427bec2",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma: i problemi di FFB persistono con il Logitech G920 dopo V1.5"
+      },
+      "published_utc": "2026-12-26T08:37:10+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2026.12.08.01",

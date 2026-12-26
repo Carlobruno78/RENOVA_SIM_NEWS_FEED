@@ -1,7 +1,43 @@
 {
-  "feed_version": 196,
-  "generated_utc": "2026-12-25T16:31:03+00:00",
+  "feed_version": 198,
+  "generated_utc": "2026-12-26T08:37:11+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "OFFLINE E ONLINE; MODALITÀ SPE",
+      "build": "1.5; build specifica non indicata",
+      "category": "FFB/input/hardware/software",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "POSSIBILE PERDITA DE",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The report reopens the risk of FFB loss or abnormal FFB behaviour on the Logitech G920 after V1.5. It can compromise vehicle control and create a competitive impact, but the available thread does not yet provide enough technical detail to distinguish complete loss, clipping, or a configuration problem.\n\nSymptom: A Steam thread updated within the window reports that the Logitech G920 FFB issue is still present. The available summary does not specify the exact failure moment, duration, or whether input is lost at the same time.\n\nWhat changed: A new community confirmation after V1.5 of a regression already observed across multiple FFB devices; the G920 expands the affected hardware scope.",
+        "title": "New confirmation: FFB problems persist with the Logitech G920 after V1.5",
+        "workaround": "No verified workaround is provided by the consulted source. Do not treat restarting the game or reconnecting the device as a confirmed fix without subsequently checking FFB and input operation."
+      },
+      "id": "20b880d77dc48c0a6427bec2",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "4e78477b835cc28bf569",
+      "it": {
+        "summary": "Impatto RENOVA: La segnalazione riapre il rischio di perdita del FFB o di comportamento anomalo del FFB sul Logitech G920 dopo V1.5. Può compromettere il controllo del veicolo e avere un impatto competitivo, ma la discussione disponibile non fornisce ancora dettagli tecnici sufficienti per distinguere tra perdita completa, clipping o un problema di configurazione.\n\nSintomo: Una discussione su Steam aggiornata nella finestra temporale indicata segnala che il problema di FFB del Logitech G920 è ancora presente. Il riepilogo disponibile non specifica il momento esatto del guasto, la durata né se l'input venga perso nello stesso momento.\n\nNovità: Una nuova conferma della community, dopo V1.5, di una regressione già osservata su più dispositivi FFB; il G920 amplia la gamma dell'hardware interessato.",
+        "title": "Nuova conferma: i problemi di FFB persistono con il Logitech G920 dopo V1.5",
+        "workaround": "La fonte consultata non fornisce alcun workaround verificato. Non considerare il riavvio del gioco o la riconnessione del dispositivo come una correzione confermata senza verificare successivamente il funzionamento del FFB e dell'input."
+      },
+      "published_utc": "2026-12-26T08:37:10+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Steam Community – Le Mans Ultimate General Discussions",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/discussions/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "VR, SOPRATTUTTO CON OPENXR TOO",
