@@ -1,7 +1,26 @@
 {
-  "feed_version": 199,
-  "generated_utc": "2026-12-26T14:02:54+00:00",
+  "feed_version": 200,
+  "generated_utc": "2026-12-26T14:10:09+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Build non indicata; LMU corrente",
+      "category": "software/crash/anti-cheat",
+      "en": {
+        "title": "New confirmation: launch problems associated with Easy Anti-Cheat"
+      },
+      "id": "92aae4bcfd397540d50c4364",
+      "is_integrity": true,
+      "it": {
+        "title": "Nuova conferma: problemi di avvio associati a Easy Anti-Cheat"
+      },
+      "published_utc": "2026-12-26T14:10:09+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2027 Season 1; versione esatta non indicata",

@@ -1,7 +1,43 @@
 {
-  "feed_version": 199,
-  "generated_utc": "2026-12-26T14:02:54+00:00",
+  "feed_version": 200,
+  "generated_utc": "2026-12-26T14:10:09+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "AVVIO DEL GIOCO E ACCESSO ONLI",
+      "build": "Build non indicata; LMU corrente",
+      "category": "software/crash/anti-cheat",
+      "change_reason": "NEW",
+      "competitive_impact": "IMPOSSIBILITÀ DI PAR",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The report indicates that some users may be unable to launch LMU or may encounter a block related to the EAC check. The main impact is complete loss of game availability and online access; there is no evidence that this is a ban or a correct cheat detection.\n\nSymptom: A recent Steam thread describes a launch failure associated with the anti-cheat and the PC trusting the application. The available summary does not specify the error code, the exact loading stage, or whether a crash occurs after the Studio 397 logo.\n\nWhat changed: A reconfirmation within the observation window of an existing EAC launch problem; no new ban-wave or cheat-detection mechanism is evidenced.",
+        "title": "New confirmation: launch problems associated with Easy Anti-Cheat",
+        "workaround": "No verified workaround is provided by the consulted source. Reinstalling EAC is not confirmed as a solution for this report."
+      },
+      "id": "92aae4bcfd397540d50c4364",
+      "integrity_type": "ANTI-CHEAT startup compatibility / availability",
+      "is_integrity": true,
+      "issue_id": "5338f4008b5645cba436",
+      "it": {
+        "summary": "Impatto RENOVA: Il report indica che alcuni utenti potrebbero non riuscire ad avviare LMU oppure potrebbero riscontrare un blocco relativo al controllo EAC. L'impatto principale è la completa indisponibilità del gioco e dell'accesso online; non ci sono prove che si tratti di una sospensione o di un corretto rilevamento di cheat.\n\nSintomo: Un recente thread su Steam descrive un errore di avvio associato all'anti-cheat e al fatto che il PC consideri attendibile l'applicazione. Il riepilogo disponibile non specifica il codice di errore, la fase esatta del caricamento, né se si verifichi un crash dopo il logo Studio 397.\n\nNovità: Una riconferma, all'interno della finestra di osservazione, di un problema di avvio EAC già esistente; non emerge alcuna prova di una nuova ondata di sospensioni o di un meccanismo di rilevamento dei cheat.",
+        "title": "Nuova conferma: problemi di avvio associati a Easy Anti-Cheat",
+        "workaround": "Nessun workaround verificato è fornito dalla fonte consultata. Reinstallare EAC non è confermato come soluzione per questo report."
+      },
+      "published_utc": "2026-12-26T14:10:09+00:00",
+      "renova_relevance": 100,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Steam Community – Le Mans Ultimate General Discussions",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/discussions/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "OFFLINE E ONLINE; MODALITÀ SPE",
