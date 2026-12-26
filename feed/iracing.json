@@ -1,7 +1,43 @@
 {
-  "feed_version": 198,
-  "generated_utc": "2026-12-26T08:37:11+00:00",
+  "feed_version": 199,
+  "generated_utc": "2026-12-26T14:02:54+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "PARTENZE CON NUOVA PROCEDURA A",
+      "build": "2027 Season 1; versione esatta non indicata",
+      "category": "race control",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO DIRETTO DI P",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The update confirms a concrete operational risk in the new start system: following the on-screen Race Director instruction may still result in a protest and disqualification. The rejected appeal increases the procedural severity of the issue for official races and championships.\n\nSymptom: During the formation lap, the Race Director instructs the driver to pass a car that has lost position or gone off track. The driver follows the instruction, starts at the front of the field, and is later disqualified for gaining an unfair advantage.\n\nWhat changed: On December 25, the driver reported that the appeal was rejected and that they were told after the fact that they should have ignored the Race Director instruction. This confirms a contradiction between the system command and the disciplinary outcome.",
+        "title": "Update: appeal rejected after following the Race Director instruction to pass a car",
+        "workaround": "Do not pass a car during the formation lap without retaining evidence of the instruction and, where possible, seek clarification from iRacing before racing. This is only a precaution and does not fix the system behavior."
+      },
+      "id": "8df4e015dfc56e46df8630d0",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "079c6a9a5edc895b1583",
+      "it": {
+        "summary": "Impatto RENOVA: L'aggiornamento conferma un rischio operativo concreto nel nuovo sistema di partenza: seguire l'istruzione a schermo del Race Director può comunque comportare una protesta e la squalifica. L'appello respinto aumenta la gravità procedurale del problema per le gare e i campionati ufficiali.\n\nSintomo: Durante il giro di formazione, il Race Director istruisce il pilota a superare una vettura che ha perso posizione o è uscita di pista. Il pilota segue l'istruzione, parte davanti al gruppo e in seguito viene squalificato per aver ottenuto un vantaggio sleale.\n\nNovità: Il 25 dicembre, il pilota ha riferito che l'appello è stato respinto e che gli è stato detto a posteriori che avrebbe dovuto ignorare l'istruzione del Race Director. Questo conferma una contraddizione tra il comando del sistema e l'esito disciplinare.",
+        "title": "Aggiornamento: appello respinto dopo aver seguito l'istruzione del Race Director di superare una vettura",
+        "workaround": "Non superare una vettura durante il giro di formazione senza conservare prove dell'istruzione e, ove possibile, chiedere chiarimenti a iRacing prima di gareggiare. Questa è solo una precauzione e non risolve il comportamento del sistema."
+      },
+      "published_utc": "2026-12-26T14:02:54+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – New updated start system ([reddit.com](https://www.reddit.com/r/iRacing/comments/1ys7obo/ne",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ys7obo/new_updated_start_system/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI DI GARA E CARICAMENTO",

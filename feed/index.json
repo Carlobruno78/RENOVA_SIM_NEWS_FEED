@@ -1,7 +1,26 @@
 {
-  "feed_version": 198,
-  "generated_utc": "2026-12-26T08:37:11+00:00",
+  "feed_version": 199,
+  "generated_utc": "2026-12-26T14:02:54+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2027 Season 1; versione esatta non indicata",
+      "category": "race control",
+      "en": {
+        "title": "Update: appeal rejected after following the Race Director instruction to pass a car"
+      },
+      "id": "8df4e015dfc56e46df8630d0",
+      "is_integrity": false,
+      "it": {
+        "title": "Aggiornamento: appello respinto dopo aver seguito l'istruzione del Race Director di superare una vettura"
+      },
+      "published_utc": "2026-12-26T14:02:54+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "2026.12.08.01",
