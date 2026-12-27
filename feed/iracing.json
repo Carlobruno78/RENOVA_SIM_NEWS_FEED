@@ -1,7 +1,53 @@
 {
-  "feed_version": 200,
-  "generated_utc": "2026-12-26T14:10:09+00:00",
+  "feed_version": 201,
+  "generated_utc": "2026-12-27T10:09:09+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI GARA E INGRESSO IN",
+      "build": "2026.12.08.01; build non confermata dalla fonte",
+      "category": "FFB/input",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "PERDITA DEL FEEDBACK",
+      "confidence": 70,
+      "en": {
+        "summary": "Summary: New community confirmation of an FFB initialization problem with Moza hardware: in addition to the known Moza R12 case, a Moza R5 user reports intermittent or completely missing FFB while steering and other inputs may remain available. The defect may recur when loading subsequent races and can compromise competitive driving from session entry.\n\nSymptom: With a Moza R5, FFB may be completely absent or feel numb at startup; the problem may recur when entering a new race even after closing the previous one. In a separate Moza R12 confirmation, steering remains operational while FFB is missing.\n\nWhat changed: The scope of the known issue expands from Moza R12 to Moza R5. The latest confirmation also indicates that restarting the simulator alone may not be sufficient: FFB returns after a wheelbase software restart or after powering the wheelbase off and on.",
+        "title": "Update: session-start FFB loss also affects Moza R5 and may persist across races",
+        "workaround": "Unconfirmed community workaround: start Pit House before iRacing; if FFB is missing, perform a software restart of the wheelbase or power-cycle it before rejoining the session. Also check for conflicts with SimHub, plugins, overlays, or other software accessing the device."
+      },
+      "id": "d471b6998ec32ee8e2300728",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "45e0416f896631fef20d",
+      "it": {
+        "summary": "Impatto RENOVA: Nuova conferma dalla community di un problema di inizializzazione dell'FFB con hardware Moza: oltre al caso noto della Moza R12, un utente con Moza R5 segnala FFB intermittente o completamente assente, mentre lo sterzo e altri input possono rimanere disponibili. Il difetto può ripresentarsi durante il caricamento delle gare successive e compromettere la guida competitiva fin dall'ingresso in sessione.\n\nSintomo: Con una Moza R5, l'FFB può essere completamente assente o risultare attenuato all'avvio; il problema può ripresentarsi quando si entra in una nuova gara anche dopo aver chiuso quella precedente. In una conferma separata relativa alla Moza R12, lo sterzo rimane operativo mentre l'FFB è assente.\n\nNovità: L'ambito del problema noto si estende dalla Moza R12 alla Moza R5. L'ultima conferma indica anche che il solo riavvio del simulatore potrebbe non essere sufficiente: l'FFB ritorna dopo un riavvio software della wheelbase o dopo aver spento e riacceso la wheelbase.",
+        "title": "Aggiornamento: la perdita di FFB all'avvio della sessione colpisce anche Moza R5 e può persistere tra una gara e l'altra",
+        "workaround": "Workaround della community non confermato: avvia Pit House prima di iRacing; se l'FFB è assente, esegui un riavvio software della wheelbase oppure spegnila e riaccendila prima di rientrare nella sessione. Controlla anche eventuali conflitti con SimHub, plugin, overlay o altro software che accede al dispositivo."
+      },
+      "published_utc": "2026-12-27T10:09:09+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Why is my FFB so inconsistent?",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yuc2qs/why_is_my_ffb_so_inconsistent/"
+        },
+        {
+          "name": "Reddit r/iRacing — Moza r12 No FFB when starting iracing",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1ys9gdt/moza_r12_no_ffb_when_starting_iracing/"
+        },
+        {
+          "name": "Reddit r/moza — Moza r12 No FFB when starting iracing",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/moza/comments/1ys9gij/moza_r12_no_ffb_when_starting_iracing/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "PARTENZE CON NUOVA PROCEDURA A",

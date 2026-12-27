@@ -1,7 +1,26 @@
 {
-  "feed_version": 200,
-  "generated_utc": "2026-12-26T14:10:09+00:00",
+  "feed_version": 201,
+  "generated_utc": "2026-12-27T10:09:09+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01; build non confermata dalla fonte",
+      "category": "FFB/input",
+      "en": {
+        "title": "Update: session-start FFB loss also affects Moza R5 and may persist across races"
+      },
+      "id": "d471b6998ec32ee8e2300728",
+      "is_integrity": false,
+      "it": {
+        "title": "Aggiornamento: la perdita di FFB all'avvio della sessione colpisce anche Moza R5 e può persistere tra una gara e l'altra"
+      },
+      "published_utc": "2026-12-27T10:09:09+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Build non indicata; LMU corrente",
