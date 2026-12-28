@@ -1,7 +1,43 @@
 {
-  "feed_version": 201,
-  "generated_utc": "2026-12-27T10:09:09+00:00",
+  "feed_version": 202,
+  "generated_utc": "2026-12-28T20:47:54+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SINGLE-PLAYER E ONLINE",
+      "build": "LMU corrente; build non indicata",
+      "category": "hardware/input/software/race control",
+      "change_reason": "NEW",
+      "competitive_impact": "POSSIBILE PERDITA IM",
+      "confidence": 58,
+      "en": {
+        "summary": "Summary: A community report describes behavior that simultaneously changes the gear state, pit limiter and regeneration level without intentional input. This can cause loss of control, incidents and SR/DR penalties in both offline and online sessions. No independent confirmations or verified attribution to LMU, PXN drivers or duplicate bindings were found at this time.\n\nSymptom: With a PXN V10, the car reportedly shifts into neutral, the pit limiter activates and regeneration jumps to maximum at the same time, without any control input. The issue is reported in both single-player and online sessions.\n\nWhat changed: New report published in the observation window; the case is distinct from the existing Moza/VNM throttle and brake lockups because it involves multiple simultaneous commands and is specific to the PXN V10.",
+        "title": "PXN V10: simultaneous unexpected commands while driving",
+        "workaround": ""
+      },
+      "id": "08b987651e3d6b3bca88fed3",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "51ff81781a620c775c9f",
+      "it": {
+        "summary": "Impatto RENOVA: Una segnalazione della community descrive un comportamento che modifica simultaneamente lo stato della marcia, il pit limiter e il livello di rigenerazione senza alcun input intenzionale. Questo può causare perdita di controllo, incidenti e penalità SR/DR sia nelle sessioni offline sia in quelle online. Al momento non sono state trovate conferme indipendenti né attribuzioni verificate a LMU, ai driver PXN o a binding duplicati.\n\nSintomo: Con un PXN V10, l'auto passa, secondo quanto riportato, in folle; si attiva il pit limiter e la rigenerazione salta al massimo contemporaneamente, senza alcun input di controllo. Il problema è segnalato sia nelle sessioni single-player sia in quelle online.\n\nNovità: Nuova segnalazione pubblicata nella finestra di osservazione; il caso è distinto dai blocchi esistenti di acceleratore e freno Moza/VNM perché coinvolge più comandi simultanei ed è specifico del PXN V10.",
+        "title": "PXN V10: comandi simultanei imprevisti durante la guida",
+        "workaround": ""
+      },
+      "published_utc": "2026-12-28T20:47:54+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Steam Community – PXN V10 problem",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/"
+        }
+      ],
+      "status": "UNVERIFIED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AVVIO DEL GIOCO E ACCESSO ONLI",
