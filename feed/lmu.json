@@ -1,7 +1,43 @@
 {
-  "feed_version": 204,
-  "generated_utc": "2026-12-30T08:41:29+00:00",
+  "feed_version": 205,
+  "generated_utc": "2026-12-30T22:45:59+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "ONLINE, HOSTED SERVERS, TEAM E",
+      "build": "1.5",
+      "category": "network/netcode/race control",
+      "change_reason": "STATUS INVESTIGATING → WORKAROUND",
+      "competitive_impact": "PUÒ RIDURRE COLLISIO",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The patch materially changes handling of disconnects and high latency: high-latency clients are now ghosted instead of hidden, while sessions attempt automatic reconnection after an interruption.\n\nSymptom: Teleporting, missing cars, or apparent collisions during high latency and temporary connection loss.\n\nWhat changed: V1.5 adds automatic reconnection, ghosting for high-latency clients, updated ghost-rendering thresholds, and optimizations to lap-update sharing.",
+        "title": "V1.5 adds high-latency ghosting and automatic online-session reconnection",
+        "workaround": "Use a stable connection and avoid an aggressive rejoin until the session has completed reconnection."
+      },
+      "id": "209d594aeb06d1752a1e83d6",
+      "integrity_type": "Impatto sul netcode competitivo e sulla validità delle colli",
+      "is_integrity": false,
+      "issue_id": "997c24f0556d64382214",
+      "it": {
+        "summary": "Impatto RENOVA: La patch modifica in modo sostanziale la gestione delle disconnessioni e dell'alta latenza: i client con latenza elevata ora vengono ghostati invece di essere nascosti, mentre le sessioni tentano la riconnessione automatica dopo un'interruzione.\n\nSintomo: Teletrasporti, auto mancanti o collisioni apparenti in caso di latenza elevata e perdita temporanea della connessione.\n\nNovità: V1.5 aggiunge la riconnessione automatica, il ghosting per i client ad alta latenza, soglie aggiornate per il rendering dei ghost e ottimizzazioni alla condivisione degli aggiornamenti sul giro.",
+        "title": "V1.5 aggiunge il ghosting ad alta latenza e la riconnessione automatica alle sessioni online",
+        "workaround": "Usa una connessione stabile ed evita un rientro aggressivo finché la sessione non ha completato la riconnessione."
+      },
+      "published_utc": "2026-12-30T22:45:59+00:00",
+      "renova_relevance": 97,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate – Update V1.5 release notes",
+          "tier": "COMMUNITY",
+          "url": "https://steamcommunity.com/app/2399420/allnews"
+        }
+      ],
+      "status": "WORKAROUND",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SINGLE-PLAYER E ONLINE; MOZA R",
