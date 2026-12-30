@@ -1,7 +1,79 @@
 {
-  "feed_version": 202,
-  "generated_utc": "2026-12-28T20:47:54+00:00",
+  "feed_version": 204,
+  "generated_utc": "2026-12-30T08:41:29+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SINGLE-PLAYER E ONLINE; MOZA R",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/setup/physics",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO DI PERDITA D",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The report materially broadens the scope of the already recorded severe flat-spot and oscillation symptoms: the phenomenon is described on a Moza R16 Ultra, especially under braking with cold tyres and after a spin, and may persist on straights. It can cause loss of precision, hardware strain, and unpredictable reactions in races.\n\nSymptom: The Moza R16 Ultra produces a loud high-frequency vibration or buzzing, especially under braking with cold tyres and after a spin. In some cases, the rattling continues while driving straight without significant steering input.\n\nWhat changed: A new report during the observation window provides more detail on the hardware, operating conditions, and persistence of the phenomenon. It is deduplicated with the historical severe flat-spot vibration issue, although FFB oscillation may also be involved.",
+        "title": "New confirmation of severe FFB rattling on Moza R16 Ultra with cold tyres or after a spin",
+        "workaround": "The source reports that increasing FFB smoothing reduces the rattling, but may remove some detail. It also suggests reducing the 100 Hz band in Moza’s FFB equalizer and checking other bands that may be responsible."
+      },
+      "id": "f233bd8a3b5e3da8e381e4b4",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "93c26599e6ab2cc1a197",
+      "it": {
+        "summary": "Impatto RENOVA: La segnalazione amplia in modo sostanziale la portata dei gravi sintomi di flat spot e oscillazione già registrati: il fenomeno è descritto su un Moza R16 Ultra, soprattutto in frenata con gomme fredde e dopo un testacoda, e può persistere anche sui rettilinei. Può causare perdita di precisione, sollecitazione dell'hardware e reazioni imprevedibili in gara.\n\nSintomo: Il Moza R16 Ultra produce una forte vibrazione o un ronzio ad alta frequenza, soprattutto in frenata con gomme fredde e dopo un testacoda. In alcuni casi, il rattling continua anche in rettilineo senza input di sterzo significativi.\n\nNovità: Una nuova segnalazione durante la finestra di osservazione fornisce maggiori dettagli sull'hardware, sulle condizioni operative e sulla persistenza del fenomeno. È deduplicata con lo storico problema di grave vibrazione da flat spot, anche se potrebbe essere coinvolta anche un'oscillazione FFB.",
+        "title": "Nuova conferma di un forte rattling FFB su Moza R16 Ultra con gomme fredde o dopo un testacoda",
+        "workaround": "La fonte riferisce che aumentare lo smoothing del FFB riduce il rattling, ma può eliminare parte del dettaglio. Suggerisce anche di ridurre la banda 100 Hz nell'equalizzatore FFB di Moza e di controllare altre bande che potrebbero esserne responsabili."
+      },
+      "published_utc": "2026-12-30T08:41:29+00:00",
+      "renova_relevance": 84,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Reddit – Moza R16 Ultra: Loud FFB rattling on cold tyres and after spins",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/LeMans_Ultimate/comments/1ywh1cu/moza_r16_ultra_loud_ffb_rattling_on_cold_tyres/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SINGLE-PLAYER E ONLINE; VETTUR",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/setup/physics",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO DI PERDITA D",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The updated report confirms that straight-line Hypercar oscillation remains reproducible in the current version and can compromise control, lap times, and race safety. The problem is consistent with the previously recorded case involving Moza wheelbases and the Ferrari 499P.\n\nSymptom: The wheel oscillates severely on straights when driving Hypercars. The source does not provide a complete reproduction or identify a single hardware base.\n\nWhat changed: A new report was posted during the observation window: the known defect is reported again as an active issue, with no evidence of resolution or restriction to a specific configuration.",
+        "title": "New confirmation of severe Hypercar oscillations on straights",
+        "workaround": "No verified workaround is provided in the report. Reducing FFB gain or applying moderate filtering may reduce the oscillation, but can also reduce feedback detail."
+      },
+      "id": "79c03ae7357ef750a0651753",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "b4c401bf8b4d8cc11b14",
+      "it": {
+        "summary": "Impatto RENOVA: Il report aggiornato conferma che l'oscillazione delle Hypercar in rettilineo resta riproducibile nella versione corrente e può compromettere il controllo, i tempi sul giro e la sicurezza in gara. Il problema è coerente con il caso registrato in precedenza che coinvolgeva le wheelbase Moza e la Ferrari 499P.\n\nSintomo: Il volante oscilla in modo grave sui rettilinei quando si guidano le Hypercar. La fonte non fornisce una procedura di riproduzione completa né identifica una singola base hardware.\n\nNovità: Durante la finestra di osservazione è stato pubblicato un nuovo report: il difetto noto viene nuovamente segnalato come problema attivo, senza prove di risoluzione né di limitazione a una configurazione specifica.",
+        "title": "Nuova conferma di gravi oscillazioni delle Hypercar sui rettilinei",
+        "workaround": "Nel report non viene fornito alcun workaround verificato. Ridurre il guadagno FFB o applicare un filtraggio moderato può ridurre l'oscillazione, ma può anche ridurre il dettaglio del feedback."
+      },
+      "published_utc": "2026-12-30T08:41:28+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "sources": [
+        {
+          "name": "Le Mans Ultimate Community – Hard oscillation with Hypercars on straights",
+          "tier": "COMMUNITY",
+          "url": "https://community.lemansultimate.com/index.php?goto/post=&id=62920"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SINGLE-PLAYER E ONLINE",

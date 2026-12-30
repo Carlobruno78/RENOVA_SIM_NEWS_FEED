@@ -1,7 +1,45 @@
 {
-  "feed_version": 202,
-  "generated_utc": "2026-12-28T20:47:54+00:00",
+  "feed_version": 204,
+  "generated_utc": "2026-12-30T08:41:29+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/setup/physics",
+      "en": {
+        "title": "New confirmation of severe FFB rattling on Moza R16 Ultra with cold tyres or after a spin"
+      },
+      "id": "f233bd8a3b5e3da8e381e4b4",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma di un forte rattling FFB su Moza R16 Ultra con gomme fredde o dopo un testacoda"
+      },
+      "published_utc": "2026-12-30T08:41:29+00:00",
+      "renova_relevance": 84,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "build": "LMU corrente; build non indicata",
+      "category": "FFB/input/hardware/setup/physics",
+      "en": {
+        "title": "New confirmation of severe Hypercar oscillations on straights"
+      },
+      "id": "79c03ae7357ef750a0651753",
+      "is_integrity": false,
+      "it": {
+        "title": "Nuova conferma di gravi oscillazioni delle Hypercar sui rettilinei"
+      },
+      "published_utc": "2026-12-30T08:41:28+00:00",
+      "renova_relevance": 88,
+      "severity": "HIGH",
+      "sim": "LMU",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "LMU corrente; build non indicata",
