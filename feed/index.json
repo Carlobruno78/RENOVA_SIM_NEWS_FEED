@@ -1,7 +1,26 @@
 {
-  "feed_version": 205,
-  "generated_utc": "2026-12-30T22:45:59+00:00",
+  "feed_version": 206,
+  "generated_utc": "2026-12-31T12:13:16+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "graphics/VR",
+      "en": {
+        "title": "Stuttering and pop-in when other drivers join online practice sessions"
+      },
+      "id": "0fcd0bb29ecbc8dc8a434a6b",
+      "is_integrity": false,
+      "it": {
+        "title": "Scatti e pop-in quando altri piloti entrano nelle sessioni di pratica online"
+      },
+      "published_utc": "2026-12-31T12:13:16+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "1.5",

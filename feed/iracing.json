@@ -1,7 +1,43 @@
 {
-  "feed_version": 205,
-  "generated_utc": "2026-12-30T22:45:59+00:00",
+  "feed_version": 206,
+  "generated_utc": "2026-12-31T12:13:16+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI DI PRATICA ONLINE; PO",
+      "build": "Non indicata",
+      "category": "graphics/VR",
+      "change_reason": "NEW",
+      "competitive_impact": "STUTTER E POP-IN DUR",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Recurring visual interruptions in online practice, with possible loss of concentration and competitive risk if loading occurs during a flying lap or close to an official session.\n\nSymptom: Brief stutters, pop-in, and load spikes when new drivers join a practice session. Reports include high-end systems, reduced graphics settings, VR, and multi-monitor configurations.\n\nWhat changed: Material update on December 31, 2026 in a community discussion: the issue is described as more frequent or more noticeable than before and still present on recent hardware. The community suspects loading of physics or assets for newly joined vehicles, but iRacing has not confirmed the cause.",
+        "title": "Stuttering and pop-in when other drivers join online practice sessions",
+        "workaround": "Temporarily lowering graphics settings, reducing the number of visible cars, and regenerating renderer.ini through Graphics Config have been suggested by the community as possible mitigations, but they are neither reliable nor confirmed."
+      },
+      "id": "0fcd0bb29ecbc8dc8a434a6b",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "e03ec4a80bfb5e8b3c94",
+      "it": {
+        "summary": "Impatto RENOVA: Interruzioni visive ricorrenti nella pratica online, con possibile perdita di concentrazione e rischio competitivo se il caricamento avviene durante un flying lap o a ridosso di una sessione ufficiale.\n\nSintomo: Brevi scatti, pop-in e picchi di caricamento quando nuovi piloti entrano in una sessione di pratica. Le segnalazioni includono sistemi di fascia alta, impostazioni grafiche ridotte, VR e configurazioni multi-monitor.\n\nNovità: Aggiornamento sostanziale del 31 dicembre 2026 in una discussione della community: il problema è descritto come più frequente o più evidente rispetto a prima ed è ancora presente su hardware recente. La community sospetta il caricamento della fisica o degli asset dei veicoli appena entrati, ma iRacing non ha confermato la causa.",
+        "title": "Scatti e pop-in quando altri piloti entrano nelle sessioni di pratica online",
+        "workaround": "La community ha suggerito come possibili mitigazioni l'abbassamento temporaneo delle impostazioni grafiche, la riduzione del numero di auto visibili e la rigenerazione di renderer.ini tramite Graphics Config, ma non sono né soluzioni affidabili né confermate."
+      },
+      "published_utc": "2026-12-31T12:13:16+00:00",
+      "renova_relevance": 78,
+      "severity": "MEDIUM",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Stutters when people join in practice",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1x779fo/stutters_when_people_join_in_practice/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI DI GARA E INGRESSO IN",
