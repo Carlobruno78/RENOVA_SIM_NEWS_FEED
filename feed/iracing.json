@@ -1,7 +1,79 @@
 {
-  "feed_version": 208,
-  "generated_utc": "2027-01-01T11:08:30+00:00",
+  "feed_version": 210,
+  "generated_utc": "2027-01-01T11:15:23+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "MODALITÀ CARRIERA; GARE CONTRO",
+      "build": "Non indicata",
+      "category": "race control",
+      "change_reason": "NEW",
+      "competitive_impact": "BANDIERA NERA ERRATA",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: Risk of losing the race result and Career Mode score after celebrating, performing a burnout, or reversing direction at the end of the race. The issue has also been reported in AI races.\n\nSymptom: After crossing the finish line and apparently waiting for the race to end, a celebration maneuver or a lap in the opposite direction can trigger a black flag and move the driver to last place in the official results.\n\nWhat changed: New community confirmation published on December 31, 2026: the behavior was reproduced in Career Mode after a 50-lap race and reported to support. The finish-state logic may continue applying wrong-way or on-track behavior checks before scoring is actually closed; this is a community hypothesis, not a technical confirmation from iRacing.",
+        "title": "Career Mode: post-finish celebration can incorrectly trigger a black flag and invalidate the result",
+        "workaround": "As a precaution, wait until all competitors have finished or returned to the pits and the interface explicitly indicates that scoring has ended; avoid burnouts, reversing, and wrong-way driving before then. This is not a confirmed fix."
+      },
+      "id": "32da972770418ea442e9c0fb",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "745a63838e34316b5616",
+      "it": {
+        "summary": "Impatto RENOVA: Rischio di perdere il risultato della gara e il punteggio della Modalità Carriera dopo una celebrazione, un burnout o una retromarcia al termine della gara. Il problema è stato segnalato anche nelle gare con AI.\n\nSintomo: Dopo aver attraversato la linea del traguardo e aver apparentemente atteso la fine della gara, una manovra celebrativa o un giro in direzione opposta può attivare una bandiera nera e relegare il pilota all'ultimo posto nei risultati ufficiali.\n\nNovità: Nuova conferma della community pubblicata il 31 dicembre 2026: il comportamento è stato riprodotto nella Modalità Carriera dopo una gara di 50 giri ed è stato segnalato al supporto. La logica dello stato di fine gara potrebbe continuare ad applicare controlli sulla guida contromano o sul comportamento in pista prima che il punteggio sia effettivamente chiuso; questa è un'ipotesi della community, non una conferma tecnica da parte di iRacing.",
+        "title": "Modalità Carriera: la celebrazione dopo il traguardo può attivare erroneamente una bandiera nera e invalidare il risultato",
+        "workaround": "Come precauzione, attendi che tutti i concorrenti abbiano finito o siano rientrati ai box e che l'interfaccia indichi esplicitamente che il punteggio è terminato; evita burnout, retromarcia e guida contromano prima di quel momento. Questa non è una soluzione confermata."
+      },
+      "published_utc": "2027-01-01T11:15:23+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit – Don’t Celebrate In career",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yxw3jx/dont_celebrate_in_career/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "SESSIONI CON TELEMETRIA, PLUGI",
+      "build": "2026.12.08.01",
+      "category": "telemetry",
+      "change_reason": "STATUS INVESTIGATING → CONFIRMED",
+      "competitive_impact": "POSSIBILE PERDITA O",
+      "confidence": 97,
+      "en": {
+        "summary": "Summary: The new behavior may break or alter plugins, overlays, and analyzers that depend on the previous session YAML format or the historical 64-car limit. This materially changes telemetry compatibility requirements.\n\nSymptom: Some legacy tools may fail to parse UTF-8 session strings, quoted YAML strings, or telemetry data covering more than 64 cars.\n\nWhat changed: With the 2027 Season 1 release, iRacing logs all cars instead of only the original 64 and enables proper UTF-8 session-string and YAML quoting support by default. The selected locale is also added to the session string.",
+        "title": "iRacing telemetry: UTF-8 session strings by default and expanded logging for all cars may break legacy tools",
+        "workaround": "For tools that have not yet been updated, the release notes document app.ini compatibility options to restore the historical logging limit and previous session-string behavior. Check for plugin updates before using them in official sessions."
+      },
+      "id": "c6a98d468f5c6d9eb98fd195",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "b028024ba86f2d090fd2",
+      "it": {
+        "summary": "Impatto RENOVA: Il nuovo comportamento può rendere inutilizzabili o alterare il funzionamento di plugin, overlay e analizzatori che dipendono dal precedente formato YAML della sessione o dal limite storico di 64 vetture. Ciò modifica in modo sostanziale i requisiti di compatibilità della telemetria.\n\nSintomo: Alcuni strumenti meno recenti potrebbero non interpretare correttamente le stringhe di sessione UTF-8, le stringhe YAML tra virgolette o i dati telemetrici relativi a più di 64 vetture.\n\nNovità: Con il rilascio 2027 Season 1, iRacing registra i dati di tutte le vetture anziché soltanto delle 64 iniziali e abilita per impostazione predefinita la corretta gestione delle stringhe di sessione UTF-8 e delle virgolette YAML. Nella stringa di sessione viene aggiunta anche l'impostazione locale selezionata.",
+        "title": "Telemetria iRacing: stringhe di sessione UTF-8 predefinite e registrazione di tutte le vetture, con possibili incompatibilità per gli strumenti meno recenti",
+        "workaround": "Per gli strumenti non ancora aggiornati, le note di rilascio documentano opzioni di compatibilità nel file app.ini per ripristinare il limite storico di registrazione e il precedente comportamento delle stringhe di sessione. Prima di usare i plugin nelle sessioni ufficiali, verificare la disponibilità di aggiornamenti."
+      },
+      "published_utc": "2027-01-01T11:15:22+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes [2026.12.08.01]",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        }
+      ],
+      "status": "CONFIRMED",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "TEST, PRACTICE E GARE GT3 CON",
