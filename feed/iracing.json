@@ -1,7 +1,48 @@
 {
-  "feed_version": 207,
-  "generated_utc": "2027-01-01T09:41:57+00:00",
+  "feed_version": 208,
+  "generated_utc": "2027-01-01T11:08:30+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "TEST, PRACTICE E GARE GT3 CON",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "change_reason": "OFFICIAL STATUS CONFIRMED → INVESTIGATING",
+      "competitive_impact": "POSSIBILE SVANTAGGIO",
+      "confidence": 69,
+      "en": {
+        "summary": "Summary: The community reports the Porsche 911 GT3 R being approximately 0.5–1.0 seconds per minute of lap time slower after the 2027 Season 1 update. Older setups may fail tech inspection because rear toe is now handled as separate left and right settings; this may alter the car’s competitive balance relative to other GT3 cars.\n\nSymptom: Significantly slower lap times than under the same pre-update conditions; setups from earlier versions or third-party setup providers may fail inspection because rear toe is too low. Loss of straight-line speed and substantially slower behavior at some tracks are also reported.\n\nWhat changed: The report attributes the change to the combination of updated suspension kinematics, reduced torque to compensate for lower tire-scrub drag, separate left/right toe adjustments, and a BoP change reducing vehicle mass by 10 kg and slightly reducing high-speed drag. The causal relationship and any resulting BoP imbalance are not yet confirmed.",
+        "title": "Porsche 911 GT3 R: post-update pace loss and incompatibility with older setups reported",
+        "workaround": "Use a setup updated for the new version, check left and right rear toe separately, and revalidate ride height, balance, and tire-temperature behavior. It is not confirmed that these changes restore the previous pace."
+      },
+      "id": "241386af37f48cf84db8f247",
+      "integrity_type": "COMPETITIVE ISSUE",
+      "is_integrity": false,
+      "issue_id": "32b96f4fad27a8b23f48",
+      "it": {
+        "summary": "Impatto RENOVA: La community segnala che la Porsche 911 GT3 R è più lenta di circa 0.5–1.0 secondi per minuto di tempo sul giro dopo l'aggiornamento 2027 Season 1. I setup meno recenti potrebbero non superare la verifica tecnica perché il toe posteriore ora è gestito come impostazioni separate per sinistra e destra; questo potrebbe alterare l'equilibrio competitivo della vettura rispetto alle altre GT3.\n\nSintomo: Tempi sul giro significativamente più lenti rispetto alle stesse condizioni precedenti all'aggiornamento; i setup di versioni precedenti o di fornitori terzi di setup potrebbero non superare la verifica tecnica perché il toe posteriore è troppo basso. Sono inoltre segnalate una perdita di velocità sul dritto e prestazioni sensibilmente inferiori su alcuni circuiti.\n\nNovità: Il report attribuisce il cambiamento alla combinazione di cinematica delle sospensioni aggiornata, coppia ridotta per compensare il minore drag da tire-scrub, regolazioni separate del toe sinistro e destro e una modifica al BoP che riduce la massa del veicolo di 10 kg e riduce leggermente il drag alle alte velocità. La relazione causale e qualsiasi conseguente squilibrio del BoP non sono ancora confermati.",
+        "title": "Porsche 911 GT3 R: segnalati cali di prestazioni dopo l'aggiornamento e incompatibilità con i setup meno recenti",
+        "workaround": "Usa un setup aggiornato per la nuova versione, controlla separatamente il toe posteriore sinistro e destro e verifica nuovamente altezza da terra, bilanciamento e comportamento della temperatura degli pneumatici. Non è confermato che questi cambiamenti ripristinino il passo precedente."
+      },
+      "published_utc": "2027-01-01T11:08:30+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Porsche 992 GT3 R Much Slower After 27S1 Update",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yhc46d/porsche_992_gt3_r_much_slower_after_27s1_update/"
+        },
+        {
+          "name": "iRacing Support — 2027 Season 1 Initial Release Notes [2026.12.08.01]",
+          "tier": "OFFICIAL",
+          "url": "https://support.iracing.com/support/solutions/articles/31000180089-2027-season-1-initial-release-notes-2026-12-08-01-"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "AVVIO DEL SIMULATORE, CAMBIO D",

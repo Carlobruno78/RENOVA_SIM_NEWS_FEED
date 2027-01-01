@@ -1,7 +1,26 @@
 {
-  "feed_version": 207,
-  "generated_utc": "2027-01-01T09:41:57+00:00",
+  "feed_version": 208,
+  "generated_utc": "2027-01-01T11:08:30+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "2026.12.08.01",
+      "category": "setup/physics",
+      "en": {
+        "title": "Porsche 911 GT3 R: post-update pace loss and incompatibility with older setups reported"
+      },
+      "id": "241386af37f48cf84db8f247",
+      "is_integrity": false,
+      "it": {
+        "title": "Porsche 911 GT3 R: segnalati cali di prestazioni dopo l'aggiornamento e incompatibilità con i setup meno recenti"
+      },
+      "published_utc": "2027-01-01T11:08:30+00:00",
+      "renova_relevance": 86,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",
