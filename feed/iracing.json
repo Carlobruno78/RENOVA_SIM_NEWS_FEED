@@ -1,7 +1,43 @@
 {
-  "feed_version": 206,
-  "generated_utc": "2026-12-31T12:13:16+00:00",
+  "feed_version": 207,
+  "generated_utc": "2027-01-01T09:41:57+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "affected_mode": "AVVIO DEL SIMULATORE, CAMBIO D",
+      "build": "Non indicata",
+      "category": "FFB/input",
+      "change_reason": "NEW_WORKAROUND",
+      "competitive_impact": "RISCHIO COMPETITIVO",
+      "confidence": 60,
+      "en": {
+        "summary": "Summary: The report materially broadens the known issue to Moza R9 V3 wheelbases, indicating that FFB loss can recur between consecutive sessions and may require restarting or power-cycling the wheelbase. The defect can compromise an official race and vehicle control without removing the driver from the simulator.\n\nSymptom: When starting iRacing or between sessions, the wheelbase may have no FFB and no resistance, sometimes leaving only a slight kerb effect. The problem may recur in the next race; restarting or power-cycling the wheelbase temporarily restores operation.\n\nWhat changed: New confirmation specific to the Moza R9 V3, with persistence between sessions and an additional indication that the problem may be associated with Moza integration loading or 360 Hz FFB mode. The report therefore extends the issue already observed on Moza R12 and R5 units, without identifying a distinct new cause.",
+        "title": "Further confirmation: FFB loss on Moza R9 V3 wheelbases at startup and between sessions",
+        "workaround": "Restart or power-cycle the wheelbase before rejoining the session. The report also mentions temporary results from disabling the Moza API or 360 Hz FFB mode; these workarounds are not officially verified."
+      },
+      "id": "c87886d67515f08e9929af27",
+      "integrity_type": "ANTI-CHEAT",
+      "is_integrity": false,
+      "issue_id": "45e0416f896631fef20d",
+      "it": {
+        "summary": "Impatto RENOVA: La segnalazione amplia in modo sostanziale il problema noto delle wheelbase Moza R9 V3, indicando che la perdita di FFB può ripresentarsi tra sessioni consecutive e può richiedere il riavvio oppure lo spegnimento e la riaccensione della wheelbase. Il difetto può compromettere una gara ufficiale e il controllo del veicolo senza rimuovere il pilota dal simulatore.\n\nSintomo: All'avvio di iRacing o tra una sessione e l'altra, la wheelbase può non avere FFB né resistenza, talvolta lasciando solo un leggero effetto sui cordoli. Il problema può ripresentarsi nella gara successiva; il riavvio oppure lo spegnimento e la riaccensione della wheelbase ripristinano temporaneamente il funzionamento.\n\nNovità: Nuova conferma specifica per la Moza R9 V3, con persistenza tra le sessioni e un'ulteriore indicazione che il problema potrebbe essere associato al caricamento dell'integrazione Moza o alla modalità 360 Hz FFB. La segnalazione quindi estende il problema già osservato sulle unità Moza R12 e R5, senza identificare una nuova causa distinta.",
+        "title": "Ulteriore conferma: perdita di FFB sulle wheelbase Moza R9 V3 all'avvio e tra una sessione e l'altra",
+        "workaround": "Riavviare oppure spegnere e riaccendere la wheelbase prima di rientrare nella sessione. La segnalazione menziona anche risultati temporanei disabilitando la Moza API o la modalità 360 Hz FFB; queste soluzioni alternative non sono ufficialmente verificate."
+      },
+      "published_utc": "2027-01-01T09:41:57+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "sources": [
+        {
+          "name": "Reddit r/iRacing — Moza R9 V3 Issues",
+          "tier": "COMMUNITY",
+          "url": "https://www.reddit.com/r/iRacing/comments/1yy9yjm/moza_r9_v3_issues/"
+        }
+      ],
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "affected_mode": "SESSIONI DI PRATICA ONLINE; PO",

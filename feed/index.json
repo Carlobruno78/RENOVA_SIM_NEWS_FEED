@@ -1,7 +1,26 @@
 {
-  "feed_version": 206,
-  "generated_utc": "2026-12-31T12:13:16+00:00",
+  "feed_version": 207,
+  "generated_utc": "2027-01-01T09:41:57+00:00",
   "items": [
+    {
+      "access_class": "STANDARD",
+      "build": "Non indicata",
+      "category": "FFB/input",
+      "en": {
+        "title": "Further confirmation: FFB loss on Moza R9 V3 wheelbases at startup and between sessions"
+      },
+      "id": "c87886d67515f08e9929af27",
+      "is_integrity": false,
+      "it": {
+        "title": "Ulteriore conferma: perdita di FFB sulle wheelbase Moza R9 V3 all'avvio e tra una sessione e l'altra"
+      },
+      "published_utc": "2027-01-01T09:41:57+00:00",
+      "renova_relevance": 94,
+      "severity": "HIGH",
+      "sim": "IRACING",
+      "status": "INVESTIGATING",
+      "translation_status": "complete"
+    },
     {
       "access_class": "STANDARD",
       "build": "Non indicata",
